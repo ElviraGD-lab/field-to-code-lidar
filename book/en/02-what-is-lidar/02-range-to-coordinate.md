@@ -2,6 +2,10 @@
 title: "Lesson 2.2. How a range becomes a coordinate"
 ---
 
+:::{note} Lesson under revision
+The survey parameters in this lesson are being recalculated from the official IGN flight metadata for the strips that cover the Pajares pass (sensor, FOV, pulse rate and flying height). The revised version will replace this one.
+:::
+
 ## Where we left off
 
 In lesson 2.1 we learned how to get a distance from a pulse's time of flight. But a distance isn't yet a point. **To get X, Y and Z, we need to know where the beam left from and which way it went.**

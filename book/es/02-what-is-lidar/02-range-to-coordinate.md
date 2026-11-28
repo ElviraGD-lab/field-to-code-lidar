@@ -2,6 +2,10 @@
 title: "Lección 2.2. Cómo una distancia se convierte en coordenada"
 ---
 
+:::{note} Lección en revisión
+Los parámetros del vuelo de esta lección se están recalculando con los metadatos oficiales del IGN para las pasadas que cubren el Puerto de Pajares (sensor, FOV, frecuencia de pulso y altura de vuelo). La versión revisada sustituirá a esta.
+:::
+
 ## Dónde lo dejamos
 
 En la lección 2.1 aprendimos a obtener la distancia a partir del tiempo de vuelo del pulso. Pero una distancia todavía no es un punto. **Para obtener X, Y y Z, necesitamos saber desde dónde salió el haz y en qué dirección.**

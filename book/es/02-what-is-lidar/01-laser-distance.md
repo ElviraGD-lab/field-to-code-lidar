@@ -2,6 +2,10 @@
 title: "Lección 2.1. Cómo mide distancias un láser"
 ---
 
+:::{note} Lección en revisión
+Los parámetros del vuelo de esta lección se están recalculando con los metadatos oficiales del IGN para las pasadas que cubren el Puerto de Pajares (sensor, FOV, frecuencia de pulso y altura de vuelo). La versión revisada sustituirá a esta.
+:::
+
 ## Dónde lo dejamos
 
 En el primer capítulo decidimos qué construimos y repasamos las ocho comprobaciones sin las que no podemos fiarnos de nuestro número. Ahora toca entender el propio aparato. Empecemos por la pregunta más sencilla: ¿cómo mide distancias el LiDAR?

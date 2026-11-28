@@ -2,6 +2,10 @@
 title: "Lesson 2.1. How a laser measures distance"
 ---
 
+:::{note} Lesson under revision
+The survey parameters in this lesson are being recalculated from the official IGN flight metadata for the strips that cover the Pajares pass (sensor, FOV, pulse rate and flying height). The revised version will replace this one.
+:::
+
 ## Where we left off
 
 In the first chapter we decided what we're building, and we went through the eight checks without which our number can't be trusted. Now it's time to get to grips with the instrument itself. Let's start with the simplest question of all: how does LiDAR actually measure distance?
