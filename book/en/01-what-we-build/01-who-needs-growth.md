@@ -43,11 +43,11 @@ Why isn't it enough for the company to know how tall the trees are today? Let's 
 
 A beech 18 m tall stands 20 m from a wire. Will it fall on the wire? No. Even if it falls straight towards the line, it's 2 m short. Today it isn't dangerous.
 
-But the beech is growing. According to the forest inventory, the average beech in Asturias adds about 0.1 m a year.[^1] It will make up the missing 2 m in about 20 years:
+But the beech is growing. According to the forest inventory, the average beech in Asturias adds about 0.12 m a year.[^1] It will make up the missing 2 m in about 17 years:
 
-2 m ÷ 0.1 m a year = 20 years.
+2 m ÷ 0.12 m a year ≈ 17 years.
 
-In 20 years' time, the same beech may well reach the wire.
+In about 17 years' time, the same beech may well reach the wire.
 
 **Height tells us what's dangerous today. Growth rate tells us what will become dangerous later.** Clearance is planned years ahead, so the company needs both.
 
@@ -68,9 +68,9 @@ From the cloud we can find two surfaces: the ground and the top of the forest. T
 Spain has already surveyed the whole country with LiDAR several times, in different years. Let's see how we get growth out of that. We compare canopy height in two surveys:
 
 - in the first survey it was 17 m;
-- 12 years later it's 18.2 m;
-- the difference: 18.2 − 17 = 1.2 m;
-- divided by the number of years: 1.2 m ÷ 12 years = 0.1 m a year.
+- 12 years later it's 18.4 m;
+- the difference: 18.4 − 17 = 1.4 m;
+- divided by the number of years: 1.4 m ÷ 12 years ≈ 0.12 m a year.
 
 That's the **growth rate**.
 
@@ -122,7 +122,7 @@ We can write the same kind of specification for any area. For that we need:
 - **Specification** – an agreement on what we're doing, for whom, and what we're not doing. Example: an order for a topographic survey with a scale and an accuracy.
 - **Point cloud** – millions of points with coordinates, captured by LiDAR from a plane. Example: points on the treetops and on the ground beneath them.
 - **Canopy** – the top of the forest, the surface across the tops of the crowns. Example: a canopy height of 18 m means the top of the forest is 18 m above the ground.
-- **Growth rate** – how many metres a year canopy height increases. Example: 1.2 m in 12 years is 0.1 m a year.
+- **Growth rate** – how many metres a year canopy height increases. Example: 1.4 m in 12 years is about 0.12 m a year.
 - **Strip passport** – a record for each survey strip: whether it can be trusted, and why. Example: a strip was flown leaf-off, so we correct it or leave it out.
 
 ## Questions for an engineer
@@ -162,6 +162,6 @@ Otherwise the user will think the tool can do more than it can, and draw the wro
 
 Sources checked on 20 November 2026.
 
-[^1]: [IFN4, Asturias, table 926: mean annual height growth by species; beech – 0.11 m a year](https://www.asturias.es/documents/4911212/4919385/20240117-IFN4-indice-tablas-mapas.pdf/ee7edde7-e40f-7331-a482-58a1b76ba5ee).
+[^1]: [IFN4, Asturias, table 926: mean annual height growth by species; beech – 0.117 m a year (3,285 trees)](https://www.asturias.es/documents/4911212/4919385/20240117-IFN4-indice-tablas-mapas.pdf/ee7edde7-e40f-7331-a482-58a1b76ba5ee).
 [^2]: [IGN and MITECO, PNOA-LiDAR project, 2022: 0.5 points/m² in the first coverage](https://www.miteco.gob.es/content/dam/miteco/es/ceneam/grupos-de-trabajo-y-seminarios/patrimonio-natural/20220426_fernandez_guillermo_proyecto_pnoa_lidar_miteco_ign_tcm30-540463.pdf).
 [^3]: [V Congreso de Smart Grids, 2019: flights over lines are usually ordered at 15–25 points/m²](https://smartgridsinfo.es/comunicaciones/comunicacion-aplicacion-avances-lidar-aerotransportado-modelos-crecimiento-vegetacion-inspeccion-mantenimiento-lineas-transporte).
