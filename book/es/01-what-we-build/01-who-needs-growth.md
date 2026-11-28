@@ -43,11 +43,11 @@ Tomemos al usuario principal: la distribuidora. Su pregunta es: **¿dentro de cu
 
 Un haya de 18 m está a 20 m del conductor. ¿Caerá sobre él? No. Aunque caiga justo hacia la línea, le faltarán 2 m. Hoy no es peligrosa.
 
-Pero el haya crece. Según el inventario forestal, un haya media en Asturias gana unos 0,1 m al año[^1]. Los 2 m que le faltan los ganará en unos 20 años:
+Pero el haya crece. Según el inventario forestal, un haya media en Asturias gana unos 0,12 m al año[^1]. Los 2 m que le faltan los ganará en unos 17 años:
 
-2 m ÷ 0,1 m al año = 20 años.
+2 m ÷ 0,12 m al año ≈ 17 años.
 
-Dentro de 20 años, esa misma haya ya puede alcanzar el conductor.
+Dentro de unos 17 años, esa misma haya ya puede alcanzar el conductor.
 
 **La altura muestra lo que es peligroso hoy. La velocidad de crecimiento muestra lo que será peligroso después.** La poda y la tala se planifican con años de antelación, así que la distribuidora necesita las dos cosas.
 
@@ -68,9 +68,9 @@ A partir de la nube podemos obtener dos superficies: el terreno y la parte super
 España ya ha volado todo el país con LiDAR varias veces, en años distintos. Veamos cómo sacar de ahí el crecimiento. Comparamos la altura del dosel en dos vuelos:
 
 - en el primer vuelo había 17 m;
-- 12 años después, 18,2 m;
-- la diferencia: 18,2 − 17 = 1,2 m;
-- la dividimos entre los años: 1,2 m ÷ 12 años = 0,1 m al año.
+- 12 años después, 18,4 m;
+- la diferencia: 18,4 − 17 = 1,4 m;
+- la dividimos entre los años: 1,4 m ÷ 12 años ≈ 0,12 m al año.
 
 Esa es la **velocidad de crecimiento**.
 
@@ -122,7 +122,7 @@ Un pliego así se puede escribir para cualquier zona. Para ello hace falta:
 - **Pliego de condiciones:** el acuerdo sobre qué hacemos, para quién y qué no hacemos. Ejemplo: un encargo de levantamiento topográfico con su escala y su precisión.
 - **Nube de puntos:** millones de puntos con coordenadas que el LiDAR toma desde el avión. Ejemplo: puntos en las copas de los árboles y en el suelo bajo ellos.
 - **Dosel:** la parte superior del bosque, la superficie que pasa por lo alto de las copas. Ejemplo: una altura del dosel de 18 m significa que la parte superior del bosque está a 18 m sobre el suelo.
-- **Velocidad de crecimiento:** cuántos metros al año aumenta la altura del dosel. Ejemplo: 1,2 m en 12 años son 0,1 m al año.
+- **Velocidad de crecimiento:** cuántos metros al año aumenta la altura del dosel. Ejemplo: 1,4 m en 12 años son unos 0,12 m al año.
 - **Ficha de pasadas:** el registro de cada pasada de vuelo, si podemos fiarnos de ella y por qué. Ejemplo: una pasada se voló sin hoja, así que la corregimos o no la usamos.
 
 ## Preguntas para un ingeniero
@@ -162,6 +162,6 @@ Si no, el usuario pensará que la herramienta sabe hacer más y sacará una conc
 
 Fuentes consultadas el 20 de noviembre de 2026.
 
-[^1]: [IFN4, Asturias, tabla 926: crecimiento medio anual en altura por especies; haya, 0,11 m al año](https://www.asturias.es/documents/4911212/4919385/20240117-IFN4-indice-tablas-mapas.pdf/ee7edde7-e40f-7331-a482-58a1b76ba5ee).
+[^1]: [IFN4, Asturias, tabla 926: crecimiento medio anual en altura por especies; haya, 0,117 m al año (3285 árboles)](https://www.asturias.es/documents/4911212/4919385/20240117-IFN4-indice-tablas-mapas.pdf/ee7edde7-e40f-7331-a482-58a1b76ba5ee).
 [^2]: [IGN y MITECO, proyecto PNOA-LiDAR, 2022: 0,5 puntos/m² en la primera cobertura](https://www.miteco.gob.es/content/dam/miteco/es/ceneam/grupos-de-trabajo-y-seminarios/patrimonio-natural/20220426_fernandez_guillermo_proyecto_pnoa_lidar_miteco_ign_tcm30-540463.pdf).
 [^3]: [V Congreso de Smart Grids, 2019: para los vuelos sobre líneas se suelen encargar 15–25 puntos/m²](https://smartgridsinfo.es/comunicaciones/comunicacion-aplicacion-avances-lidar-aerotransportado-modelos-crecimiento-vegetacion-inspeccion-mantenimiento-lineas-transporte).

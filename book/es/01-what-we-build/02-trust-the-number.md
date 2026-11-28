@@ -72,7 +72,7 @@ Donde se solapan, tienen que dar el mismo crecimiento, teniendo en cuenta los in
 
 **El inventario forestal mide los árboles sobre el terreno. Sus cifras sirven para comprobar el orden de magnitud.**
 
-Por ejemplo, según el inventario, un haya media en Asturias crece unos 0,1 m al año[^2]. Si nuestra herramienta dice que un haya de por aquí crece 1 m al año, es motivo para ponernos en guardia.
+Por ejemplo, según el inventario, un haya media en Asturias crece unos 0,12 m al año[^2]. Si nuestra herramienta dice que un haya de por aquí crece 1 m al año, es motivo para ponernos en guardia.
 
 Aquí hay que hacer una precisión. El inventario mide el árbol medio, y nosotros medimos la parte superior del dosel. No es lo mismo. Por eso no comparamos el número exacto, sino el orden de magnitud: si estamos en el mismo mundo.
 
@@ -194,4 +194,4 @@ El inventario mide el árbol medio desde el suelo, y nosotros, la parte superior
 Fuentes consultadas el 24 de noviembre de 2026.
 
 [^1]: [Cálculo del proyecto Pajares: modelos del terreno de 1 m a partir de los vuelos PNOA de 2024 (Asturias) y 2025 (Castilla y León), terreno abierto y llano; mediana de la diferencia −0,025 m, diferencia típica (NMAD) 0,089 m. Datos: «PNOA cedido por © Instituto Geográfico Nacional»](https://centrodedescargas.cnig.es).
-[^2]: [IFN4, Asturias, tabla 926: crecimiento medio anual en altura por especies; haya, 0,11 m al año](https://www.asturias.es/documents/4911212/4919385/20240117-IFN4-indice-tablas-mapas.pdf/ee7edde7-e40f-7331-a482-58a1b76ba5ee).
+[^2]: [IFN4, Asturias, tabla 926: crecimiento medio anual en altura por especies; haya, 0,117 m al año (3285 árboles)](https://www.asturias.es/documents/4911212/4919385/20240117-IFN4-indice-tablas-mapas.pdf/ee7edde7-e40f-7331-a482-58a1b76ba5ee).

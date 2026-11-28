@@ -72,7 +72,7 @@ Where they overlap, they should give the same growth, allowing for the intervals
 
 **The forest inventory measures trees on the ground. Its figures are an order-of-magnitude check.**
 
-For example, according to the inventory, the average beech in Asturias grows about 0.1 m a year.[^2] If our tool says that a nearby beech is growing 1 m a year, that's a reason to be wary.
+For example, according to the inventory, the average beech in Asturias grows about 0.12 m a year.[^2] If our tool says that a nearby beech is growing 1 m a year, that's a reason to be wary.
 
 There's one important point here. The inventory measures the average tree, while we measure the top of the canopy. They aren't the same thing. So we don't compare exact numbers, we compare the order of magnitude: are we in the same world?
 
@@ -194,4 +194,4 @@ The inventory measures the average tree on the ground, while we measure the top 
 Sources checked on 24 November 2026.
 
 [^1]: [Pajares project calculation: 1 m terrain models from the PNOA surveys of 2024 (Asturias) and 2025 (Castile and León), open flat ground; median difference −0.025 m, typical difference (NMAD) 0.089 m. Data: 'PNOA cedido por © Instituto Geográfico Nacional'](https://centrodedescargas.cnig.es).
-[^2]: [IFN4, Asturias, table 926: mean annual height growth by species; beech – 0.11 m a year](https://www.asturias.es/documents/4911212/4919385/20240117-IFN4-indice-tablas-mapas.pdf/ee7edde7-e40f-7331-a482-58a1b76ba5ee).
+[^2]: [IFN4, Asturias, table 926: mean annual height growth by species; beech – 0.117 m a year (3,285 trees)](https://www.asturias.es/documents/4911212/4919385/20240117-IFN4-indice-tablas-mapas.pdf/ee7edde7-e40f-7331-a482-58a1b76ba5ee).
