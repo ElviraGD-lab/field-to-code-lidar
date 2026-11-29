@@ -1,167 +1,171 @@
 ---
-title: "Lección 1.1. Quién necesita la velocidad de crecimiento del bosque y para qué"
+title: "1.1. ¿Quién necesita la velocidad de crecimiento del bosque y para qué?"
 ---
 
-## Por dónde empezamos
+## Dónde lo dejamos
 
-Antes de descargar nada o de escribir código, aclaremos qué hacemos exactamente y para quién.
+Conocemos el lugar, el Puerto de Pajares, y sabemos que construimos tres herramientas. La primera, `canopy-growth`, calcula la velocidad de crecimiento del bosque. Todavía no hay código.
 
-Esto ya lo conocemos del trabajo de campo. El cliente no dice «levántame algo». Dice, por ejemplo, esto:
+## Qué queremos entender
 
-- necesito un plano de la parcela para construir;
-- a tal escala y con tal precisión;
-- con el relieve, los linderos y los servicios;
-- entregado en tal formato.
+**La pregunta.** ¿Quién va a usar la velocidad de crecimiento y qué decisión tomará con ella?
 
-Eso es el pliego de condiciones. Sin él podemos hacer un buen levantamiento que al cliente no le sirva: la escala no es la que necesita, la precisión tampoco, faltan elementos. El trabajo está hecho, pero no sirve para nada.
+**Nuestra hipótesis.** La norma de líneas necesita la altura del árbol hoy. La velocidad hace falta para saber *cuándo* un árbol seguro se volverá peligroso.
 
-Con una herramienta pasa lo mismo. En esta lección vamos a escribir el pliego de condiciones de `canopy-growth`. Para ello respondemos a cinco preguntas:
+**Cómo lo comprobaremos.** Abriremos la norma y veremos qué magnitudes exige. Después abriremos el inventario forestal y sacaremos de él una velocidad de crecimiento real.
 
-1. ¿Quién va a usar la herramienta?
-2. ¿Qué quiere saber esa persona?
-3. ¿Qué tenemos de entrada?
-4. ¿Qué le vamos a entregar?
-5. ¿Qué no prometemos?
+## Datos de partida
 
-## Quién la va a usar
+| Magnitud | Valor | Fuente |
+|---|---|---|
+| Margen de altura del conductor sobre el suelo, D_add | 5,3 m | ITC-LAT 07, apdo. 5.5 |
+| Margen hasta los árboles, D_add | 1,5 m | ITC-LAT 07, apdo. 5.12.1 |
+| D_el para la red de 420 kV | 2,80 m | ITC-LAT 07, tabla 15 |
+| D_el para la red de 245 kV | 1,70 m | ITC-LAT 07, tabla 15 |
+| Crecimiento en altura del haya, Asturias | 0,117 m/año, 3285 árboles | IFN4, tabla 926, recálculo nuestro |
+| Crecimiento del eucalipto, Asturias | 0,44 m/año, 772 árboles | IFN4, tabla 926, recálculo nuestro |
 
-**Pensemos a quién le hace falta, en realidad, la velocidad de crecimiento del bosque.** Vemos tres usuarios.
+### Paso 1. Qué dice la norma
 
-- **La distribuidora.** Por ejemplo, Viesgo o EDP Redes, que abastecen los pueblos de Pajares. Tienen que planificar dónde y cuándo hacer la poda y la tala junto a las líneas.
-- **Los servicios forestales y los investigadores.** Necesitan saber a qué velocidad crece el bosque en la montaña: qué especies, en qué laderas, a qué altitud.
-- **Nuestro propio proyecto.** Es fácil olvidarse de él. Las partes 2 y 3 de Pajares van a tomar datos de `canopy-growth`. El modelo de riesgo necesita saber qué altura tienen hoy los árboles y cuál tendrán.
+Las reglas de las líneas aéreas en España están en la instrucción ITC-LAT 07. Contiene tres cosas que nos hacen falta.
 
-¿Para qué enumerarlos a todos? Porque cada uno necesita un resultado un poco distinto. La distribuidora necesita un mapa a lo largo de las líneas. El servicio forestal, cifras por especies y laderas. El modelo de riesgo, números que pueda meter en el cálculo.
+**La primera, la distancia D_el.** Es la menor separación en el aire con la que no salta una descarga entre un conductor en tensión y un objeto puesto a tierra. Un árbol es un objeto puesto a tierra. **El árbol no necesita tocar el conductor: basta con que se acerque a menos de D_el.** Para la red de 420 kV, la tabla 15 da 2,80 m; para la de 245 kV, 1,70 m.
 
-✎ **Tus datos:** quiénes son los usuarios en tu zona (punto 1 de la lista al final de la lección).
+**La segunda, la altura del conductor sobre el suelo.** Con la flecha máxima, no es menor que 5,3 + D_el ni menor que 6 m.
 
-## Qué quiere saber la distribuidora
+**La tercera, los árboles, apartado 5.12.1.** En él hay dos requisitos distintos:
 
-Tomemos al usuario principal: la distribuidora. Su pregunta es: **¿dentro de cuántos años se volverán peligrosos los árboles junto a la línea?**
+1. *La zona de protección.* La franja bajo los conductores extremos se amplía hacia cada lado 1,5 + D_el, y como mínimo 2 m.
+2. *Los árboles peligrosos.* Hay que talar todo árbol que, al inclinarse o caer, pueda alcanzar los conductores en su posición normal. La posición de los conductores para esta regla la fija la hipótesis de temperatura (apdo. 3.2.3, b).
 
-¿Por qué no le basta con conocer la altura de los árboles hoy? Hagamos la cuenta con un ejemplo sencillo.
+El segundo requisito afecta también a los árboles **fuera de la franja**: un árbol alto en la ladera por encima de la línea alcanza el conductor desde lejos.
 
-Un haya de 18 m está a 20 m del conductor. ¿Caerá sobre él? No. Aunque caiga justo hacia la línea, le faltarán 2 m. Hoy no es peligrosa.
+La norma no fija cada cuánto hay que revisar los árboles. Así que el titular de la línea decide por sí mismo cuándo volver a la zona. Para esa decisión es para lo que hace falta la velocidad.
 
-Pero el haya crece. Según el inventario forestal, un haya media en Asturias gana unos 0,12 m al año[^1]. Los 2 m que le faltan los ganará en unos 17 años:
+### Paso 2. El esquema y la condición
 
-2 m ÷ 0,12 m al año ≈ 17 años.
+```{figure} ../../images/ch01-01-tree-and-conductor.svg
+:alt: Un árbol de altura H a una distancia horizontal d de un conductor situado a una altura h. L es la distancia de la base del árbol al conductor. Terreno llano.
+:width: 90%
 
-Dentro de unos 17 años, esa misma haya ya puede alcanzar el conductor.
+Un árbol de altura *H* a una distancia horizontal *d* de un conductor situado a una altura *h*. *L* es la distancia de la base del árbol al conductor. Terreno llano.
+```
 
-**La altura muestra lo que es peligroso hoy. La velocidad de crecimiento muestra lo que será peligroso después.** La poda y la tala se planifican con años de antelación, así que la distribuidora necesita las dos cosas.
+El árbol cae como una aguja que gira alrededor de su base. La distancia de la base del árbol al conductor es:
 
-En la calle bajo la línea el panorama es otro. Allí se cortó el bosque y vuelve a crecer: los árboles son jóvenes y hay mucha luz. Esperamos que allí el bosque crezca bastante más deprisa que la vieja haya de la ladera. Eso es justo lo que vamos a comprobar en el proyecto.
+**L = √(d² + h²)**
 
-✎ **Tus datos:** un árbol junto a la línea, con su altura, su distancia al conductor y la velocidad de crecimiento de su especie (punto 2).
+El árbol es peligroso si **H ≥ L − D_el**.
 
-## Qué tenemos de entrada
+Mientras el árbol es más bajo, tiene un margen **m = L − D_el − H**. El árbol crece a una velocidad *v*, y el margen se acabará al cabo de
 
-**De entrada tenemos los vuelos LiDAR gratuitos que España hace de todo el país.** El programa se llama PNOA.
+**t = m / v**
 
-Qué es el LiDAR lo veremos en detalle en el próximo capítulo. De momento nos basta con la idea. Pensemos en una estación total sin prisma: lanza un haz y, por el reflejo, mide la distancia hasta un punto. Ahora montemos ese aparato en un avión y hagamos que mida cientos de miles de puntos por segundo. El avión sobrevuela el bosque y obtenemos millones de puntos con coordenadas y altitud.
+La norma pregunta por *H* hoy. La fórmula *t = m / v* responde a la pregunta del titular de la línea: dentro de cuántos años hay que volver.
 
-Parte de los puntos rebota en las copas de los árboles; otra parte atraviesa el follaje y llega al suelo. Ese conjunto de puntos se llama **nube de puntos**.
+### Paso 3. El cálculo con números de los documentos
 
-A partir de la nube podemos obtener dos superficies: el terreno y la parte superior del bosque. A la parte superior del bosque la llamamos **dosel**. La diferencia entre el dosel y el terreno es la altura del bosque en cada lugar.
+No tenemos un árbol inventado, así que calculamos lo que se puede calcular con honestidad.
 
-España ya ha volado todo el país con LiDAR varias veces, en años distintos. Veamos cómo sacar de ahí el crecimiento. Comparamos la altura del dosel en dos vuelos:
+**La altura del conductor de una línea de 400 kV** (la tensión más elevada de la red es 420 kV): 5,3 + 2,80 = **8,1 m**. Es más que 6 m, así que la condición se cumple.
 
-- en el primer vuelo había 17 m;
-- 12 años después, 18,4 m;
-- la diferencia: 18,4 − 17 = 1,4 m;
-- la dividimos entre los años: 1,4 m ÷ 12 años ≈ 0,12 m al año.
+**La ampliación de la zona de protección para esa misma línea:** 1,5 + 2,80 = **4,3 m** hacia cada lado.
 
-Esa es la **velocidad de crecimiento**.
+**La velocidad de crecimiento.** La tabla 926 del IFN4 para Asturias da el crecimiento medio anual en altura de árboles medidos dos veces: en 1998 y en 2009–2010. Cada fila de la tabla es un grupo de árboles: formación arbolada, especie, clase diamétrica, altitud y orientación. Para el haya hay 341 grupos y 3285 árboles. La media ponderada por el número de árboles es:
 
-✎ **Tus datos:** qué vuelos LiDAR hay sobre tu zona y de qué años (punto 3).
+*v* (haya) = **0,117 m/año**
 
-## Qué le vamos a entregar al usuario
+**Cuántos años tarda un árbol en recorrer la distancia D_el = 2,80 m:**
 
-Repasemos cada decisión y por qué la tomamos.
+- haya: 2,80 / 0,117 = **24 años**;
+- eucalipto: 2,80 / 0,44 = **6 años**.
 
-- **Un mapa de la velocidad de crecimiento en cuadrículas de 20–30 m, no por árboles sueltos.** Los vuelos antiguos del PNOA tienen pocos puntos: en el primer vuelo, medio punto por metro cuadrado[^2]. Con eso no se puede ver bien una copa aislada. En cambio, en una cuadrícula de 20–30 m ya hay puntos suficientes para encontrar el punto más alto.
-- **Cada número lleva su intervalo.** Es como la precisión en topografía: no entregamos una cota sin su error. Por eso no escribimos «0,3 m al año», sino «0,3 m al año, más o menos tanto». Cómo se calcula el intervalo está explicado en el libro de estadística. Aquí lo que nos importa es la idea: un número sin su error no le sirve de nada a un ingeniero.
-- **La ficha de pasadas.** El avión no vuela todo el país de una vez, sino en pasadas, de ida y vuelta. Las pasadas se vuelan en días distintos y a veces con aparatos distintos. Para cada pasada anotamos si podemos fiarnos de ella y, si no, por qué.
-- **Un informe de dónde podemos fiarnos de las cifras.** Si en algún sitio los vuelos no permiten medir el crecimiento, lo decimos tal cual. Eso también es un resultado.
-- **Una forma cómoda de usarla.** Un paquete de Python, para quien programa. Un complemento de QGIS, para quien no: dibujamos la zona, pulsamos un botón y obtenemos el mapa.
+### Paso 4. La comprobación por un segundo camino
 
-✎ **Tus datos:** qué precisión necesita el usuario y en qué forma le viene mejor recibir el resultado (punto 4).
+Calculamos la media del haya de otra manera: primero por intervalos de altitud y después juntando los intervalos.
 
-## Qué no prometemos
+| Altitud, m | Árboles | Crecimiento, m/año |
+|---|---|---|
+| 0–200 | 1 | −0,27 |
+| 201–400 | 34 | 0,19 |
+| 401–600 | 115 | 0,10 |
+| 601–800 | 319 | 0,18 |
+| 801–1000 | 647 | 0,11 |
+| 1001–1200 | 979 | 0,14 |
+| 1201–1400 | 777 | 0,10 |
+| 1401–1600 | 413 | 0,05 |
 
-Este paso es fácil saltárselo, y es un error. Si no escribimos con honestidad los límites, el usuario pensará por su cuenta que la herramienta sabe hacer más, y se equivocará.
-
-- **El crecimiento de cada árbol por separado.** En los vuelos antiguos hay muy pocos puntos; ya lo hemos visto.
-- **Sustituir los vuelos de la propia distribuidora.** Las compañías encargan sus propios vuelos sobre las líneas, y en ellos hay decenas de veces más puntos: 15–25 por metro cuadrado[^3]. No competimos con eso. Damos lo que sus vuelos no tienen: el pasado. Los vuelos gratuitos del PNOA de años anteriores existen para cualquier lugar.
-- **La causa del crecimiento.** Medimos a qué velocidad crece el bosque, pero no decimos por qué: el clima, la especie, el suelo u otra cosa.
-- **Una predicción más allá de prolongar sin más.** Podemos decir: «si el bosque sigue creciendo igual, dentro de 20 años tendrá tal altura». Pero no podemos prometer que siga creciendo igual.
-
-✎ **Tus datos:** qué queda fuera del encargo en tu zona (punto 5).
+Suma de árboles: 3285; no se ha perdido ninguna fila. Media ponderada por intervalos: 0,117 m/año. Coincide.
 
 ## Qué ha salido
 
-Juntémoslo todo. Este es nuestro pliego de condiciones en un párrafo:
+La hipótesis se ha confirmado a medias.
 
-> `canopy-growth` mide a qué velocidad crece la altura del bosque a partir de los vuelos LiDAR repetidos y gratuitos del PNOA. El resultado es un mapa de la velocidad de crecimiento en cuadrículas de 20–30 m con su error, una ficha de pasadas y un informe de dónde podemos fiarnos de las cifras. A las distribuidoras les muestra dónde y cuándo se volverá peligroso el bosque junto a las líneas; a los servicios forestales, cómo crece el bosque; a las partes 2 y 3 del proyecto, la altura de los árboles hoy y dentro de unos años. La herramienta no mide árboles sueltos, no sustituye los vuelos de las compañías, no explica la causa del crecimiento y no promete que el crecimiento se mantenga.
+- La norma necesita, efectivamente, la altura del árbol y la posición del conductor. En la norma no hay velocidad.
+- Pero la norma no dice cada cuánto revisar. **La velocidad de crecimiento convierte una revisión puntual en un plan: dónde se volverá peligroso un árbol antes.**
 
-## ✎ Tus datos: qué hace falta para tu pliego de condiciones
+Y una observación que no esperábamos. **La media de 0,117 m/año esconde una gran diferencia.** A la altitud del puerto (1201–1400 m), el haya crece 0,10 m/año, y más arriba, 0,05. Un único número para toda la provincia no sirve para nuestra zona. La herramienta tiene que medir el crecimiento en el sitio.
 
-Un pliego así se puede escribir para cualquier zona. Para ello hace falta:
+### El pliego de condiciones de `canopy-growth` en una página
 
-1. **La zona y los usuarios.** Dónde está la zona; a quién le hace falta el resultado y para qué lo quiere cada uno.
-2. **La pregunta del usuario principal y un ejemplo.** Qué quiere saber; un árbol junto a la línea, con su altura, su distancia al conductor y la velocidad de crecimiento de su especie.
-3. **Los datos de entrada.** Qué vuelos LiDAR repetidos hay sobre la zona y de qué años. En España, las coberturas del PNOA.
-4. **El resultado.** Qué precisión hace falta, qué tamaño de cuadrícula conviene y en qué forma entregarlo: mapa, tabla o complemento.
-5. **Los límites.** Qué no promete la herramienta en esa zona y por qué.
+**Entrada:** las nubes de puntos LiDAR del PNOA de una zona, de dos o tres coberturas; el marco de la zona.
+
+**Salida:** un mapa de la velocidad de crecimiento del dosel en m/año; para cada celda, un intervalo de incertidumbre; donde el crecimiento es menor que el ruido, un límite superior «menos de X m/año»; un informe de las comprobaciones.
+
+**Quién lo necesita:**
+
+| Usuario | Su pregunta |
+|---|---|
+| titular de la línea | dónde se acabará antes el margen hasta el conductor |
+| servicio forestal | cómo crece el bosque por especies y altitudes sin nuevos trabajos de campo |
+| investigador | si se puede confiar en las coberturas antiguas del PNOA para medir el crecimiento |
+
+**Qué damos:** la velocidad con su intervalo; un mismo método para cualquier zona de España; código abierto y todas las comprobaciones.
+
+**Qué no prometemos:** la altura de cada árbol por separado; la posición del conductor (es la parte 3 del proyecto); una predicción de la caída del árbol; un resultado allí donde las coberturas no permiten distinguir el crecimiento del error.
+
+## Si algo falla
+
+- **La tabla 926 no se abre.** El archivo está en el formato antiguo `.xls`. En Python lo lee el paquete `xlrd`; en LibreOffice se abre directamente.
+- **La media ha salido distinta.** La media simple de las 341 filas da un número erróneo: en un grupo hay 1 árbol, y en otro, 60. Hace falta ponderar por el número de árboles (la columna NÚM PIES).
+- **En la tabla hay crecimientos negativos.** No es un error del archivo. La altura en el campo se mide con un error de metros, y el crecimiento en 11 años es de un metro, más o menos. Por grupos, los valores van de −0,64 a +0,77 m/año. Solo podemos fiarnos de la media de cientos de árboles.
+
+## Tus datos
+
+- Hay tablas del IFN4 para cada provincia: en el nombre del archivo, las dos primeras cifras son el código de la provincia (33, Asturias).
+- Buscamos en la tabla 926 la especie principal de nuestra zona y nuestro intervalo de altitud.
+- La tensión de nuestra línea → D_el según la tabla 15.
 
 ## Resumen
 
-### Conceptos nuevos
+Conceptos nuevos: D_el; zona de protección; árbol peligroso; margen *m*; tiempo *t = m / v*; media ponderada.
 
-- **Pliego de condiciones:** el acuerdo sobre qué hacemos, para quién y qué no hacemos. Ejemplo: un encargo de levantamiento topográfico con su escala y su precisión.
-- **Nube de puntos:** millones de puntos con coordenadas que el LiDAR toma desde el avión. Ejemplo: puntos en las copas de los árboles y en el suelo bajo ellos.
-- **Dosel:** la parte superior del bosque, la superficie que pasa por lo alto de las copas. Ejemplo: una altura del dosel de 18 m significa que la parte superior del bosque está a 18 m sobre el suelo.
-- **Velocidad de crecimiento:** cuántos metros al año aumenta la altura del dosel. Ejemplo: 1,4 m en 12 años son unos 0,12 m al año.
-- **Ficha de pasadas:** el registro de cada pasada de vuelo, si podemos fiarnos de ella y por qué. Ejemplo: una pasada se voló sin hoja, así que la corregimos o no la usamos.
+Código nuevo: todavía ninguno. Tenemos la primera página del proyecto: el pliego de condiciones.
 
 ## Preguntas para un ingeniero
 
-**¿Por qué a la distribuidora no le basta con conocer la altura de los árboles hoy?**
+**1. Un árbol está fuera de la zona de protección. ¿Puede ser peligroso según la norma?**
+Sí. La regla de los árboles peligrosos mira la altura del árbol y la distancia al conductor, no el límite de la franja.
 
-:::{dropdown} Respuesta
-La altura muestra el peligro de ahora, pero la poda y la tala se planifican con años de antelación. Un árbol que hoy no llega al conductor puede llegar dentro de unos años.
-:::
+**2. ¿Por qué en la condición aparece L − D_el y no L?**
+La descarga salta a través del aire. El árbol ya es peligroso a una distancia D_el del conductor.
 
-**¿Por qué calculamos el crecimiento en cuadrículas de 20–30 m y no por árboles?**
+**3. ¿Por qué no podemos tomar 0,117 m/año para el Puerto de Pajares?**
+Es la media de toda la provincia. A la altitud del puerto, según la misma tabla, el crecimiento es de 0,10 m/año, y más arriba, de 0,05.
 
-:::{dropdown} Respuesta
-En los vuelos antiguos hay demasiado pocos puntos para ver bien una copa aislada. En una cuadrícula de 20–30 m hay puntos suficientes para encontrar la parte superior del bosque.
-:::
-
-**¿Para qué escribir lo que la herramienta no promete?**
-
-:::{dropdown} Respuesta
-Si no, el usuario pensará que la herramienta sabe hacer más y sacará una conclusión equivocada. Unos límites honestos son parte del resultado.
-:::
-
-(es-ex-1-1)=
 ## Ejercicios
 
-1. **Recordamos.** ¿Cómo se llama la parte superior del bosque, la superficie que pasa por lo alto de las copas?
+1. Escribimos de memoria, con nuestras propias palabras, los dos requisitos del apartado 5.12.1.
+2. Dibujamos el esquema «árbol y conductor» y rotulamos *h*, *d*, *H* y *L*.
+3. Una línea de 220 kV (red de 245 kV). Calculamos la altura mínima del conductor sobre el suelo y la ampliación de la zona de protección.
 
-2. **Corregimos el error.** «Velocidad de crecimiento = altura del dosel en el segundo vuelo dividida entre los años que hay entre los vuelos».
+*Respuesta al 3: 5,3 + 1,70 = 7,0 m; 1,5 + 1,70 = 3,2 m.*
 
-3. **Del prólogo.** ¿Qué tumbó árboles sobre las líneas en Asturias en 2018 y en qué se diferencia de Andalucía?
+## La pregunta que queda abierta
 
-[Soluciones de estos ejercicios](#es-sol-1-1)
-
----
+El haya del puerto crece en 12 años unos 1,2–1,4 m. El error de una cobertura LiDAR antigua puede ser del mismo tamaño. ¿Se puede distinguir siquiera un crecimiento así de un error?
 
 ## Notas y fuentes
 
-Fuentes consultadas el 20 de noviembre de 2026.
-
-[^1]: [IFN4, Asturias, tabla 926: crecimiento medio anual en altura por especies; haya, 0,117 m al año (3285 árboles)](https://www.asturias.es/documents/4911212/4919385/20240117-IFN4-indice-tablas-mapas.pdf/ee7edde7-e40f-7331-a482-58a1b76ba5ee).
-[^2]: [IGN y MITECO, proyecto PNOA-LiDAR, 2022: 0,5 puntos/m² en la primera cobertura](https://www.miteco.gob.es/content/dam/miteco/es/ceneam/grupos-de-trabajo-y-seminarios/patrimonio-natural/20220426_fernandez_guillermo_proyecto_pnoa_lidar_miteco_ign_tcm30-540463.pdf).
-[^3]: [V Congreso de Smart Grids, 2019: para los vuelos sobre líneas se suelen encargar 15–25 puntos/m²](https://smartgridsinfo.es/comunicaciones/comunicacion-aplicacion-avances-lidar-aerotransportado-modelos-crecimiento-vegetacion-inspeccion-mantenimiento-lineas-transporte).
+1. Real Decreto 223/2008, ITC-LAT 07, apdos. 5.2, 5.5, 5.12.1, tabla 15. BOE-A-2008-5269. https://www.boe.es/buscar/pdf/2008/BOE-A-2008-5269-consolidado.pdf
+2. MITECO. Cuarto Inventario Forestal Nacional, Principado de Asturias, tabla 926 «Media del incremento anual de altura por formación arbolada, especie, clase diamétrica, altitud y exposición».

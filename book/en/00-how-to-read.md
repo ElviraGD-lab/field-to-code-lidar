@@ -2,94 +2,78 @@
 title: "How to read this book"
 ---
 
-## What we're doing
+## What this book is
 
-**In this book we build an open tool called `canopy-growth`. It measures how fast forest grows, using the free repeat LiDAR surveys that Spain carries out for the whole country.**
+**This is the diary of one engineering project.** We build an open tool, `canopy-growth`, which calculates how fast forest grows from Spain's free national LiDAR surveys. We start with an empty folder and go all the way to a working tool and a result.
 
-We looked at why this matters in the prologue. A tree that can't reach a wire today may reach it in a few years. To know where and when that will happen, we need more than the height of the forest: we need to know how fast it's growing.
+We learn LiDAR from scratch, as the work goes along. Each new thing appears when the project needs it, and not before.
 
-We build the tool from scratch, step by step. Right now, the [`canopy-growth`](https://github.com/ElviraGD-lab/canopy-growth) repository on GitHub holds only the foundation: the package, the tests and automatic checks. It can't calculate anything yet. Everything else we'll make together.
+**Each lesson is a step in the project, not a textbook topic.**
 
-## Who this book is for
+## Who it's for
 
-**For engineers who have worked in the field with an instrument and know their job, but know nothing about LiDAR.**
+For an engineer, technician or student who knows the field: surveying, coordinates, maps, QGIS. To begin with, there's no need to know LiDAR or to be able to write programs.
 
-For example, a surveyor who has measured with a total station and GNSS, drawn up plans and worked in QGIS. We take maps, coordinate systems and QGIS as familiar. LiDAR itself, point clouds and the software for them we explain from the very beginning, at the moment we need them.
+The whole path can be repeated on another site. Wherever our own data needs to go in, there's a 'Your data' note: it says exactly what to replace.
 
-The author of this book is learning too. So the book has real difficulties in it, real mistakes, and how we worked through them.
+## What we learn here, and what we take ready-made
 
-## What we learn
+Here we learn from scratch:
 
-Everything we need to get the project's result, in order:
+- how LiDAR measures, and how accurate a single point is;
+- what's inside a point cloud file;
+- how to process point clouds with PDAL;
+- how to build a digital terrain model (DTM) and canopy height;
+- how to compare two surveys and tell growth apart from error;
+- how to turn code into a tool: a package, tests, a plugin.
 
-- **What LiDAR is.** How it measures distance, and how a distance becomes a point with coordinates.
-- **The point cloud.** How the file is put together, when the plane flew, and which height system the points are recorded in.
-- **The national PNOA surveys.** What Spain has already surveyed, and how to download it and look at it.
-- **PDAL.** The main open program for working with point clouds.
-- **The ground and forest height.** How to separate the ground from the trees and find the canopy height.
-- **Comparing surveys.** How to compare surveys from different years, instruments and seasons, and tell real growth from survey error.
-- **The finished tool.** A Python package, tests, publication with a DOI and a QGIS plugin.
-
-## What the other books in the series cover
-
-Each book in the series teaches one thing. What's already explained in the other books we don't repeat here; we simply use it:
-
-- Python and PyQGIS – [book 1, *PyQGIS from Scratch*](https://elviragd-lab.github.io/field-to-code-pyqgis/);
-- satellite imagery, light and terrain – [book 2, *Remote Sensing from Scratch*](https://elviragd-lab.github.io/field-to-code-remote-sensing/);
-- statistics: median, error, intervals – [book 3, *Spatial Statistics from Scratch*](https://elviragd-lab.github.io/field-to-code-statistics/).
-
-If any of these topics is new to us, it's explained from scratch there.
-
-## What software we need
-
-All the software is free and open. A computer running Windows, macOS or Linux will do.
-
-- **QGIS** – to look at point clouds and maps with our own eyes.
-- **Conda** – a program that installs Python and all the libraries we need in a separate environment. That way everyone has exactly the same versions, and the results can be repeated. The list of libraries is in the `environment.yml` file in the `canopy-growth` repository.
-- **Python 3.12** with these libraries: PDAL for point clouds, NumPy for calculations, GDAL and rasterio for rasters, geopandas for vector layers, matplotlib for charts and pytest for checking the code.
-- **Git and GitHub** – to keep the project's history and publish it.
-
-We'll go through how to install all of this in a lesson of its own.
+Some tools we only use. Other books in the *From Field to Code* series teach them: Python and QGIS plugins – *PyQGIS from Scratch*; statistics – *Spatial Statistics from Scratch*; satellite imagery – *Remote Sensing from Scratch*. Wherever we need one of these tools, we name the book and the chapter and give a short explanation, enough for our step.
 
 ## How a lesson works
 
-**One lesson, one step of the project.** If a step is hard, the chapter gets more lessons.
+Every lesson is built the same way:
 
-Every lesson has:
+1. **Where we left off** – briefly, so there's no need to page back.
+2. **What we want to know** – the question, our hypothesis and how we'll check it. This is written before the calculation.
+3. **Input data** – a table of all the numbers with their sources, followed by the steps: sketch, formula, calculation, code, a check by a second method.
+4. **What we found** – the result side by side with the hypothesis. If they don't match, that's a result too.
+5. **If something goes wrong** – the errors we ran into, and how we found the cause.
+6. **Your data** – what to replace for another site.
+7. **Summary** – new terms and new code.
+8. **Questions for an engineer** – two or three questions to check understanding, with the answer under each.
+9. **Exercises** – three short memory exercises.
+10. **The open question.**
+11. **Notes and sources.**
 
-- **first, the question:** what we want to know and what we think the result should be;
-- **then the work, step by step:** the step, the code and an explanation of every line;
-- **then the check:** does it match what we expected? If it doesn't, we work out why;
-- **✎ Your data:** notes wherever we can put in our own area or our own data, and at the end of the lesson a list of the data we need for it;
-- **📸:** a place where the lesson has a screenshot;
-- **the summary:** the new terms, what they mean, and an example;
-- **questions to check understanding:** the answer comes straight after the question, but we think it through ourselves first;
-- **three memory exercises:** the answers are on the ['Answers to the exercises'](./solutions.md) page at the end of the book.
+## Where the numbers come from
 
-## About the code
+**Every number in the book has a source.** In this order:
 
-**The code, the comments in it and the figure captions are in English.** That way we can use the code straight away, and the figures are the same in both versions of the book.
+1. our own data, which we downloaded and calculated ourselves;
+2. official documents: survey specifications, flight metadata, instrument certificates, regulations;
+3. scientific papers;
+4. the press – only to report an event, never for a calculation.
 
-**All the project's code is in the `canopy-growth` repository.** At the end of each chapter there's a link to a commit, that is, the saved version of the code that the chapter worked with.
+There are no made-up examples in the book. If a number we need doesn't exist yet, we say so.
 
-**It's better to type the code by hand than to copy it.** That way it sticks faster. If the code doesn't work, we compare it with the book character by character: most often a bracket or a quotation mark is to blame.
+## How we check ourselves
 
-## About mistakes
+A number can look plausible and still be wrong. So we have three rules:
 
-**We don't hide our mistakes.** If a result doesn't match what we expected, that's a result of the project work too. We look at why it happened and what to do next.
+- **The threshold is written down before the calculation.** First we decide what result we'll count as good, and only then do we calculate.
+- **Every calculation is checked by a second method** – like a check measurement in the field.
+- **A negative result is published just like a positive one.** If an old survey doesn't let us measure growth, we say so with a number.
 
-**We check every number.** Every step ends with a check that can fail. We write down the threshold for a check before the calculation, not after, so that we can't bend it to fit the result.
+## What we need for the work
 
-## If something doesn't work
+A computer running Windows, macOS or Linux, and free disk space for the data. All the software is free and open. We install each program when we first need it, and show every step.
 
-Software gets updated, and data on the internet sometimes moves. If code from the book stops working, or there's a mistake in the text, please report it on GitHub, under Issues:
+The lesson code is in the book's repository, in the `code/` folder. The tool's code is in the `canopy-growth` repository.
 
-- about the book – in the [`field-to-code-lidar`](https://github.com/ElviraGD-lab/field-to-code-lidar/issues) repository;
-- about the tool itself – in the [`canopy-growth`](https://github.com/ElviraGD-lab/canopy-growth/issues) repository. Here it really helps to give the names of the PNOA tiles, the command and the full text of the error.
+## If there's a mistake
 
-## Licences
+The book and the tool are open. A mistake in the text or the code can be reported on the book's repository page, under Issues: which lesson, what's wrong, and what it should be.
 
-- **The book's code and `canopy-growth`** – Apache-2.0: it can be used and changed in our own work.
-- **The book's text and figures** – CC BY 4.0: they can be used with credit to the author.
-- **The QGIS plugin** – GPL v2 or later, as QGIS requires.
-- **LiDAR data** – 'PNOA cedido por © Instituto Geográfico Nacional', CC BY 4.0. We don't put the data itself in the repository: the code downloads the tiles by itself.
+The book's text is published under the CC BY 4.0 licence, and the code under the Apache-2.0 licence. LiDAR data: PNOA cedido por © Instituto Geográfico Nacional.
+
+**The project's first question: who needs forest growth rates, and why.**

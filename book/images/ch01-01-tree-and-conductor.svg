@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" font-family="Helvetica, Arial, sans-serif" font-size="15">
+  <title>A tree of height H at horizontal distance d from a conductor at height h</title>
+  <rect width="640" height="360" fill="#ffffff"/>
+  <!-- ground -->
+  <line x1="30" y1="300" x2="610" y2="300" stroke="#444" stroke-width="2"/>
+  <text x="560" y="320" fill="#444">ground</text>
+  <!-- tower -->
+  <line x1="60" y1="300" x2="60" y2="70" stroke="#666" stroke-width="5"/>
+  <line x1="60" y1="80" x2="130" y2="80" stroke="#666" stroke-width="4"/>
+  <text x="38" y="60" fill="#444">tower</text>
+  <!-- conductor (seen along the line) -->
+  <line x1="130" y1="80" x2="130" y2="140" stroke="#666" stroke-width="2"/>
+  <circle cx="130" cy="140" r="6" fill="#c0392b"/>
+  <text x="142" y="134" fill="#c0392b">conductor</text>
+  <!-- D_el circle -->
+  <circle cx="130" cy="140" r="42" fill="none" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="150" y="196" fill="#c0392b">D_el</text>
+  <!-- h -->
+  <line x1="130" y1="146" x2="130" y2="300" stroke="#1f5fa8" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="108" y="250" fill="#1f5fa8" font-style="italic">h</text>
+  <!-- d -->
+  <line x1="130" y1="330" x2="430" y2="330" stroke="#1f5fa8" stroke-width="1.5"/>
+  <line x1="130" y1="323" x2="130" y2="337" stroke="#1f5fa8" stroke-width="1.5"/>
+  <line x1="430" y1="323" x2="430" y2="337" stroke="#1f5fa8" stroke-width="1.5"/>
+  <text x="275" y="350" fill="#1f5fa8" font-style="italic">d</text>
+  <!-- tree -->
+  <line x1="430" y1="300" x2="430" y2="110" stroke="#6b4a2b" stroke-width="6"/>
+  <ellipse cx="430" cy="150" rx="38" ry="62" fill="#2e8b57" fill-opacity="0.55"/>
+  <line x1="480" y1="300" x2="480" y2="88" stroke="#2e8b57" stroke-width="1.5"/>
+  <line x1="473" y1="88" x2="487" y2="88" stroke="#2e8b57" stroke-width="1.5"/>
+  <text x="490" y="200" fill="#2e8b57" font-style="italic">H</text>
+  <text x="412" y="80" fill="#444">tree</text>
+  <!-- L -->
+  <line x1="430" y1="300" x2="130" y2="140" stroke="#111" stroke-width="2"/>
+  <text x="262" y="205" fill="#111" font-style="italic">L</text>
+  <!-- fall arc -->
+  <path d="M 430 88 A 212 212 0 0 0 243 200" fill="none" stroke="#2e8b57" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="316" y="150" fill="#2e8b57">fall path</text>
+</svg>
