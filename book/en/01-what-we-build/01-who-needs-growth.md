@@ -1,167 +1,171 @@
 ---
-title: "Lesson 1.1. Who needs forest growth rates, and why"
+title: "1.1. Who needs forest growth rates, and why?"
 ---
 
-## Where we start
+## Where we left off
 
-Before we download anything or write any code, let's work out exactly what we're making and for whom.
+We know the place – Puerto de Pajares – and we know we're building three tools. The first, `canopy-growth`, calculates how fast forest grows. There's no code yet.
 
-We know this from fieldwork. A client never says 'survey something'. They say something like this:
+## What we want to know
 
-- we need a plan of the plot for a building project;
-- at such-and-such a scale and such-and-such an accuracy;
-- showing the relief, the boundaries and the utilities;
-- delivered in such-and-such a format.
+**The question.** Who will use the growth rate, and what decision will they make with it?
 
-That's the specification. Without it, we can do a good survey that's no use to the client: the wrong scale, the wrong accuracy, the objects they needed missing. The work is done, but it's no help to anyone.
+**Our hypothesis.** The regulations for power lines need the height of a tree today. The growth rate is needed to find out *when* a safe tree will become dangerous.
 
-It's the same with a tool. In this lesson we'll write the specification for `canopy-growth`. To do that, we'll answer five questions:
+**How we'll check it.** We'll open the regulations and see which quantities they require. Then we'll open the forest inventory and take a real growth rate from it.
 
-1. Who will use the tool?
-2. What does that person want to know?
-3. What do we have as input?
-4. What will we hand over to them?
-5. What don't we promise?
+## Input data
 
-## Who will use it
+| Quantity | Value | Source |
+|---|---|---|
+| Clearance margin of the conductor above the ground, D_add | 5.3 m | ITC-LAT 07, section 5.5 |
+| Clearance margin to trees, D_add | 1.5 m | ITC-LAT 07, section 5.12.1 |
+| D_el for a 420 kV network | 2.80 m | ITC-LAT 07, table 15 |
+| D_el for a 245 kV network | 1.70 m | ITC-LAT 07, table 15 |
+| Height growth of beech, Asturias | 0.117 m/year, 3 285 trees | IFN4, table 926 – our recalculation |
+| Height growth of eucalyptus, Asturias | 0.44 m/year, 772 trees | IFN4, table 926 – our recalculation |
 
-**Let's think about who actually needs forest growth rates.** We can see three users.
+### Step 1. What the regulations say
 
-- **The distribution company.** For example Viesgo or EDP Redes, which supply the villages around Pajares. They need to plan where and when to clear forest near the lines.
-- **Forestry services and researchers.** They need to know how fast forest grows in the mountains: which species, on which slopes, at what altitude.
-- **Our own project.** This one is easy to forget. Parts 2 and 3 of Pajares will take data from `canopy-growth`. The risk model needs to know how tall the trees are now and how tall they'll become.
+The rules for overhead lines in Spain are set out in the instruction ITC-LAT 07. It contains three things we need.
 
-Why list them all? Because each of them needs a slightly different result. The company needs a map along the lines. The forestry service needs figures by species and slope. The risk model needs numbers it can plug into a calculation.
+**The first is the distance D_el.** This is the smallest air gap at which no flashover occurs between a live conductor and an earthed object. A tree is an earthed object. **A tree doesn't need to touch the conductor: it only has to come closer than D_el.** For a 420 kV network, table 15 gives 2.80 m; for 245 kV, 1.70 m.
 
-✎ **Your data:** who the users are for your own area (item 1 in the list at the end of the lesson).
+**The second is the height of the conductor above the ground.** At maximum sag, it must be no less than 5.3 + D_el and no less than 6 m.
 
-## What the company wants to know
+**The third is trees, section 5.12.1.** It contains two different requirements:
 
-Let's take the main user, the company. Its question is: **in how many years will the trees near the line become dangerous?**
+1. *The protection zone.* The strip beneath the outer conductors is widened on each side by 1.5 + D_el, but by no less than 2 m.
+2. *Dangerous trees.* Every tree that could reach the conductors in their normal position when it leans or falls must be felled. For this rule, the position of the conductors is set by the temperature load case (section 3.2.3, b).
 
-Why isn't it enough for the company to know how tall the trees are today? Let's work it out with a simple example.
+The second requirement also covers trees **outside the strip**: a tall tree on a slope above the line can reach the conductor from a distance.
 
-A beech 18 m tall stands 20 m from a wire. Will it fall on the wire? No. Even if it falls straight towards the line, it's 2 m short. Today it isn't dangerous.
+The regulations don't set a period for how often trees must be checked. So the line owner decides when to return to a site. That's the decision the growth rate is needed for.
 
-But the beech is growing. According to the forest inventory, the average beech in Asturias adds about 0.12 m a year.[^1] It will make up the missing 2 m in about 17 years:
+### Step 2. The sketch and the condition
 
-2 m ÷ 0.12 m a year ≈ 17 years.
+```{figure} ../../images/ch01-01-tree-and-conductor.svg
+:alt: A tree of height H at a horizontal distance d from a conductor at height h. L is the distance from the base of the tree to the conductor. Flat ground.
+:width: 90%
 
-In about 17 years' time, the same beech may well reach the wire.
+A tree of height *H* at a horizontal distance *d* from a conductor at height *h*. *L* is the distance from the base of the tree to the conductor. Flat ground.
+```
 
-**Height tells us what's dangerous today. Growth rate tells us what will become dangerous later.** Clearance is planned years ahead, so the company needs both.
+The tree falls like a clock hand around its base. The distance from the base of the tree to the conductor is:
 
-In the right-of-way corridor under the line, the picture is different. There the forest was cut down and is growing back: the trees are young and there's plenty of light. We expect the forest there to grow noticeably faster than the old beech on the slope. That's exactly what we're going to check in the project.
+**L = √(d² + h²)**
 
-✎ **Your data:** one tree near a line – its height, its distance from the wire and the growth rate of its species (item 2).
+The tree is dangerous if **H ≥ L − D_el**.
 
-## What we have as input
+While the tree is shorter than that, it has a margin **m = L − D_el − H**. The tree grows at a rate *v*, and the margin runs out after
 
-**Our input is the free LiDAR surveys that Spain carries out for the whole country.** The programme is called PNOA.
+**t = m / v**
 
-We'll go into what LiDAR is properly in the next chapter. For now we only need the gist. Let's think of a reflectorless total station: it sends out a beam and measures the distance to a point from the reflection. Now let's put that instrument on a plane and make it measure hundreds of thousands of points a second. The plane flies over the forest, and we get millions of points with coordinates and height.
+The regulations ask about *H* today. The formula *t = m / v* answers the line owner's question: in how many years to come back.
 
-Some of the points bounce back from the treetops, and some get through the leaves to the ground. A set of points like this is called a **point cloud**.
+### Step 3. Calculating with numbers from the documents
 
-From the cloud we can find two surfaces: the ground and the top of the forest. The top of the forest is called the **canopy**. The difference between the canopy and the ground is the height of the forest at each spot.
+We don't have a made-up tree, so we calculate what we can calculate honestly.
 
-Spain has already surveyed the whole country with LiDAR several times, in different years. Let's see how we get growth out of that. We compare canopy height in two surveys:
+**The conductor height of a 400 kV line** (the highest voltage of a 420 kV network): 5.3 + 2.80 = **8.1 m**. That's more than 6 m, so the condition is met.
 
-- in the first survey it was 17 m;
-- 12 years later it's 18.4 m;
-- the difference: 18.4 − 17 = 1.4 m;
-- divided by the number of years: 1.4 m ÷ 12 years ≈ 0.12 m a year.
+**The widening of the protection zone for the same line:** 1.5 + 2.80 = **4.3 m** on each side.
 
-That's the **growth rate**.
+**The growth rate.** Table 926 of IFN4 for Asturias gives the mean annual height growth of trees measured twice: in 1998 and in 2009–2010. Each row of the table is a group of trees: forest type, species, diameter class, altitude above sea level, aspect. For beech there are 341 groups and 3 285 trees. The mean weighted by the number of trees is:
 
-✎ **Your data:** which LiDAR surveys cover your area, and in which years (item 3).
+*v* (beech) = **0.117 m/year**
 
-## What we'll hand over to the user
+**How many years it takes a tree to grow through the gap D_el = 2.80 m:**
 
-Let's go through each decision and why we're making it.
+- beech: 2.80 / 0.117 = **24 years**;
+- eucalyptus: 2.80 / 0.44 = **6 years**.
 
-- **A growth rate map in 20–30 m squares, not by individual trees.** The older PNOA surveys have few points: the first survey has half a point per square metre.[^2] We can't reliably make out a single crown from that. But in a 20–30 m square there are already enough points to find the highest spot.
-- **Every number comes with an interval.** It's like accuracy in surveying: we'd never hand over a spot height without its error. So we don't write '0.3 m a year', we write '0.3 m a year, plus or minus so much'. How to calculate the interval is covered in the statistics book. What matters to us here is the idea itself: a number without an error margin is no use to an engineer.
-- **A passport of the survey strips.** The plane doesn't survey the whole country in one go. It flies in strips, back and forth. The strips are flown on different days, sometimes with different instruments. For each strip we record whether it can be trusted and, if not, why.
-- **A report on where the figures can be trusted.** If the surveys somewhere don't let us measure growth, we say so. That's a result too.
-- **An easy way to use it.** A Python package for those who write code. A QGIS plugin for those who don't: draw round the area, press a button, get the map.
+### Step 4. A check by a second method
 
-✎ **Your data:** what accuracy the user needs, and in what form they'd like to get the result (item 4).
+We calculate the mean for beech another way: first by altitude band, then we combine the bands.
 
-## What we don't promise
+| Altitude above sea level, m | Trees | Growth, m/year |
+|---|---|---|
+| 0–200 | 1 | −0.27 |
+| 201–400 | 34 | 0.19 |
+| 401–600 | 115 | 0.10 |
+| 601–800 | 319 | 0.18 |
+| 801–1000 | 647 | 0.11 |
+| 1001–1200 | 979 | 0.14 |
+| 1201–1400 | 777 | 0.10 |
+| 1401–1600 | 413 | 0.05 |
 
-This step is easy to skip, and we shouldn't skip it. If we don't set out the limits honestly, the user will decide for themselves that the tool can do more than it can, and they'll get it wrong.
+Total trees: 3 285 – not a single row is missing. The weighted mean over the bands: 0.117 m/year. It matches.
 
-- **The growth of an individual tree.** The older surveys have too few points; we've already been through this.
-- **A replacement for the company's own flights.** Companies order their own flights over their lines, and those have dozens of times more points: 15–25 per square metre.[^3] We're not competing with that. We give what their flights don't have: the past. Free PNOA surveys from past years exist for anywhere.
-- **The cause of the growth.** We measure how fast the forest grows, but we don't say why: climate, species, soil or something else.
-- **A forecast beyond simply extending the trend.** We can say: 'if the forest keeps growing the same way, in 20 years it will be this tall'. But we can't promise that it will keep growing the same way.
+## What we found
 
-✎ **Your data:** what's outside the task for your own area (item 5).
+The hypothesis is half confirmed.
 
-## What we've got
+- The regulations do need the height of the tree and the position of the conductor. The growth rate isn't in the regulations.
+- But the regulations don't say how often to check. **The growth rate turns a one-off check into a plan: where a tree will become dangerous sooner.**
 
-Let's put it all together. Here's our specification in one paragraph:
+And one observation we didn't expect. **The mean of 0.117 m/year hides a big difference.** At the altitude of the pass (1 201–1 400 m), beech grows 0.10 m/year, and higher up 0.05. One number for the whole province isn't good enough for our site. The tool has to measure growth on the spot.
 
-> `canopy-growth` measures how fast forest height grows, using the free repeat LiDAR surveys from PNOA. The result is a growth rate map in 20–30 m squares with an error margin, a passport of the survey strips and a report on where the figures can be trusted. For companies, it shows where and when the forest near lines will become dangerous; for forestry services, how the forest grows; for parts 2 and 3 of the project, how tall the trees are now and will be in a few years. The tool doesn't measure individual trees, doesn't replace the companies' flights, doesn't explain the cause of growth and doesn't promise that the growth will continue.
+### The `canopy-growth` specification on one page
 
-## ✎ Your data: what we need for our own specification
+**Input:** PNOA LiDAR point clouds for one site from two or three surveys; the site boundary.
 
-We can write the same kind of specification for any area. For that we need:
+**Output:** a map of canopy growth rate in m/year; an uncertainty interval for each cell; where growth is smaller than the noise, an upper limit 'less than X m/year'; a report on the checks.
 
-1. **The area and its users.** Where the area is; who needs the result and why each of them needs it.
-2. **The main user's question, and an example.** What they want to know; one tree near a line – its height, its distance from the wire and the growth rate of its species.
-3. **Input data.** Which repeat LiDAR surveys cover the area, and in which years. For Spain, these are the PNOA coverages.
-4. **The result.** What accuracy is needed, what square size suits, and in what form to hand it over: a map, a table, a plugin.
-5. **Limits.** What the tool doesn't promise for this area, and why.
+**Who needs it:**
+
+| User | Their question |
+|---|---|
+| line owner | where the margin to the conductor will run out soonest |
+| forestry service | how the forest grows by species and altitude, without new fieldwork |
+| researcher | whether the old PNOA surveys can be trusted for measuring growth |
+
+**What we provide:** the growth rate with an interval; one and the same method for any site in Spain; open code and all the checks.
+
+**What we don't promise:** the height of an individual tree; the position of the conductor (that's part 3 of the project); a forecast of tree falls; a result where the surveys don't let us tell growth apart from error.
+
+## If something goes wrong
+
+- **Table 926 won't open.** The file is in the old `.xls` format. In Python, the `xlrd` package reads it; in LibreOffice it opens straight away.
+- **The mean came out different.** A simple mean over the 341 rows gives the wrong number: one group has 1 tree, another has 60. We need a weight – the number of trees (the NÚM PIES column).
+- **The table has negative growth.** That isn't a fault in the file. Height in the field is measured with an error of metres, while growth over 11 years is about a metre. For individual groups, values range from −0.64 to +0.77 m/year. We can only trust the mean over hundreds of trees.
+
+## Your data
+
+- IFN4 tables exist for every province: the first two digits of the file name are the province code (33 – Asturias).
+- We find the main species of our own site and our own altitude band in table 926.
+- The voltage of our own line → D_el from table 15.
 
 ## Summary
 
-### New terms
+New terms: D_el; protection zone; dangerous tree; margin *m*; time *t = m / v*; weighted mean.
 
-- **Specification** – an agreement on what we're doing, for whom, and what we're not doing. Example: an order for a topographic survey with a scale and an accuracy.
-- **Point cloud** – millions of points with coordinates, captured by LiDAR from a plane. Example: points on the treetops and on the ground beneath them.
-- **Canopy** – the top of the forest, the surface across the tops of the crowns. Example: a canopy height of 18 m means the top of the forest is 18 m above the ground.
-- **Growth rate** – how many metres a year canopy height increases. Example: 1.4 m in 12 years is about 0.12 m a year.
-- **Strip passport** – a record for each survey strip: whether it can be trusted, and why. Example: a strip was flown leaf-off, so we correct it or leave it out.
+New code: none yet. We do have the project's first page – the specification.
 
 ## Questions for an engineer
 
-**Why isn't it enough for the company to know how tall the trees are today?**
+**1. A tree stands outside the protection zone. Can it be dangerous under the regulations?**
+Yes. The rule on dangerous trees looks at the height of the tree and its distance from the conductor, not at the edge of the strip.
 
-:::{dropdown} Answer
-Height shows the danger now, but clearance is planned years ahead. A tree that can't reach a wire today may reach it in a few years.
-:::
+**2. Why does the condition use L − D_el, not L?**
+The flashover happens through the air. The tree is already dangerous at a distance D_el from the conductor.
 
-**Why do we calculate growth in 20–30 m squares rather than tree by tree?**
+**3. Why can't we use 0.117 m/year for Puerto de Pajares?**
+It's the mean for the whole province. At the altitude of the pass, growth in the same table is 0.10 m/year, and higher up 0.05.
 
-:::{dropdown} Answer
-The older surveys have too few points to make out a single crown reliably. In a 20–30 m square there are enough points to find the top of the forest.
-:::
-
-**Why write down what the tool doesn't promise?**
-
-:::{dropdown} Answer
-Otherwise the user will think the tool can do more than it can, and draw the wrong conclusion. Honest limits are part of the result.
-:::
-
-(en-ex-1-1)=
 ## Exercises
 
-1. **Recall.** What do we call the top of the forest, the surface across the tops of the crowns?
+1. From memory, we write down both requirements of section 5.12.1 in our own words.
+2. We draw the 'tree and wire' sketch and label *h*, *d*, *H*, *L*.
+3. A 220 kV line (245 kV network). We calculate the minimum height of the conductor above the ground and the widening of the protection zone.
 
-2. **Fix the mistake.** 'Growth rate = canopy height in the second survey divided by the number of years between the surveys.'
+*Answer to 3: 5.3 + 1.70 = 7.0 m; 1.5 + 1.70 = 3.2 m.*
 
-3. **From the prologue.** What brought trees down onto the lines in Asturias in 2018, and how is that different from Andalusia?
+## The open question
 
-[Answers to these exercises](#en-sol-1-1)
-
----
+Beech at the pass grows about 1.2–1.4 m in 12 years. The error of an old LiDAR survey can be the same size. Can we tell growth like that apart from error at all?
 
 ## Notes and sources
 
-Sources checked on 20 November 2026.
-
-[^1]: [IFN4, Asturias, table 926: mean annual height growth by species; beech – 0.117 m a year (3,285 trees)](https://www.asturias.es/documents/4911212/4919385/20240117-IFN4-indice-tablas-mapas.pdf/ee7edde7-e40f-7331-a482-58a1b76ba5ee).
-[^2]: [IGN and MITECO, PNOA-LiDAR project, 2022: 0.5 points/m² in the first coverage](https://www.miteco.gob.es/content/dam/miteco/es/ceneam/grupos-de-trabajo-y-seminarios/patrimonio-natural/20220426_fernandez_guillermo_proyecto_pnoa_lidar_miteco_ign_tcm30-540463.pdf).
-[^3]: [V Congreso de Smart Grids, 2019: flights over lines are usually ordered at 15–25 points/m²](https://smartgridsinfo.es/comunicaciones/comunicacion-aplicacion-avances-lidar-aerotransportado-modelos-crecimiento-vegetacion-inspeccion-mantenimiento-lineas-transporte).
+1. Real Decreto 223/2008, ITC-LAT 07, sections 5.2, 5.5, 5.12.1, table 15. BOE-A-2008-5269. https://www.boe.es/buscar/pdf/2008/BOE-A-2008-5269-consolidado.pdf
+2. MITECO. Cuarto Inventario Forestal Nacional, Principado de Asturias, tabla 926 «Media del incremento anual de altura por formación arbolada, especie, clase diamétrica, altitud y exposición».
