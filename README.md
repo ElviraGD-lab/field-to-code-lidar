@@ -6,7 +6,7 @@ Learn airborne LiDAR the way an engineer works: start with a real question, read
 
 Book 5 of the *From Field to Code* series. Written in Spanish and English.
 
-> Status: work in progress (started November 2026). Read it online: https://elviragd-lab.github.io/field-to-code-lidar/
+> Status: work in progress (started November 2026). Lessons are published as the project moves forward. Read it online: https://elviragd-lab.github.io/field-to-code-lidar/
 
 ## The question
 
