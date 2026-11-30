@@ -7,7 +7,7 @@ title: "Prologue: Forest, snow and wires at Puerto de Pajares"
 **Puerto de Pajares is the main pass through the Cantabrian Mountains between Asturias and León. Everything this book is about comes together here, within a few kilometres.**
 
 - **The road.** When a landslide closes the AP-66 motorway, the N-630 over the pass is the only road left between Asturias and León. That's what happened in November 2024.[^1]
-- **Winter.** The Pajares-Valgrande weather station stands at 1480 m. On 31 January 2023 it recorded −9.3 °C, the lowest temperature anywhere in Asturias that month.[^2]
+- **Winter.** On 31 January 2023 the Pajares-Valgrande weather station recorded −9.3 °C, the lowest temperature anywhere in Asturias that month.[^2]
 - **Electricity.** Asturias has 540 km of 400 kV circuits.[^3] Two of these lines cross the pass. The villages around it are supplied by the distribution company Viesgo.[^4]
 - **Forest.** Beech grows on the shady slopes, oak on the sunny ones.[^5] The forest comes right up to the lines.
 
@@ -19,15 +19,15 @@ Let's look at two cases from 2018.
 
 **February 2018.** A storm with snow. Around 10 000 customers are left without power. Asturias's 112 emergency service names the cause: trees are falling and slopes are slipping.[^6] Repairs are slow because the crews can't get through: the same fallen trees are lying across the roads, and the passes are closed by snow. Once the power goes, the phone network goes too – the telecoms stations have lost their supply.[^6]
 
-**October 2018.** Heavy snow falls while the trees are still in leaf. The snow settles on the leaves, the crown grows heavy, and the tree snaps or is uprooted and falls onto the wires. Once again, fallen trees block the roads.[^7]
+**October 2018.** Heavy snow falls while the trees are still in leaf. The snow settles on the leaves and the trees come down. Once again, fallen trees block the roads, and the crews can't reach the lines.[^7]
 
 **The same trees both break the wires and stop the crews from reaching them.**
 
 ## It's not just Pajares
 
-- **USA.** Vegetation is the most common cause of outages. In severe storms, most of the damage comes from trees standing outside the right-of-way corridor.[^8] In Virginia, a review of more than 1100 cases found that almost half of the fallen trees had no visible defects before they fell.[^9] So we can't find such a tree by eye.
-- **United Kingdom.** Storm Arwen in 2021 left more than a million customers without power. Most of the damage was caused by wind and by trees on the lines.[^10]
-- **Finland.** Trees fall onto lines in the wind or under the weight of wet snow on their crowns. In the worst cases, between 100 and 400 thousand customers were left without power for a long time.[^11]
+- **USA.** Vegetation is the most common cause of outages. In extreme events, most of the damage often comes from trees standing outside the right-of-way corridor.[^8] In Virginia, a review of more than 1100 cases found that almost half of the fallen trees had no visible defects before they fell.[^9] So we can't find such a tree by eye.
+- **United Kingdom.** Storm Arwen in 2021 left nearly a million homes without power. Most of the damage was caused by wind and by trees on the lines.[^10]
+- **Finland.** Trees fall onto lines in the wind or under the weight of wet snow on the trees. In the worst cases, between 100 and 400 thousand customers were left without power for a long time.[^11]
 
 In Spain, the mechanism depends on the place. In Andalucía in winter 2026, the wind brought down 252 conductors, while there were 53 trees on lines.[^12] There, it's the wind itself that breaks the network. In Asturias in 2018, it was wet snow on trees.
 
@@ -43,7 +43,7 @@ There are a great many such trees along the lines. The company needs an order of
 
 ## What already exists
 
-People are working on this. Viesgo is building a vegetation growth model from two of its own LiDAR flights.[^14] Iberdrola is testing a forecast of tree falls that takes wind into account.[^15] Researchers have calculated forest growth from the national LiDAR surveys for the whole of Spain.[^16] In Norway, the fall of individual trees along lines is predicted from drone surveys.[^17]
+People are working on this. Viesgo is building a vegetation growth model from two LiDAR flights.[^14] Iberdrola is going to test a forecast of damage from falling trees that takes wind into account.[^15] Researchers have calculated forest growth from the national LiDAR surveys for the whole of peninsular Spain.[^16] In Norway, the fall of individual trees along lines is predicted from drone surveys.[^17]
 
 But the companies' data are closed, and their results haven't been published. We haven't found an open tool that anyone can check and repeat on their own site.
 
@@ -79,11 +79,11 @@ We work on two sites. Puerto de Pajares is the hardest place: slow-growing fores
 [^2]: AEMET, Avance climatológico de Asturias, January 2023. https://www.aemet.es/documentos/es/serviciosclimaticos/vigilancia_clima/resumenes_climat/ccaa/asturias/avance_climat_ast_ene_2023.pdf
 [^3]: Red Eléctrica, «El sistema eléctrico en Asturias», 2026. https://www.ree.es/sites/default/files/publication/2026/07/downloadable/folleto-asturias-digital.pdf
 [^4]: OKDiario, 30.10.2018 (Viesgo customers in Pajares). https://okdiario.com/espana/temporal-deja-sin-luz-tres-dias-mas-4-500-personas-asturias-3291859
-[^5]: Beato Bergua S. et al. 2017, Cuadernos Geográficos 56(1).
+[^5]: Beato Bergua S., Marino Alfonso J. L., Poblete Piedrabuena M. Á. 2017, Cuadernos Geográficos 56(1), 26-52.
 [^6]: 112 Asturias, February 2018. https://www.112asturias.es/112-asturias-coordinara-actuaciones-para-restablecimiento-suministro-electrico-telefonico
 [^7]: La Voz del Trubia, 29.10.2018. https://lavozdeltrubia.es/2018/10/29/somiedo-teverga-y-parte-de-quiros-siguen-sin-luz-por-el-temporal/
 [^8]: U.S. Department of Energy, Vegetation Management Resilience Investment Guide, 2024. https://www.energy.gov/sites/default/files/2024-11/111524_Vegetation_Management.pdf
-[^9]: Arboriculture & Urban Forestry, 2026. https://doi.org/10.48044/jauf.2026.016
+[^9]: Arboriculture & Urban Forestry 52(4), 404-431, 2026. https://doi.org/10.48044/jauf.2026.016
 [^10]: Ofgem, report on Storm Arwen. https://ofgem.gov.uk/publications/ofgem-publishes-full-report-following-six-month-review-networks-response-storm-arwen
 [^11]: World Energy Council, Severe Storms Finland. https://www.worldenergy.org/assets/downloads/Severe_Storms_Finland_2001_2007_Extreme_Weather_Conditions_DEC19.pdf
 [^12]: Endesa, winter 2026. https://www.endesa.com/es/prensa/sala-de-prensa/noticias/sector-energetico/resilencia-red-fenomenos-climaticos-extremos-invierno-2026
