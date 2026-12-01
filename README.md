@@ -10,7 +10,7 @@ Book 5 of the *From Field to Code* series. Written in Spanish and English.
 
 ## The question
 
-In storms, trees are one of the main causes of power outages, and many of them fall from outside the cleared corridor. To know which trees will reach the wires in a few years, we first need to know how fast the forest grows. Spain has flown the whole country with LiDAR three times (PNOA). Can these free surveys tell us how fast the canopy grows on any site, with an honest error, and where the old surveys cannot tell us anything?
+In storms, trees falling on power lines are a common cause of blackouts. The Spanish rule for overhead lines (ITC-LAT 07) asks which trees could reach the conductors, but not when they will. For that we need to know how fast the forest grows. Spain has flown the whole country with LiDAR three times (PNOA), each time with different sensors and different quality. Can these three free coverages measure how much the forest has grown, and tell real growth from survey error?
 
 We answer it step by step on the Pajares pass (Asturias and León) while building the open tool [`canopy-growth`](https://github.com/ElviraGD-lab/canopy-growth) ([DOI 10.5281/zenodo.23856842](https://doi.org/10.5281/zenodo.23856842)). No previous knowledge of LiDAR is needed: every idea is explained when it is first used, including the dead ends.
 
