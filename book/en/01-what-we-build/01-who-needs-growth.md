@@ -262,9 +262,9 @@ Ten years against thirty-seven. The distance in the regulation is the same, but 
 
 ## Notes and sources
 
-1. Real Decreto 223/2008 (Royal Decree), ITC-LAT 07, sections 5.2 (table 15) and 5.12.1; official consolidated text BOE-A-2008-5269: https://www.boe.es/eli/es/rd/2008/02/15/223/con – 2 December 2026. Explanations: Guía técnica de aplicación ITC-LAT 07, Ministry of Industry, April 2019, revision 2.
+1. Real Decreto 223/2008 (Royal Decree), ITC-LAT 07, sections 5.2 (table 15) and 5.12.1; official consolidated text BOE-A-2008-5269: https://www.boe.es/eli/es/rd/2008/02/15/223/con – 2 December 2026. Explanations: Guía técnica de aplicación ITC-LAT 07, Ministry of Industry, April 2019, revision 2: https://industria.gob.es/Calidad-Industrial/seguridadindustrial/instalacionesindustriales/lineas-alta-tension/Paginas/lineas-alta-tension.aspx
 2. MITECO. Cuarto Inventario Forestal Nacional, Principado de Asturias, table 926 «Media del incremento anual de altura por formación arbolada, especie, clase diamétrica, altitud y exposición», file `33-926.xls`. https://www.miteco.gob.es/es/biodiversidad/temas/inventarios-nacionales/inventario-forestal-nacional.html – our calculation, 1 December 2026.
 3. Principado de Asturias. Índice de tablas y mapas del IFN4 Asturias. https://www.asturias.es/documents/4911212/4919385/20240117-IFN4-indice-tablas-mapas.pdf/ee7edde7-e40f-7331-a482-58a1b76ba5ee – 1 December 2026.
-4. Instituto Geográfico Nacional. Especificaciones técnicas PNOA: 2010, version 100113; 2012, version 120117; rows «Precisión general altimétrica» and point density. PDF read 1 December 2026.
+4. Instituto Geográfico Nacional. Especificaciones técnicas PNOA: 2010, version 100113; 2012, version 120117; rows «Precisión general altimétrica» and point density. PDF read 1 December 2026. https://pnoa.ign.es/web/portal/pnoa-lidar/especificaciones-tecnicas
 5. CNIG, Instituto Geográfico Nacional. MDT02, 2nd coverage, sheets MTN25 0078-3 and 0103-1; elevations on a 2 m grid within the frame X 270,000–278,000, Y 4,759,000–4,767,000 (EPSG:25830); our calculation, 1 December 2026. https://centrodedescargas.cnig.es – «Obra derivada de MDT02-cob2 2015-2021 CC-BY 4.0 scne.es».
 6. Repository of the tool: https://github.com/ElviraGD-lab/canopy-growth – `README.md`; read 1 December 2026.
