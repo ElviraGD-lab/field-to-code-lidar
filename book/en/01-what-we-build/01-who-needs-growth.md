@@ -4,7 +4,7 @@ title: "Who needs the forest growth rate, and what for?"
 
 ## Where we left off
 
-So far we have only a question: can three PNOA coverages be used to measure how much the forest at Puerto de Pajares has grown, and to tell that growth from survey error? The `canopy-growth` repository has been created, but it holds only a skeleton: five tests and not a line of calculation. Of the data, the disk holds the third coverage of our square and one sheet of the first.
+So far we have only a question: can three PNOA coverages be used to measure how much the forest at Puerto de Pajares has grown, and to tell that growth from survey error? The `canopy-growth` repository has been created, but it holds only a skeleton: five tests and not a line of calculation.
 
 It is too early to sit down to code with this. A tool that calculates 'growth rate in general' is easy to write and hard to hand to anyone: it is unclear what accuracy is needed, over which patches and in what form. So first we work out who will use this number and what they will decide from it.
 
