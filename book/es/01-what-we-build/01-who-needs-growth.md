@@ -262,9 +262,9 @@ Diez años frente a treinta y siete. La distancia de la norma es una sola, pero 
 
 ## Notas y fuentes
 
-1. Real Decreto 223/2008, ITC-LAT 07, apartados 5.2 (tabla 15) y 5.12.1; texto consolidado oficial BOE-A-2008-5269: https://www.boe.es/eli/es/rd/2008/02/15/223/con — 02.12.2026. Aclaraciones: Guía técnica de aplicación ITC-LAT 07, Ministerio de Industria, abril de 2019, revisión 2.
+1. Real Decreto 223/2008, ITC-LAT 07, apartados 5.2 (tabla 15) y 5.12.1; texto consolidado oficial BOE-A-2008-5269: https://www.boe.es/eli/es/rd/2008/02/15/223/con — 02.12.2026. Aclaraciones: Guía técnica de aplicación ITC-LAT 07, Ministerio de Industria, abril de 2019, revisión 2: https://industria.gob.es/Calidad-Industrial/seguridadindustrial/instalacionesindustriales/lineas-alta-tension/Paginas/lineas-alta-tension.aspx
 2. MITECO. Cuarto Inventario Forestal Nacional, Principado de Asturias, tabla 926 «Media del incremento anual de altura por formación arbolada, especie, clase diamétrica, altitud y exposición», archivo `33-926.xls`. https://www.miteco.gob.es/es/biodiversidad/temas/inventarios-nacionales/inventario-forestal-nacional.html — cálculo propio, 01.12.2026.
 3. Principado de Asturias. Índice de tablas y mapas del IFN4 Asturias. https://www.asturias.es/documents/4911212/4919385/20240117-IFN4-indice-tablas-mapas.pdf/ee7edde7-e40f-7331-a482-58a1b76ba5ee — 01.12.2026.
-4. Instituto Geográfico Nacional. Especificaciones técnicas PNOA: 2010, versión 100113; 2012, versión 120117; filas «Precisión general altimétrica» y densidad de puntos. PDF consultado el 01.12.2026.
+4. Instituto Geográfico Nacional. Especificaciones técnicas PNOA: 2010, versión 100113; 2012, versión 120117; filas «Precisión general altimétrica» y densidad de puntos. PDF consultado el 01.12.2026. https://pnoa.ign.es/web/portal/pnoa-lidar/especificaciones-tecnicas
 5. CNIG, Instituto Geográfico Nacional. MDT02, 2.ª cobertura, hojas MTN25 0078-3 y 0103-1; altitudes sobre la malla de 2 m en el recuadro X 270 000–278 000, Y 4 759 000–4 767 000 (EPSG:25830); cálculo propio, 01.12.2026. https://centrodedescargas.cnig.es — «Obra derivada de MDT02-cob2 2015-2021 CC-BY 4.0 scne.es».
 6. Repositorio de la herramienta: https://github.com/ElviraGD-lab/canopy-growth — `README.md`; consultado el 01.12.2026.
