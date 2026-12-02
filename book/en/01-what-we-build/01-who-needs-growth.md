@@ -262,7 +262,7 @@ Ten years against thirty-seven. The distance in the regulation is the same, but 
 
 ## Notes and sources
 
-1. Real Decreto 223/2008, ITC-LAT 07, sections 5.2 and 5.12.1 (official text – BOE-A-2008-5269). Read from a reprint: https://normatia.com/es/normativa/reglamento-lineas-alta-tension/2025/instruccion-tecnica-complementaria-itc-lat-07-lineas-aereas-con-conductores/ – 1 December 2026.
+1. Real Decreto 223/2008 (Royal Decree), ITC-LAT 07, sections 5.2 (table 15) and 5.12.1; official consolidated text BOE-A-2008-5269: https://www.boe.es/eli/es/rd/2008/02/15/223/con – 2 December 2026. Explanations: Guía técnica de aplicación ITC-LAT 07, Ministry of Industry, April 2019, revision 2.
 2. MITECO. Cuarto Inventario Forestal Nacional, Principado de Asturias, table 926 «Media del incremento anual de altura por formación arbolada, especie, clase diamétrica, altitud y exposición», file `33-926.xls`. https://www.miteco.gob.es/es/biodiversidad/temas/inventarios-nacionales/inventario-forestal-nacional.html – our calculation, 1 December 2026.
 3. Principado de Asturias. Índice de tablas y mapas del IFN4 Asturias. https://www.asturias.es/documents/4911212/4919385/20240117-IFN4-indice-tablas-mapas.pdf/ee7edde7-e40f-7331-a482-58a1b76ba5ee – 1 December 2026.
 4. Instituto Geográfico Nacional. Especificaciones técnicas PNOA: 2010, version 100113; 2012, version 120117; rows «Precisión general altimétrica» and point density. PDF read 1 December 2026.
