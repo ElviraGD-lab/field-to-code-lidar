@@ -4,7 +4,7 @@ title: "¿Quién necesita la velocidad de crecimiento del bosque y para qué?"
 
 ## Dónde lo dejamos
 
-De momento solo tenemos una pregunta: si con las tres coberturas de PNOA se puede medir cuánto ha crecido el bosque junto a Puerto de Pajares y distinguir ese crecimiento del error del vuelo. El repositorio `canopy-growth` está creado, pero dentro solo hay un esqueleto: cinco tests y ni una línea de cálculo. De datos, en el disco están la tercera cobertura de nuestro cuadrado y una hoja de la primera.
+De momento solo tenemos una pregunta: si con las tres coberturas de PNOA se puede medir cuánto ha crecido el bosque junto a Puerto de Pajares y distinguir ese crecimiento del error del vuelo. El repositorio `canopy-growth` está creado, pero dentro solo hay un esqueleto: cinco tests y ni una línea de cálculo.
 
 Con esto es pronto para sentarse a escribir código. Una herramienta que calcula «la velocidad de crecimiento en general» es fácil de escribir y difícil de entregar a alguien: no se sabe qué precisión hace falta, en qué parcelas ni en qué forma. Por eso primero aclaramos quién va a usar ese número y qué va a decidir con él.
 
