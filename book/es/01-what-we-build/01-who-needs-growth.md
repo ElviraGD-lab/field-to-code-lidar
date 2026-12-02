@@ -163,7 +163,7 @@ Y lo último: los vuelos los hicieron contratistas distintos, en años distintos
 
 ## Dato curioso
 
-De las 341 filas del haya en la tabla 926, hay 47 con crecimiento negativo. Suman 287 árboles, y según las mediciones todos ellos se han hecho más bajos en estos años. Los árboles, claro, no encogen. En algún caso se rompió la punta, pero lo más frecuente es que sea simplemente un error. La altura de un haya de veinte metros se mide desde el suelo con una precisión peor que su crecimiento de varios años, y en un árbol lento la diferencia entre dos mediciones se va con facilidad a negativo. Es decir, los forestales con el hipsómetro resuelven el mismo problema que nosotros con el láser: buscan un cambio pequeño debajo de un error grande. Lo consiguen porque los árboles son muchos y el error es conocido. Nosotros iremos por el mismo camino.
+De las 341 filas del haya en la tabla 926, hay 47 con crecimiento negativo. Suman 287 árboles. Una fila de la tabla no es un árbol, sino un grupo de árboles de la misma clase diamétrica, la misma franja de altitud y la misma exposición, y en la fila figura el crecimiento medio del grupo. Así que en esos 47 grupos los árboles, según las mediciones, se han hecho más bajos de media: no necesariamente cada uno, pero en conjunto sale un número negativo. Los árboles, claro, no encogen. En algún caso se rompió la punta, pero lo más frecuente es que sea simplemente un error. La altura de un haya de veinte metros se mide desde el suelo con una precisión peor que su crecimiento de varios años, y en un árbol lento la diferencia entre dos mediciones se va con facilidad a negativo. Es decir, los forestales con el hipsómetro resuelven el mismo problema que nosotros con el láser: buscan un cambio pequeño debajo de un error grande. Lo consiguen porque los árboles son muchos y el error es conocido. Nosotros iremos por el mismo camino.
 
 ## Secretos del programador
 
@@ -214,7 +214,7 @@ La norma mira un solo momento y no dice cuándo dejará de cumplirse la distanci
 Porque dentro de nuestro cuadrado el crecimiento se multiplica por varias veces: por altitud, de 0,143 a 0,050 m/año, y a una misma altitud, por exposición, de 0,122 a 0,029. La media de la provincia es correcta para la provincia, pero la línea va por laderas concretas.
 ::::
 
-3. En la tabla hay 47 filas donde el haya «se ha hecho más baja». ¿Qué dice esto de nuestro problema con el LiDAR?
+3. En la tabla hay 47 filas donde el crecimiento medio del haya es negativo: el grupo de árboles se ha hecho de media «más bajo». ¿Qué dice esto de nuestro problema con el LiDAR?
 
 ::::{dropdown} Respuesta
 Que el crecimiento de un árbol lento puede ser menor que el error con el que se mide su altura, tanto desde el suelo como desde el avión. En una sola medición no se puede confiar. El sentido aparece cuando las mediciones son muchas y el error es conocido. Esa es la pregunta de nuestro libro.

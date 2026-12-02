@@ -1,5 +1,7 @@
 ---
 title: "From Field to Code: LiDAR from Scratch"
+site:
+  hide_footer_links: true
 ---
 
 Work with real point clouds and learn to think like an engineer.

@@ -163,7 +163,7 @@ And lastly: the surveys were made by different contractors, in different years, 
 
 ## Did you know
 
-In table 926, beech has 47 rows out of 341 where the growth is negative. They hold 287 trees, and according to the measurements all of them became shorter over those years. Trees do not shrink, of course. In some cases the top broke off, but more often it is simply error. The height of a twenty-metre beech is measured from the ground with an accuracy worse than its growth over several years, and for a slow tree the difference between two measurements easily goes negative. So foresters with a hypsometer are solving the same problem as we are with a laser: looking for a small change under a large error. They cope because there are many trees and the error is known. We will go the same way.
+In table 926, beech has 47 rows out of 341 where the growth is negative. They hold 287 trees. A row of the table is not one tree but a group of trees of the same diameter class, the same elevation belt and the same aspect, and the row gives the mean growth of the group. So in these 47 groups the trees, according to the measurements, became shorter on average: not necessarily every tree, but taken together the result is negative. Trees do not shrink, of course. In some cases the top broke off, but more often it is simply error. The height of a twenty-metre beech is measured from the ground with an accuracy worse than its growth over several years, and for a slow tree the difference between two measurements easily goes negative. So foresters with a hypsometer are solving the same problem as we are with a laser: looking for a small change under a large error. They cope because there are many trees and the error is known. We will go the same way.
 
 ## Programmer's secrets
 
@@ -214,7 +214,7 @@ The regulation looks at a single moment and does not say when the distance will 
 Because inside our square growth differs severalfold: by elevation from 0.143 to 0.050 m/year, and at one elevation by aspect from 0.122 to 0.029. The provincial mean is right for the province, but the line runs along particular slopes.
 ::::
 
-3. The table has 47 rows where beech 'became shorter'. What does this say about our LiDAR problem?
+3. The table has 47 rows where the mean growth of beech is negative: the group of trees 'became shorter' on average. What does this say about our LiDAR problem?
 
 ::::{dropdown} Answer
 That the growth of a slow tree can be smaller than the error with which its height is measured – both from the ground and from the air. A single measurement cannot be trusted. It starts to mean something when there are many measurements and the error is known. This is the question of our book.

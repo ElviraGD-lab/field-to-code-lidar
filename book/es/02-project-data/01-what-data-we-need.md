@@ -1,5 +1,7 @@
 ---
 title: "¿Qué datos necesita el proyecto y para qué sirve cada uno?"
+site:
+  hide_footer_links: true
 ---
 
 ## Dónde lo dejamos
