@@ -16,7 +16,7 @@ Behind this list stands one skill, and it is the reason for the whole undertakin
 
 ## What is not in the book
 
-We teach from scratch only our own subject: LiDAR, point clouds and PDAL. The Python language itself, working with QGIS through code, and statistics are covered in detail in other books of the series – *PyQGIS from Scratch* and *Spatial Statistics from Scratch*. When we need something from there, we use it and say which book explains it. But we still spell out every line of code in words on the spot: what it does and why it is written that way.
+We teach from scratch our own subject – LiDAR, point clouds and PDAL – and everything our result stands on. The statistics the project needs (median and NMAD, percentiles, least squares, the bootstrap), the slope and aspect of a hillside, and how a plugin for QGIS is built are also worked out here from scratch, in the lesson where we first need them. Other books of the series go deeper – *Spatial Statistics from Scratch* and *PyQGIS from Scratch*; the second one also teaches the Python language itself. We still spell out every line of code in words on the spot: what it does and why it is written that way.
 
 Nor is there an overview of everything LiDAR can do. Individual trees, buildings, drone surveys, terrestrial scanners – all of this exists, but our project does not need it, and we do not go there. What we do need, though, is worked through to the end.
 

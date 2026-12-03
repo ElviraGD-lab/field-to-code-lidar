@@ -16,7 +16,7 @@ Detrás de esta lista hay una sola habilidad, y por ella empezó todo: no fiarse
 
 ## Qué no hay en el libro
 
-Enseñamos desde cero solo lo nuestro: LiDAR, nubes de puntos y PDAL. El lenguaje Python, el trabajo con QGIS mediante código y la estadística se explican con detalle en otros libros de la serie: *PyQGIS from Scratch* y *Spatial Statistics from Scratch*. Cuando necesitemos algo de ellos, lo aplicaremos y diremos en qué libro está explicado. Aun así, descifraremos con palabras cada línea de código en el mismo sitio: qué hace y por qué está escrita así.
+Enseñamos desde cero lo nuestro —LiDAR, nubes de puntos y PDAL— y todo aquello sobre lo que se apoya nuestro resultado. La estadística que necesita el proyecto (mediana y NMAD, percentiles, mínimos cuadrados, bootstrap), la pendiente y la exposición de una ladera y la estructura de un complemento para QGIS también las explicamos aquí desde cero, en la lección en la que las necesitemos por primera vez. Otros libros de la serie las tratan con más profundidad: *Spatial Statistics from Scratch* y *PyQGIS from Scratch*; el segundo enseña además el propio lenguaje Python. Aun así, descifraremos con palabras cada línea de código en el mismo sitio: qué hace y por qué está escrita así.
 
 Tampoco hay aquí un repaso de todo lo que puede hacer el LiDAR. Árboles individuales, edificios, vuelos con dron, escáneres terrestres: todo eso existe, pero nuestro proyecto no lo necesita y no vamos por ahí. A cambio, lo que sí necesita está explicado hasta el final.
 
