@@ -1,0 +1,19 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {"name": "pajares_frame"},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-5.819261, 42.949015],
+          [-5.721550, 42.951382],
+          [-5.724721, 43.023161],
+          [-5.822545, 43.020789],
+          [-5.819261, 42.949015]
+        ]]
+      }
+    }
+  ]
+}
