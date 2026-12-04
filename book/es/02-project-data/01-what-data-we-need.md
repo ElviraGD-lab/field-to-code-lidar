@@ -67,7 +67,7 @@ Este es el resultado de la lección. Irá al repositorio `canopy-growth` como ar
 
 | Datos | Para qué | Quién los publica | Dónde [n] | Formato, sistema de coordenadas | Licencia | Atribución |
 |---|---|---|---|---|---|---|
-| Nubes PNOA-LiDAR, coberturas 1.ª a 3.ª, Asturias y Castilla y León | altitud del suelo y del bosque en tres fechas | IGN, CNIG | [1] | LAZ; ETRS89 / UTM 30N | CC BY 4.0 | «PNOA cedido por © Instituto Geográfico Nacional» |
+| Nubes PNOA-LiDAR, coberturas 1.ª a 3.ª, Asturias y Castilla y León | altitud del suelo y del bosque en tres fechas | IGN, CNIG | [1] | LAZ; ETRS89 / UTM 30N | CC BY 4.0 | `LiDAR-PNOA-cob1 2012 CC-BY 4.0 scne.es`: fórmula del CNIG, una por cobertura y año |
 | Tablas de pasadas y de calibración | fecha y sensor de cada pasada | IGN, CNIG | [1] | shapefile, PDF | CC BY 4.0 | la misma |
 | Especificaciones técnicas PNOA | errores admitidos de cada vuelo | IGN | [2] | PDF | CC BY 4.0 | la misma |
 | MDT02, 2.ª cobertura | comprobación de altitudes, pendientes, intervalos de altitud | IGN, CNIG | [1] | ráster de 2 m; ETRS89 / UTM 30N | CC BY 4.0 | «MDT02-cob2 2015-2021 CC-BY 4.0 scne.es» |
@@ -143,7 +143,7 @@ Antes de publicar ya no habrá quien las recuerde, y un error con la licencia es
 1. Queremos publicar en un artículo un mapa de la altura del dosel construido con nubes del PNOA, con las líneas de OpenStreetMap por encima. ¿Qué atribuciones hacen falta? ¿Tiene que salir el propio mapa con ODbL? ¿Y si publicamos la posición de los apoyos que hemos precisado como un archivo de datos aparte?
 
 ::::{dropdown} Respuesta
-Bajo el mapa hacen falta dos atribuciones: «PNOA cedido por © Instituto Geográfico Nacional», indicando la licencia CC BY 4.0 y que con los datos hemos construido la altura del dosel, y «© OpenStreetMap contributors». El mapa en sí es una imagen y no una base de datos, así que no hace falta publicarlo con ODbL, pero la atribución es obligatoria. El archivo con los apoyos precisados es una base hecha a partir de la base de OSM, así que tiene que salir con ODbL.
+Bajo el mapa hacen falta dos atribuciones: `Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es` —la fórmula del CNIG para lo que se construye con los datos, que ya indica la licencia y que el mapa es derivado (para otra cobertura, su número y año)— y «© OpenStreetMap contributors». El mapa en sí es una imagen y no una base de datos, así que no hace falta publicarlo con ODbL, pero la atribución es obligatoria. El archivo con los apoyos precisados es una base hecha a partir de la base de OSM, así que tiene que salir con ODbL.
 ::::
 
 2. La densidad del vuelo de Asturias es: primera cobertura, 0,5 puntos/m²; segunda, 1; tercera, 5. ¿Cuántos puntos caen de media en una celda de 20 × 20 m en cada cobertura?

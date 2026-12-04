@@ -65,7 +65,7 @@ This is the result of the lesson. It will go into the `canopy-growth` repository
 
 | Data | What for | Published by | Where [n] | Format, coordinate system | Licence | Attribution |
 |---|---|---|---|---|---|---|
-| PNOA-LiDAR point clouds, coverages 1–3, Asturias and Castilla y León | ground and forest height at three dates | IGN, CNIG | [1] | LAZ; ETRS89 / UTM 30N | CC BY 4.0 | «PNOA cedido por © Instituto Geográfico Nacional» |
+| PNOA-LiDAR point clouds, coverages 1–3, Asturias and Castilla y León | ground and forest height at three dates | IGN, CNIG | [1] | LAZ; ETRS89 / UTM 30N | CC BY 4.0 | `LiDAR-PNOA-cob1 2012 CC-BY 4.0 scne.es` – CNIG wording, one per coverage and year |
 | Strip and calibration tables | date and instrument of each strip | IGN, CNIG | [1] | shapefile, PDF | CC BY 4.0 | the same |
 | PNOA technical specifications | permitted errors of each survey | IGN | [2] | PDF | CC BY 4.0 | the same |
 | MDT02, 2nd coverage | checking heights, slopes, elevation belts | IGN, CNIG | [1] | 2 m raster; ETRS89 / UTM 30N | CC BY 4.0 | «MDT02-cob2 2015-2021 CC-BY 4.0 scne.es» |
@@ -141,7 +141,7 @@ Before publication they can no longer be recalled, and a mistake with a licence 
 1. We want to publish in a paper a map of canopy height built from PNOA clouds, with lines from OpenStreetMap on top of it. Which attributions are needed? Must the map itself be released under ODbL? And what if we publish our refined position of the towers as a separate data file?
 
 ::::{dropdown} Answer
-Under the map two attributions are needed: «PNOA cedido por © Instituto Geográfico Nacional», stating the CC BY 4.0 licence and that we built the canopy height from the data, and '© OpenStreetMap contributors'. The map itself is an image, not a database, so it does not need to be released under ODbL, but the attribution is compulsory. The file with the refined towers is a database made from the OSM database, so it must be released under ODbL.
+Under the map two attributions are needed: `Obra derivada de LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es` – the CNIG wording for something built from the data, which already states the licence and that the map is derived (for another coverage, its number and year) – and '© OpenStreetMap contributors'. The map itself is an image, not a database, so it does not need to be released under ODbL, but the attribution is compulsory. The file with the refined towers is a database made from the OSM database, so it must be released under ODbL.
 ::::
 
 2. Survey density for Asturias: first coverage – 0.5 points/m², second – 1, third – 5. How many points on average fall in a 20 × 20 m cell in each coverage?
