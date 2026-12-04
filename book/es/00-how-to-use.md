@@ -70,7 +70,7 @@ El libro es abierto y vive en el repositorio [field-to-code-lidar](https://githu
 
 Si encuentras un error, en el texto, en un número o en un código que no arranca, escríbenos. Para el libro, en [los Issues de su repositorio](https://github.com/ElviraGD-lab/field-to-code-lidar/issues/new): la página, qué está mal y, si lo sabes, cómo debería ser. Para un código que no funciona, añade el comando, el texto completo del error, tu sistema y las versiones de PDAL y Python. Los errores de la propia herramienta van a los Issues de `canopy-growth`.
 
-Los datos de PNOA que usamos pertenecen al Instituto Geográfico Nacional, y su mención es obligatoria: «PNOA cedido por © Instituto Geográfico Nacional».
+Los datos de PNOA que usamos pertenecen al Instituto Geográfico Nacional, y su mención es obligatoria. El CNIG da la fórmula exacta en la página de cada cobertura: para las nubes, `LiDAR-PNOA-cob<cobertura> <año> CC-BY 4.0 scne.es` —por ejemplo, `LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es`— y para lo que construimos con ellas, las mismas palabras precedidas de `Obra derivada de`.
 
 ## Notas y fuentes
 

@@ -70,7 +70,7 @@ The book is open and lives in the repository [field-to-code-lidar](https://githu
 
 If you find a mistake – in the text, in a number, in code that does not run – please let us know. For the book this goes to the [Issues of its repository](https://github.com/ElviraGD-lab/field-to-code-lidar/issues/new): the page, what is wrong and, if you know, how it should be. For code that does not work, add the command, the full text of the error, your operating system and the versions of PDAL and Python. Mistakes in the tool itself go to the Issues of `canopy-growth`.
 
-The PNOA data we use belong to the National Geographic Institute of Spain, and the credit line is compulsory: «PNOA cedido por © Instituto Geográfico Nacional».
+The PNOA data we use belong to the National Geographic Institute of Spain, and the credit line is compulsory. CNIG gives its exact wording on the page of each coverage: for the point clouds, `LiDAR-PNOA-cob<coverage> <year> CC-BY 4.0 scne.es` – for example `LiDAR-PNOA-cob3 2022-2025 CC-BY 4.0 scne.es` – and for anything we build from them, the same words after `Obra derivada de`.
 
 ## Notes and sources
 
