@@ -38,8 +38,8 @@ Los plazos de los lotes son ventanas, a veces de un año. Y cuándo pasó el avi
 | León | 1.ª | octubre — noviembre de 2010 | 26 de octubre de 2010 | 0,5 | comienzo de la caída de la hoja |
 | Asturias | 2.ª | noviembre de 2020 — julio de 2021 | fecha no indicada en las tablas | 1 | desconocido |
 | León | 2.ª | junio — octubre de 2021 | 19 de julio de 2021, una pasada el 7 de octubre | 2 | sí |
-| Asturias | 3.ª | mayo de 2024 — febrero de 2026 | 19 de agosto de 2024, una pasada repetida el 3 de agosto de 2025 | 5 | sí |
-| León | 3.ª | septiembre de 2025 — marzo de 2026 | 18, 26 y 30 de septiembre de 2025 | 5 | sí |
+| Asturias | 3.ª | mayo de 2024 — febrero de 2026 | 19 de agosto de 2024, dos pasadas el 3 de agosto de 2025 | 5 | sí |
+| León | 3.ª | septiembre de 2025 — marzo de 2026 | 26 y 30 de septiembre de 2025 | 5 | sí |
 
 En esta tabla ya se ve dónde nos esperan las dificultades.
 
