@@ -113,7 +113,7 @@ Tanase y sus coautores compararon el LiDAR del PNOA con el láser espacial GEDI.
 
 Un artículo científico no se lee de principio a fin. Primero el resumen. Luego la tabla con los datos: dónde, cuándo, con qué densidad. Luego los resultados con números. Y siempre el apartado de limitaciones, normalmente hacia el final: ahí los propios autores escriben dónde flojea su trabajo.
 
-En un PDF ayuda la búsqueda, Cmd+F en Mac y Ctrl+F en Windows. Buscamos las palabras inglesas que delatan un error: `offset`, `bias`, `leaf-off`, `density`, `excluded`. La palabra `excluded`, en el trabajo de Tanase, nos lleva directamente a Galicia.
+En un PDF ayuda la búsqueda, Cmd+F en Mac y Ctrl+F en Windows. Busca las palabras inglesas que delatan un error: `offset`, `bias`, `leaf-off`, `density`, `excluded`. La palabra `excluded`, en el trabajo de Tanase, te lleva directamente a Galicia.
 
 Los trabajos nuevos sobre un tema se encuentran avanzando desde el antiguo. En Google Scholar, debajo de cada artículo hay un enlace «Cited by»: son todos los que lo han citado después.
 

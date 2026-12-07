@@ -183,9 +183,9 @@ The year in a tile name and the flight date sometimes differ a great deal. The s
 
 ## Programmer's secrets
 
-- **The tile name is an address.** From it, without a map, you can tell where the tile is and what its neighbours are. We keep the file names as the centre gave them and do not rename them.
+- **The tile name is an address.** From it, without a map, you can tell where the tile is and what its neighbours are. Keep the file names as the centre gave them, and do not rename them.
 - **Count before and after.** Before the download, know how many files should arrive (186); after the download, count the files in each folder. If they match, you can carry on.
-- **We remove the extras by a rule.** Colour versions and duplicates from another zone are removed using a list that can be checked, not by eye.
+- **Remove the extras by a rule.** Remove colour versions and duplicates from another zone using a list that can be checked, not by eye.
 
 ## New terms
 

@@ -89,9 +89,9 @@ By design, PNOA should survey the country every five years. In practice the gaps
 
 ## Programmer's secrets
 
-The plan is written before the code, and written so that each step has a clear input and output. For example, the input of step 2 is the point clouds and the stable surfaces, and the output is a correction for each survey. Later each step will become a separate function, and the plan already suggests what it will look like.
+Write the plan before the code, and write it so that each step has a clear input and output. For example, the input of step 2 is the point clouds and the stable surfaces, and the output is a correction for each survey. Later each step will become a separate function, and the plan already suggests what it will look like.
 
-The plan is kept in a file next to the code. When something is wrong in the result, the plan shows which step to look in: if the middle survey did not lie on the straight line, the error is somewhere in steps 1–5, not in the rate calculation.
+Keep the plan in a file next to the code. When something is wrong in the result, the plan shows which step to look in: if the middle survey did not lie on the straight line, the error is somewhere in steps 1–5, not in the rate calculation.
 
 ## New terms
 

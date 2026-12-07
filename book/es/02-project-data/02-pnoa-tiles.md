@@ -185,9 +185,9 @@ El año del nombre de la hoja y la fecha del vuelo a veces se separan mucho. El 
 
 ## Secretos del programador
 
-- **El nombre de la hoja es su dirección.** Por él se sabe sin mapa dónde está la hoja y cuáles son sus vecinas. Dejamos los nombres de los archivos tal como los da el centro y no los renombramos.
+- **El nombre de la hoja es su dirección.** Por él se sabe sin mapa dónde está la hoja y cuáles son sus vecinas. Deja los nombres de los archivos tal como los da el centro, y no les cambies el nombre.
 - **Cuenta antes y después.** Antes de descargar, sabes cuántos tienen que llegar (186); después de descargar, cuenta los archivos de cada carpeta. Si coinciden, puedes seguir trabajando.
-- **Lo que sobra lo quitamos con una regla.** Las variantes de color y los duplicados del otro huso se quitan según una lista que se pueda comprobar, no a ojo.
+- **Quita lo que sobra con una regla.** Las variantes de color y los duplicados del otro huso se quitan según una lista que se pueda comprobar, no a ojo.
 
 ## Términos nuevos
 
