@@ -84,8 +84,8 @@ The licence of the forest map turned up where nobody looks for it. The page of t
 ## Programmer's secrets
 
 - **No licence on the page – look in the metadata catalogue.** For Spanish public data this is the IDEE catalogue: the record of the dataset, the constraints section.
-- **The data table lives next to the code**, in the tool's repository. The code and the description of its data change together.
-- **The repository holds not the data but the way to get them.** Clouds weigh gigabytes; the repository records where and how to get them.
+- **Keep the data table next to the code**, in the tool's repository. The code and the description of its data change together.
+- **Put the way to get the data into the repository, not the data themselves.** Clouds weigh gigabytes; the repository holds where and how to get them.
 - **Write the licence as a standard code.** Licences have short SPDX names: `CC-BY-4.0`, `ODbL-1.0`. Programs that check licences understand exactly these.
 - **Copy the attribution word for word**, as the source asks for it, rather than paraphrasing it in your own words.
 

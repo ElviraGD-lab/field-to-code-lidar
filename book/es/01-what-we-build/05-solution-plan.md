@@ -89,9 +89,9 @@ Según lo previsto, el PNOA debería volar el país cada cinco años. En la prá
 
 ## Secretos del programador
 
-El plan se escribe antes que el código, y se escribe de modo que cada paso tenga una entrada y una salida claras. Por ejemplo, a la entrada del paso 2 están las nubes de puntos y las superficies estables, y a la salida, la corrección de cada vuelo. Después, cada paso será una función aparte, y el plan ya sugiere cómo será.
+El plan se escribe antes que el código, y se escribe de modo que cada paso tenga una entrada y una salida claras. Por ejemplo, a la entrada del paso 2 están las nubes de puntos y las superficies estables, y a la salida, la corrección de cada vuelo. Después, cada paso será una función aparte, y el plan ya te sugiere cómo será.
 
-El plan se guarda en un archivo junto al código. Cuando algo falla en el resultado, el plan dice en qué paso buscar: si el vuelo intermedio no ha caído sobre la recta, el error está en algún punto de los pasos 1–5, no en el cálculo de la velocidad.
+Guarda el plan en un archivo junto al código. Cuando algo falla en el resultado, el plan te dice en qué paso buscar: si el vuelo intermedio no ha caído sobre la recta, el error está en algún punto de los pasos 1–5, no en el cálculo de la velocidad.
 
 ## Términos nuevos
 

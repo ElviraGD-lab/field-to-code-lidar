@@ -111,9 +111,9 @@ Tanase and colleagues compared PNOA LiDAR with the GEDI spaceborne laser. Across
 
 ## Programmer's secrets
 
-A scientific paper is not read from start to finish. First the abstract. Then the table with the data: where, when, what density. Then the results with numbers. And always the section on limitations, usually near the end: there the authors themselves write where their work is weak.
+Do not read a scientific paper from start to finish. Read the abstract first. Then the table with the data: where, when, what density. Then the results with numbers. And always the section on limitations, usually near the end: there the authors themselves write where their work is weak.
 
-In a PDF, search helps: Cmd+F on macOS and Ctrl+F on Windows. We search for the English words that give an error away: `offset`, `bias`, `leaf-off`, `density`, `excluded`. In the study by Tanase, the word `excluded` leads straight to Galicia.
+In a PDF, search helps: Cmd+F on macOS and Ctrl+F on Windows. Search for the English words that give an error away: `offset`, `bias`, `leaf-off`, `density`, `excluded`. In the study by Tanase, the word `excluded` leads straight to Galicia.
 
 Newer studies on the topic are found by going forward from an older one. In Google Scholar, under a paper, there is a 'Cited by' link: these are all the papers that cited it later.
 
