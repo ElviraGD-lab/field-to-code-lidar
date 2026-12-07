@@ -38,8 +38,8 @@ The lot dates are windows, sometimes a year long. When the aircraft flew over ou
 | León | 1st | October – November 2010 | 26 October 2010 | 0.5 | start of leaf fall |
 | Asturias | 2nd | November 2020 – July 2021 | date not given in the tables | 1 | unknown |
 | León | 2nd | June – October 2021 | 19 July 2021, one strip on 7 October | 2 | yes |
-| Asturias | 3rd | May 2024 – February 2026 | 19 August 2024, one strip reflown on 3 August 2025 | 5 | yes |
-| León | 3rd | September 2025 – March 2026 | 18, 26 and 30 September 2025 | 5 | yes |
+| Asturias | 3rd | May 2024 – February 2026 | 19 August 2024, two strips on 3 August 2025 | 5 | yes |
+| León | 3rd | September 2025 – March 2026 | 26 and 30 September 2025 | 5 | yes |
 
 This table already shows where difficulties are waiting for us.
 

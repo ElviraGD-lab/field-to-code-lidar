@@ -35,10 +35,6 @@ project:
             - file: es/01-what-we-build/01-who-needs-growth.md
             - file: es/01-what-we-build/02-what-is-lidar.md
             - file: es/01-what-we-build/03-pnoa-surveys.md
-        - title: "2. Datos del proyecto y puesto de trabajo"
-          children:
-            - file: es/02-project-data/01-what-data-we-need.md
-            - file: es/02-project-data/02-pnoa-tiles.md
     - title: English
       children:
         - file: en/index.md
@@ -49,10 +45,6 @@ project:
             - file: en/01-what-we-build/01-who-needs-growth.md
             - file: en/01-what-we-build/02-what-is-lidar.md
             - file: en/01-what-we-build/03-pnoa-surveys.md
-        - title: "2. Project data and workspace"
-          children:
-            - file: en/02-project-data/01-what-data-we-need.md
-            - file: en/02-project-data/02-pnoa-tiles.md
 site:
   template: book-theme
   options:
