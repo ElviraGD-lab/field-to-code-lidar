@@ -57,6 +57,22 @@ project:
           children:
             - file: en/02-project-data/01-what-data-we-need.md
             - file: en/02-project-data/02-pnoa-tiles.md
+    - title: Русский
+      children:
+        - file: ru/index.md
+        - file: ru/00-prologue.md
+        - file: ru/00-how-to-use.md
+        - title: "1. Задача, что сделано до нас и план"
+          children:
+            - file: ru/01-what-we-build/01-who-needs-growth.md
+            - file: ru/01-what-we-build/02-what-is-lidar.md
+            - file: ru/01-what-we-build/03-pnoa-surveys.md
+            - file: ru/01-what-we-build/04-earlier-work.md
+            - file: ru/01-what-we-build/05-solution-plan.md
+        - title: "2. Данные проекта и рабочее место"
+          children:
+            - file: ru/02-project-data/01-what-data-we-need.md
+            - file: ru/02-project-data/02-pnoa-tiles.md
 site:
   template: book-theme
   options:

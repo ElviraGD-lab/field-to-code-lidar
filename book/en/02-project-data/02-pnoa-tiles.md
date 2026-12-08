@@ -1,5 +1,7 @@
 ---
 title: "How are PNOA tiles organised, and how do we download all the tiles for the project?"
+site:
+  hide_footer_links: true
 ---
 
 ## Where we left off
