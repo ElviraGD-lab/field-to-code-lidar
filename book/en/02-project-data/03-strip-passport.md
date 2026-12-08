@@ -1,5 +1,7 @@
 ---
 title: "What do we know about each survey strip?"
+site:
+  hide_footer_links: true
 ---
 
 ## Where we left off
