@@ -37,7 +37,7 @@ Salen ocho conjuntos. De seis de ellos ya sabemos de dónde salen. Hay dos nuevo
 
 **Los datos de la segunda zona, Galicia.** Según el plan, es la ejecución a ciegas: el código y los ajustes se fijan antes de abrir esos datos. Si los tomamos ahora y los miramos, la ejecución ya no será a ciegas. Galicia entrará en la tabla en el capítulo 17.
 
-**Los mapas de altura del bosque por satélite.** En la revisión vimos lo mucho más gruesos que son que el LiDAR: los mapas globales tienen un error de 2,9–7,8 m, y GEDI sobrestimaba en España la altura en 5,9 m de media. Para un crecimiento de decenas de centímetros al año no sirven.
+**Los mapas de altura del bosque por satélite.** En la revisión vimos lo mucho más gruesos que son que el LiDAR: los mapas globales se separan del LiDAR del PNOA 2,9–7,8 m, y GEDI daba el bosque más alto en todas las comunidades comparadas, en Asturias 6,7 m de media. Para un crecimiento de decenas de centímetros al año no sirven.
 
 **Los vuelos que las compañías eléctricas encargan para sus líneas.** Son datos cerrados, y nosotros prometimos que cada número nuestro se puede volver a calcular.
 

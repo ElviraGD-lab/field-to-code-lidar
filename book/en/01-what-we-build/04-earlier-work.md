@@ -107,7 +107,7 @@ In the studies we read, the first and second PNOA coverages have already been co
 
 ## Did you know
 
-Tanase and colleagues compared PNOA LiDAR with the GEDI spaceborne laser. Across mainland Spain, GEDI overestimated forest height by 5.9 m on average [5]. Global satellite height maps have a mean error of 2.9–7.8 m, PNOA LiDAR 1.6–3.7 m [5]. For growth of tens of centimetres a year, the satellite is still too coarse, while airborne LiDAR is not.
+Tanase and colleagues compared PNOA LiDAR with the GEDI spaceborne laser. In all eight regions where the comparison was made, GEDI showed the forest taller than LiDAR did: on average by 1.9 m in Madrid up to 6.7 m in Asturias [5]. The text of the paper says '+5.9 m', but that average does not follow from its own table 6: the mean of the eight regions is about 3.5 m (our calculation). Global satellite height maps differ from PNOA LiDAR by 2.9–7.8 m on average [5]. For growth of tens of centimetres a year, the satellite is still too coarse, while airborne LiDAR is not.
 
 ## Programmer's secrets
 
@@ -135,6 +135,8 @@ Newer studies on the topic are found by going forward from an older one. In Goog
 **A number is taken from the abstract without its conditions.** '0.33 m/year' holds for Atlantic forests, without Galicia, measured as P98, between the first and second coverages. Without these conditions the number is misleading.
 
 **A preprint is taken for a checked result.** A preprint has not been through peer review, and its conclusions may still change. In the table we marked it as such.
+
+**A number from the abstract is not checked against the table.** In the abstract by Tanase and colleagues, the error of 1.6–3.7 m is attributed to PNOA LiDAR heights. But in the results section it is the difference between the satellite map by Su and colleagues and PNOA LiDAR [5]. The '+5.9 m' for GEDI in the abstract does not match table 6 either. So we take numbers from the tables and results and check the abstract against them.
 
 **Different quantities are compared.** The growth of a tree in the inventory and the P98 growth of a plot are different measurements. Before being surprised at the difference, check whether the same thing was measured.
 
@@ -190,4 +192,4 @@ A height offset of one survey, as in the study by Riofrío and colleagues. If th
 2. Riofrío J. et al. 2022. *Canadian Journal of Forest Research* 52: 1334–1352. https://doi.org/10.1139/cjfr-2022-0055; open PDF: https://www.cclmportal.ca/sites/default/files/2023-08/cjfr-2022-0055.pdf – 7 December 2026.
 3. Zhao K., Suarez J. C., Garcia M., Hu T., Wang C., Londo A. 2018. Utility of multitemporal lidar for forest and carbon monitoring: tree growth, biomass dynamics, and carbon flux. *Remote Sensing of Environment* 204: 883–897. https://doi.org/10.1016/j.rse.2017.09.007 – abstract, 7 December 2026.
 4. Gretler et al. 2026. EGUsphere preprint egusphere-2026-1689, discussion opened 31 March 2026. https://doi.org/10.5194/egusphere-2026-1689 – 7 December 2026.
-5. Tanase M. A., Martini J. P., Garcia Garcia D., Zavala M. Á., Ruiz-Benito P. 2026. Forest structure and its changes from multi-temporal lidar data: a homogeneously derived database for peninsular Spain. *Annals of Forest Research* 69(1): 3–20. https://doi.org/10.15287/afr.2026.4341 – full text, table 1, Results sections, 7 December 2026.
+5. Tanase M. A., Martini J. P., Garcia Garcia D., Zavala M. Á., Ruiz-Benito P. 2026. Forest structure and its changes from multi-temporal lidar data: a homogeneously derived database for peninsular Spain. *Annals of Forest Research* 69(1): 3–20. https://doi.org/10.15287/afr.2026.4341; article page: https://afrjournal.org/index.php/afr/article/view/4341 (as of 8 December 2026 the DOI link leads to a journal address that does not work) – full text, tables 1 and 6, Results section, 8 December 2026.

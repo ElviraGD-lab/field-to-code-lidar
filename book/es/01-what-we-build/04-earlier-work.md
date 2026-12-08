@@ -107,7 +107,7 @@ En los trabajos que hemos leído, la primera y la segunda cobertura del PNOA ya 
 
 ## Dato curioso
 
-Tanase y sus coautores compararon el LiDAR del PNOA con el láser espacial GEDI. GEDI sobrestimaba la altura del bosque en toda la España peninsular en 5,9 m de media [5]. Los mapas globales de altura por satélite tienen un error medio de 2,9–7,8 m, y el LiDAR del PNOA, de 1,6–3,7 m [5]. Para un crecimiento de decenas de centímetros al año, el satélite todavía es demasiado grueso, y el LiDAR aerotransportado no.
+Tanase y sus coautores compararon el LiDAR del PNOA con el láser espacial GEDI. En las ocho comunidades donde se hizo la comparación, GEDI daba el bosque más alto que el LiDAR: de media, entre 1,9 m en Madrid y 6,7 m en Asturias [5]. En el texto del artículo pone «+5,9 m», pero esa media no sale de su propia tabla 6: la media de las ocho comunidades es de unos 3,5 m (cálculo propio). Los mapas globales de altura por satélite se separan del LiDAR del PNOA entre 2,9 y 7,8 m de media [5]. Para un crecimiento de decenas de centímetros al año, el satélite todavía es demasiado grueso, y el LiDAR aerotransportado no.
 
 ## Secretos del programador
 
@@ -135,6 +135,8 @@ Los trabajos nuevos sobre un tema se encuentran avanzando desde el antiguo. En G
 **Se ha tomado un número del resumen sin sus condiciones.** «0,33 m/año» es correcto para los bosques atlánticos, sin Galicia, con el P98, entre la primera y la segunda cobertura. Sin estas condiciones, el número induce a error.
 
 **Se ha tomado un preprint por un resultado comprobado.** Un preprint no ha pasado la revisión por pares, y sus conclusiones todavía pueden cambiar. En la tabla lo hemos marcado así.
+
+**No se ha cotejado un número del resumen con la tabla.** En el resumen de Tanase y sus coautores, el error de 1,6–3,7 m se atribuye a las alturas del LiDAR del PNOA. Pero en el apartado de resultados es la diferencia entre el mapa por satélite de Su y sus coautores y el LiDAR del PNOA [5]. El «+5,9 m» de GEDI del resumen tampoco cuadra con la tabla 6. Por eso los números los tomamos de las tablas y de los resultados, y cotejamos el resumen con ellos.
 
 **Se comparan magnitudes distintas.** El crecimiento de un árbol del inventario y el crecimiento del P98 de una parcela son mediciones distintas. Antes de sorprenderte por la diferencia, comprueba si se ha medido lo mismo.
 
@@ -190,4 +192,4 @@ El desplazamiento de un vuelo en altitud, como en el trabajo de Riofrío y sus c
 2. Riofrío J. et al. 2022. *Canadian Journal of Forest Research* 52: 1334–1352. https://doi.org/10.1139/cjfr-2022-0055; PDF abierto: https://www.cclmportal.ca/sites/default/files/2023-08/cjfr-2022-0055.pdf — 07.12.2026.
 3. Zhao K., Suarez J. C., Garcia M., Hu T., Wang C., Londo A. 2018. Utility of multitemporal lidar for forest and carbon monitoring: tree growth, biomass dynamics, and carbon flux. *Remote Sensing of Environment* 204: 883–897. https://doi.org/10.1016/j.rse.2017.09.007 — resumen, 07.12.2026.
 4. Gretler et al. 2026. Preprint EGUsphere egusphere-2026-1689, discusión abierta el 31.03.2026. https://doi.org/10.5194/egusphere-2026-1689 — 07.12.2026.
-5. Tanase M. A., Martini J. P., Garcia Garcia D., Zavala M. Á., Ruiz-Benito P. 2026. Forest structure and its changes from multi-temporal lidar data: a homogeneously derived database for peninsular Spain. *Annals of Forest Research* 69(1): 3–20. https://doi.org/10.15287/afr.2026.4341 — texto completo, tabla 1, apartados Results, 07.12.2026.
+5. Tanase M. A., Martini J. P., Garcia Garcia D., Zavala M. Á., Ruiz-Benito P. 2026. Forest structure and its changes from multi-temporal lidar data: a homogeneously derived database for peninsular Spain. *Annals of Forest Research* 69(1): 3–20. https://doi.org/10.15287/afr.2026.4341; página del artículo: https://afrjournal.org/index.php/afr/article/view/4341 (a 08.12.2026 el enlace DOI lleva a una dirección de la revista que no funciona) — texto completo, tablas 1 y 6, apartado Results, 08.12.2026.

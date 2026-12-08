@@ -85,7 +85,7 @@ One row is added to the specification table:
 
 ## Did you know
 
-By design, PNOA should survey the country every five years. In practice the gaps between coverages are often longer [4]. The first coverage was flown from 2009 to 2015, the second from 2015 to 2021 [7]. For our task this is rather a stroke of luck: the main 2012–2024 series has twelve growing seasons, and a long interval, as we have seen, divides the error over more years.
+By design, PNOA should survey the country every five years. In practice the gaps between coverages are often longer [4]. According to the tables of lots, the first coverage was flown from April 2008 to May 2016, the second from July 2015 to October 2021 [7], [8]. For our task this is rather a stroke of luck: the main 2012–2024 series has twelve growing seasons, and a long interval, as we have seen, divides the error over more years.
 
 ## Programmer's secrets
 
@@ -161,7 +161,8 @@ In the new survey the canopy height comes out 0.3 m larger, and the subtraction 
 1. Riofrío J. et al. 2022. *Canadian Journal of Forest Research* 52: 1334–1352. https://doi.org/10.1139/cjfr-2022-0055; open PDF: https://www.cclmportal.ca/sites/default/files/2023-08/cjfr-2022-0055.pdf – 7 December 2026.
 2. Zhao K., Suarez J. C., Garcia M., Hu T., Wang C., Londo A. 2018. Utility of multitemporal lidar for forest and carbon monitoring: tree growth, biomass dynamics, and carbon flux. *Remote Sensing of Environment* 204: 883–897. https://doi.org/10.1016/j.rse.2017.09.007 – abstract, 7 December 2026.
 3. Gretler et al. 2026. EGUsphere preprint egusphere-2026-1689. https://doi.org/10.5194/egusphere-2026-1689 – 7 December 2026.
-4. Tanase M. A., Martini J. P., Garcia Garcia D., Zavala M. Á., Ruiz-Benito P. 2026. Forest structure and its changes from multi-temporal lidar data: a homogeneously derived database for peninsular Spain. *Annals of Forest Research* 69(1): 3–20, section Lidar data and table 1. https://doi.org/10.15287/afr.2026.4341 – 7 December 2026.
+4. Tanase M. A., Martini J. P., Garcia Garcia D., Zavala M. Á., Ruiz-Benito P. 2026. Forest structure and its changes from multi-temporal lidar data: a homogeneously derived database for peninsular Spain. *Annals of Forest Research* 69(1): 3–20, section Lidar data and table 1. https://doi.org/10.15287/afr.2026.4341; article page: https://afrjournal.org/index.php/afr/article/view/4341 – 8 December 2026.
 5. MITECO. Cuarto Inventario Forestal Nacional, Principado de Asturias, table 926, file `33-926.xls`. https://www.miteco.gob.es/es/biodiversidad/temas/inventarios-nacionales/inventario-forestal-nacional.html – our calculation, 1 December 2026.
 6. Instituto Geográfico Nacional. Especificaciones técnicas PNOA 2012, version 120117, «Precisión general altimétrica». https://pnoa.ign.es/web/portal/pnoa-lidar/especificaciones-tecnicas – 1 December 2026.
-7. PNOA, Instituto Geográfico Nacional. PNOA-LiDAR: Presentación. https://pnoa.ign.es/web/portal/pnoa-lidar/presentacion – 7 December 2026.
+7. PNOA, IGN. PNOA-LiDAR: Primera cobertura, table of lots (first flight – CAT, last – AND SW). https://pnoa.ign.es/web/portal/pnoa-lidar/primera-cobertura – 8 December 2026.
+8. PNOA, IGN. PNOA-LiDAR: Segunda cobertura, table of lots. https://pnoa.ign.es/web/portal/pnoa-lidar/segunda-cobertura – 8 December 2026.

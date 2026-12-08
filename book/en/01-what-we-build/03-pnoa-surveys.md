@@ -14,17 +14,19 @@ What PNOA is, which laser surveys it has made over Puerto de Pajares and when. A
 
 PNOA is the Plan Nacional de Ortofotografía Aérea, Spain's national aerial photography plan [1]. At first it took only photographs from aircraft. In 2009 LiDAR was added to it, and that is how its PNOA-LiDAR part came about [1]. The aim is stated plainly: to obtain three-dimensional information about the whole territory of Spain with airborne LiDAR and to make point clouds and terrain models from it [1]. The programme is run by the Instituto Geográfico Nacional, but the project is a joint one: several ministries and the autonomous communities take part in it [1]. The point clouds and everything made from them are distributed by the Centro de Descargas del CNIG [1].
 
-The key word here is **coverage**. A coverage is one complete flight over the whole country. A country cannot be surveyed in one season, so one coverage stretches over several years. The country is divided into large areas, lots, and each lot is flown in its own time. There have been three coverages [1]:
+The key word here is **coverage**. A coverage is one complete flight over the whole country. A country cannot be surveyed in one season, so one coverage stretches over several years. The country is divided into large areas, lots, and each lot is flown in its own time. There have been three coverages. The years in the table run from the first to the last flight, according to the tables of lots [2], [3], [4]:
 
 | Coverage | Years | Density |
 |---|---|---|
-| 1st | 2009–2015 | 0.5 points/m² |
+| 1st | 2008–2016 | 0.5 points/m² |
 | 2nd | 2015–2021 | 0.5 to 4 points/m², by lot |
-| 3rd | 2022–2025 | 5 points/m² |
+| 3rd | 2021–2026 | 5 points/m² |
+
+On the programme's page the same coverages carry rounder years: 2009–2015, 2015–2021 and 2022–2025 [1]. The tables of lots are more precise. The earliest flight of the first coverage was in April 2008, in Catalunya, and the latest in May 2016, in south-western Andalucía [2]. The third coverage began in Catalunya as early as 2021, and the other communities were flown from June 2023 to March 2026 [4]. When sources disagree, we take the dates of the flights themselves.
 
 The density of the second coverage varies from lot to lot: the programme's page says exactly that it was flown with uneven density, from 0.5 to 4 points per square metre [3]. Over these years the height accuracy improved from 40 cm in the first coverage to 10 cm in the third [1]. What these centimetres mean we will work out when we get to accuracy. Right now something else matters: for one and the same place we have three surveys made with different instruments, years apart. That is exactly what we need to measure growth.
 
-And one caveat that will be useful straight away. 'First coverage, 2009–2015' does not mean that our pass was flown in 2009 or in 2015. These are the years for the whole country. When our particular place was flown has to be looked up by lot, and within the lot by the strips themselves.
+And one caveat that will be useful straight away. 'First coverage, 2008–2016' does not mean that our pass was flown in 2008 or in 2016. These are the years for the whole country. When our particular place was flown has to be looked up by lot, and within the lot by the strips themselves.
 
 ## Why there are six surveys over the pass, not three
 
@@ -93,7 +95,7 @@ The page of the first coverage shows that the height accuracy requirements chang
 
 ## If something goes wrong
 
-- **The coverage years are taken for the survey date.** '2009–2015' are the years for the whole country. The date for our place is looked up by lot and by strip.
+- **The coverage years are taken for the survey date.** '2008–2016' are the years for the whole country. The date for our place is looked up by lot and by strip.
 - **The lot window is taken for the flight date.** The lot of the second coverage of Asturias was flown over nine months; the aircraft flew over our area on one single day within those months.
 - **The two sides of the pass are merged into one series.** The Asturian and León surveys were made in different years and with different instruments. They are not mixed but compared.
 - **An unknown date is replaced by a guess.** If there is no date, we write exactly that: 'unknown'. A guess in a data table looks like a fact a month later.
@@ -164,10 +166,10 @@ About thirty-five years: a little faster than beech on average in Asturias, whic
 
 ## Notes and sources
 
-1. PNOA, Instituto Geográfico Nacional. PNOA-LiDAR: Presentación. https://pnoa.ign.es/web/portal/pnoa-lidar/presentacion – 2 December 2026.
-2. PNOA, IGN. PNOA-LiDAR: Primera cobertura (table of lots: AST, CYL NW). https://pnoa.ign.es/web/portal/pnoa-lidar/primera-cobertura – 2 December 2026.
-3. PNOA, IGN. PNOA-LiDAR: Segunda cobertura (table of lots: AST, CyL-NW). https://pnoa.ign.es/web/portal/pnoa-lidar/segunda-cobertura – 2 December 2026.
-4. PNOA, IGN. PNOA-LiDAR: Tercera cobertura (table by community: Principado de Asturias, Castilla y León). https://pnoa.ign.es/web/portal/pnoa-lidar/tercera-cobertura – 2 December 2026.
+1. PNOA, Instituto Geográfico Nacional. PNOA-LiDAR: Presentación. https://pnoa.ign.es/web/portal/pnoa-lidar/presentacion – 8 December 2026.
+2. PNOA, IGN. PNOA-LiDAR: Primera cobertura (table of lots: AST, CYL NW). https://pnoa.ign.es/web/portal/pnoa-lidar/primera-cobertura – 8 December 2026.
+3. PNOA, IGN. PNOA-LiDAR: Segunda cobertura (table of lots: AST, CyL-NW). https://pnoa.ign.es/web/portal/pnoa-lidar/segunda-cobertura – 8 December 2026.
+4. PNOA, IGN. PNOA-LiDAR: Tercera cobertura (table by community: Principado de Asturias, Castilla y León). https://pnoa.ign.es/web/portal/pnoa-lidar/tercera-cobertura – 8 December 2026.
 5. Instituto Geográfico Nacional. PNOA-LiDAR, Información auxiliar: strip tables of the 1st, 2nd and 3rd coverages, Asturias and Castilla y León. Centro de Descargas del CNIG: https://centrodedescargas.cnig.es – 1 December 2026. Attribution: the CNIG wording for each coverage, for example `LiDAR-PNOA-cob1 2012 CC-BY 4.0 scne.es`.
 6. CNIG, IGN. MDT02, 2nd coverage, sheets MTN25 0078-3 and 0103-1; elevations within the frame X 270,000–278,000, Y 4,759,000–4,767,000 (EPSG:25830); our calculation, 1 December 2026. https://centrodedescargas.cnig.es – «Obra derivada de MDT02-cob2 2015-2021 CC-BY 4.0 scne.es».
 7. Real Decreto 1071/2007, de 27 de julio, under which ETRS89 is adopted as the official geodetic system in Spain (BOE-A-2007-15822). https://www.boe.es/buscar/pdf/2007/BOE-A-2007-15822-consolidado.pdf – 2 December 2026.
