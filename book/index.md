@@ -6,8 +6,11 @@ title: "From Field to Code: LiDAR from Scratch"
 
 **From Field to Code: LiDAR from Scratch** – work with real point clouds and learn to think like an engineer.
 
+**От поля к коду: лидар с нуля** — работаем с настоящими облаками точек и учимся думать как инженер.
+
 - [Leer en español](es/index.md)
 - [Read in English](en/index.md)
+- [Читать по-русски](ru/index.md)
 
 Libro 5 de la serie *From Field to Code* · Book 5 of the *From Field to Code* series.
 

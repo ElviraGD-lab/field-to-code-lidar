@@ -1,5 +1,6 @@
 #!/bin/sh
-# Guard: no Cyrillic text in the repository (file names and contents).
+# Guard: no Cyrillic text in the repository (file names and contents),
+# except the Russian edition: book/ru/, book/myst.yml, book/index.md.
 # Russian drafts live in the separate folder <repo>-ru/, which is not in git.
 #
 # Usage:
@@ -24,6 +25,9 @@ $list_cmd | SHOW_PREFIX="$show_prefix" perl -0 -CSD -ne '
   chomp; my $f = $_;
   if ($f =~ /\p{Cyrillic}/) { print "Blocked: Cyrillic in file name: $f\n"; $bad = 1; next }
   next if $f =~ /\.(png|jpe?g|gif|webp|pdf|zip|tiff?|ico)$/i;   # images and binaries
+  # Russian edition (rule of the owner, 08.12.2026): Cyrillic is allowed only in
+  # book/ru/, in the table of contents book/myst.yml and in the language link of book/index.md
+  next if $f =~ m{^book/ru/} || $f eq "book/myst.yml" || $f eq "book/index.md";
   my $text = `git show "$ENV{SHOW_PREFIX}$f" 2>/dev/null`;
   next if $text =~ /\0/;                                            # other binary files
   my $n = 0;
@@ -32,5 +36,5 @@ $list_cmd | SHOW_PREFIX="$show_prefix" perl -0 -CSD -ne '
     if ($line =~ /\p{Cyrillic}/) { print "Blocked: Cyrillic text in $f, line $n: $line\n"; $bad = 1; last }
   }
   END {
-    if ($bad) { print "Commit stopped. Russian text stays in the -ru folder.\n"; exit 1 }
+    if ($bad) { print "Commit stopped. Russian text is allowed only in book/ru/, book/myst.yml and book/index.md.\n"; exit 1 }
   }'
