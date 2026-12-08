@@ -41,6 +41,7 @@ project:
           children:
             - file: es/02-project-data/01-what-data-we-need.md
             - file: es/02-project-data/02-pnoa-tiles.md
+            - file: es/02-project-data/03-strip-passport.md
     - title: English
       children:
         - file: en/index.md
@@ -57,6 +58,7 @@ project:
           children:
             - file: en/02-project-data/01-what-data-we-need.md
             - file: en/02-project-data/02-pnoa-tiles.md
+            - file: en/02-project-data/03-strip-passport.md
     - title: Русский
       children:
         - file: ru/index.md
