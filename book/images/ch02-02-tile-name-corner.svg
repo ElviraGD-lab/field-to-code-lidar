@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" font-family="Helvetica, Arial, sans-serif" font-size="14">
+<rect width="820" height="470" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6aa8"/></marker></defs>
+<rect x="250" y="80" width="240" height="240" fill="#d9e8f7" stroke="#2f6aa8" stroke-width="2"/>
+<circle cx="250" cy="80" r="7" fill="#c0392b"/>
+<text x="260" y="66" fill="#c0392b" text-anchor="start" >name 270-4760 = this corner: X = 270 000, Y = 4 760 000</text>
+<line x1="250.0" y1="344.0" x2="490.0" y2="344.0" stroke="#2f6aa8" stroke-width="1.2" marker-start="url(#b)" marker-end="url(#b)"/>
+<text x="370" y="364" fill="#2f6aa8" text-anchor="middle" >2 km to the east (X grows)</text>
+<line x1="514.0" y1="80.0" x2="514.0" y2="320.0" stroke="#2f6aa8" stroke-width="1.2" marker-start="url(#b)" marker-end="url(#b)"/>
+<text x="522" y="200" fill="#2f6aa8" text-anchor="start" >2 km to the south</text>
+<text x="522" y="218" fill="#2f6aa8" text-anchor="start" >(Y falls)</text>
+<circle cx="406" cy="248" r="6" fill="#222"/>
+<text x="416.0" y="253.0" fill="#222" text-anchor="start" >any point inside</text>
+<line x1="406.0" y1="248.0" x2="253.0" y2="248.0" stroke="#222" stroke-width="1" stroke-dasharray="4,3" marker-end="url(#a)"/>
+<text x="256" y="240.0" fill="#222" text-anchor="start" >x: round down</text>
+<line x1="406.0" y1="248.0" x2="406.0" y2="83.0" stroke="#222" stroke-width="1" stroke-dasharray="4,3" marker-end="url(#a)"/>
+<text x="412.0" y="102" fill="#222" text-anchor="start" >y: round up</text>
+<text x="370" y="400" fill="#222" text-anchor="middle" >x_km = floor(x / size) * size / 1000</text>
+<text x="370" y="420" fill="#222" text-anchor="middle" >y_km = ceil(y / size) * size / 1000</text>
+<text x="370" y="442" fill="#777" text-anchor="middle" >1st coverage: size = 2000 m</text>
+</svg>

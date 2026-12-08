@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 480" font-family="Helvetica, Arial, sans-serif" font-size="14">
+<rect width="820" height="480" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6aa8"/></marker></defs>
+<rect x="0" y="420" width="820" height="60" fill="#efe6d8"/><line x1="0.0" y1="420.0" x2="820.0" y2="420.0" stroke="#8a6d46" stroke-width="2"/>
+<polygon points="66,420 94,420 83,90 77,90" fill="none" stroke="#555" stroke-width="2"/><line x1="54" y1="102" x2="106" y2="102" stroke="#555" stroke-width="2"/><polygon points="726,420 754,420 743,90 737,90" fill="none" stroke="#555" stroke-width="2"/><line x1="714" y1="102" x2="766" y2="102" stroke="#555" stroke-width="2"/>
+<path d="M80,102 Q410,230 740,102" fill="none" stroke="#222" stroke-width="2.5"/>
+<text x="600" y="96" fill="#222" text-anchor="start" >conductor, 400 kV</text>
+<rect x="406" y="360.5" width="8" height="59.5" fill="#6b4b2a"/><ellipse cx="410" cy="314.6" rx="60.0" ry="68.0" fill="#5f9e55"/>
+<line x1="300" y1="247" x2="520" y2="247" stroke="#5f9e55" stroke-dasharray="4,4"/>
+<text x="530" y="251.6" fill="#3d7a35" text-anchor="start" >top of the crown today</text>
+<line x1="340.0" y1="166.0" x2="340.0" y2="244.6" stroke="#c0392b" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<line x1="330.0" y1="217.4" x2="350.0" y2="217.4" stroke="#c0392b" stroke-width="1.5"/>
+<text x="330" y="196.71179999999998" fill="#c0392b" text-anchor="end" >Del = 2.80 m, electrical distance</text>
+<text x="330" y="236.0118" fill="#c0392b" text-anchor="end" >Dadd = 1.50 m, margin</text>
+<text x="330" y="266.6" fill="#c0392b" text-anchor="end" >required: 4.30 m</text>
+<line x1="450.0" y1="242.6" x2="450.0" y2="212.6" stroke="#3d7a35" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="458" y="226.6" fill="#3d7a35" text-anchor="start" >the forest grows: rate, m/year</text>
+<text x="410" y="465" fill="#777" text-anchor="middle" >distances not to scale</text>
+</svg>

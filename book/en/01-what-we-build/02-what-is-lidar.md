@@ -52,6 +52,12 @@ First, the points that fell on the ground are picked out of the cloud, and from 
 
 Now we take two surveys of the same place, made years apart. We calculate the canopy height from each and subtract one from the other. The difference divided by the number of years is the growth rate, that same `rate` from the previous lesson, only now it is not one number for the province but a number of its own for each patch of forest. In one line, this is the whole idea of our tool.
 
+```{figure} ../../images/ch01-02-growth-two-surveys.svg
+:alt: Canopy height is the top of the forest minus the ground at each place; growth is the difference in canopy height between two surveys divided by the years
+
+Canopy height is the top of the forest minus the ground at each place; growth is the difference in canopy height between two surveys divided by the years
+```
+
 Both halves of this idea rest on assumptions, and it is worth naming them straight away. The canopy height is right only if the pulses hit the very tops of the trees. If there are few points, the laser often hits the crown from the side, and the tree in the cloud comes out lower than it really is. We wrote about this in the prologue, when we said that the old survey is much sparser than the new one. And the terrain model is right only if enough pulses reached the ground, and in dense forest it has to be filled in here and there. Both of these questions will stay with us through the whole book.
 
 And a word about what LiDAR cannot do. It will not tell us whether a tree is beech or oak: it measures distances, not species. It will not tell us why a tree grew. And the instrument itself has an accuracy: every distance and every coordinate is measured with an error. How large it is in our surveys we will find out in due course.

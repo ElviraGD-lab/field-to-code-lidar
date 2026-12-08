@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" font-family="Helvetica, Arial, sans-serif" font-size="14">
+<rect width="820" height="470" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6aa8"/></marker></defs>
+<line x1="60.0" y1="380.0" x2="780.0" y2="380.0" stroke="#222" stroke-width="1.2"/>
+<rect x="120" y="100" width="80" height="280" fill="#3d7a35"/>
+<text x="160" y="92.0" fill="#222" text-anchor="middle" >1.40 m</text>
+<text x="160" y="402" fill="#222" text-anchor="middle" >growth</text>
+<text x="160" y="420" fill="#777" text-anchor="middle" >0.117 × 12</text>
+<rect x="230" y="260" width="80" height="120" fill="#c0392b"/>
+<text x="270" y="252.0" fill="#222" text-anchor="middle" >0.60 m</text>
+<text x="270" y="402" fill="#222" text-anchor="middle" >error</text>
+<text x="270" y="420" fill="#777" text-anchor="middle" >3 × 0.20</text>
+<rect x="470" y="260" width="80" height="120" fill="#3d7a35"/>
+<text x="510" y="252.0" fill="#222" text-anchor="middle" >0.60 m</text>
+<text x="510" y="402" fill="#222" text-anchor="middle" >growth</text>
+<text x="510" y="420" fill="#777" text-anchor="middle" >0.050 × 12</text>
+<rect x="580" y="260" width="80" height="120" fill="#c0392b"/>
+<text x="620" y="252.0" fill="#222" text-anchor="middle" >0.60 m</text>
+<text x="620" y="402" fill="#222" text-anchor="middle" >error</text>
+<text x="620" y="420" fill="#777" text-anchor="middle" >3 × 0.20</text>
+<text x="215" y="40" fill="#222" text-anchor="middle" >beech, average rate</text>
+<text x="215" y="60" fill="#3d7a35" text-anchor="middle" >growth is 2.3 times the error: visible</text>
+<text x="565" y="40" fill="#222" text-anchor="middle" >beech, upper belt</text>
+<text x="565" y="60" fill="#c0392b" text-anchor="middle" >growth equals the error: only an upper bound</text>
+<text x="410" y="455" fill="#777" text-anchor="middle" >12 years; allowed error of the 2012 survey in closed forest</text>
+</svg>

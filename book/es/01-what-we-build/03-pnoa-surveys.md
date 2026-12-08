@@ -43,6 +43,12 @@ Los plazos de los lotes son ventanas, a veces de un año. Y cuándo pasó el avi
 | Asturias | 3.ª | mayo de 2024 — febrero de 2026 | 19 de agosto de 2024, dos pasadas el 3 de agosto de 2025 | 5 | sí |
 | León | 3.ª | septiembre de 2025 — marzo de 2026 | 26 y 30 de septiembre de 2025 | 5 | sí |
 
+```{figure} ../../images/ch01-03-survey-timeline.svg
+:alt: Los seis vuelos sobre nuestro sitio: ventana del lote y fechas de vuelo sobre el sitio
+
+Los seis vuelos sobre nuestro sitio: ventana del lote y fechas de vuelo sobre el sitio
+```
+
 En esta tabla ya se ve dónde nos esperan las dificultades.
 
 La primera es octubre de 2010. En esa época el haya empieza a perder la hoja, y de la lección anterior recordamos que el láser, en un bosque caducifolio, ve ante todo el follaje: de él viene el primer retorno. Un bosque que ha perdido parte de la hoja el láser lo ve de otra manera, y compararlo con el bosque de verano hay que hacerlo con cuidado.
@@ -68,6 +74,12 @@ El cuadrado se eligió por varios motivos a la vez. Entra en él el collado del 
 Para el crecimiento bastarían dos vuelos: restar de la altura nueva la antigua. ¿Para qué entonces el tercero?
 
 Dos vuelos dan una sola diferencia, y no hay con qué comprobarla. Si uno de los vuelos ha quedado un poco más alto de lo que debería, ese error pasa entero al crecimiento y no lo notamos. Con tres vuelos tenemos dos diferencias. Si el bosque creció de forma regular, el vuelo intermedio debe caer sobre la recta entre el primero y el último. Si no cae, es que algo va mal: o los vuelos no encajan entre sí, o en ese sitio el bosque se taló o se cayó. Un topógrafo lo conoce por el triángulo: dos ángulos dan el tercero por cálculo, y tres ángulos medidos dan un error de cierre, por el que se ve cuánto se puede confiar en las mediciones.
+
+```{figure} ../../images/ch01-03-three-surveys-line.svg
+:alt: Tres vuelos y una recta: si un vuelo está desplazado, el punto central se sale de la recta; esquema sin valores reales
+
+Tres vuelos y una recta: si un vuelo está desplazado, el punto central se sale de la recta; esquema sin valores reales
+```
 
 Por eso tomamos las tres coberturas. La serie principal es la asturiana: los vuelos de 2012 y de 2024 están hechos en verano, con hoja, y entre ellos hay doce temporadas de crecimiento. La serie leonesa va al lado. Comparar las dos series sobre el bosque común es una comprobación más: dos series independientes del mismo bosque deben dar un crecimiento parecido.
 

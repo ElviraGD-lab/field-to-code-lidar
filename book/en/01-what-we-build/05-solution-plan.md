@@ -32,6 +32,12 @@ We start with one idea. When we subtract the canopy height of the old survey fro
 
 The solution plan is built simply: every part except growth we either remove or measure. The offset is removed by alignment. The underestimated height is removed by bringing the surveys to one density. Fellings are separated from growth. Random noise cannot be removed; it is measured and shown as an uncertainty interval. What remains after this is the growth.
 
+```{figure} ../../images/ch01-05-difference-parts.svg
+:alt: What the difference in canopy height between two surveys is made of; growth is only one of the parts; schematic, the sizes are not real
+
+What the difference in canopy height between two surveys is made of; growth is only one of the parts; schematic, the sizes are not real
+```
+
 A surveyor will recognise familiar work here. Before computing the heights of a levelling run, we check the instrument, tie in to benchmarks and look at the misclosure. It is the same for us. Stable surfaces, that is, roads, roofs and rocks that do not grow, serve as benchmarks. Three surveys give a misclosure: the middle survey should lie on the straight line between the first and the last.
 
 ## Hypothesis: growth against noise
@@ -39,6 +45,12 @@ A surveyor will recognise familiar work here. Before computing the heights of a 
 The plan has to answer the question we asked at the very beginning: can growth be told from survey error at all? We write the answer down in advance, as a hypothesis.
 
 We calculate from the numbers we already have. Beech at the average rate will grow by 0.117 × 12 = 1.40 m in 12 years. The permitted error in closed forest is 3 × 0.20 = 0.60 m. The growth is more than twice the error, so it should be visible. In the upper beech belt the growth over 12 years is 0.050 × 12 = 0.60 m, exactly the same as the error. There we expect not a rate but an upper bound.
+
+```{figure} ../../images/ch01-05-growth-vs-error.svg
+:alt: Beech growth over 12 years against the allowed error in closed forest: on average 1.40 m against 0.60 m, in the upper belt 0.60 m against 0.60 m
+
+Beech growth over 12 years against the allowed error in closed forest: on average 1.40 m against 0.60 m, in the upper belt 0.60 m against 0.60 m
+```
 
 For now this is a hypothesis. We will write down its numbers and thresholds in chapter 7, before any calculation, and test it in chapter 14.
 

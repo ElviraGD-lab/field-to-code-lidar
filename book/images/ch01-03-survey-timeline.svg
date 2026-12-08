@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 455" font-family="Helvetica, Arial, sans-serif" font-size="14">
+<rect width="820" height="455" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6aa8"/></marker></defs>
+<text x="138" y="65" fill="#222" text-anchor="end" >Asturias, 1st</text>
+<rect x="250.2" y="51" width="19.4" height="18" fill="#d9e8f7" stroke="#9cc3ea"/>
+<circle cx="258.3" cy="60" r="6" fill="#3d7a35" stroke="#fff"/>
+<circle cx="262.6" cy="60" r="6" fill="#3d7a35" stroke="#fff"/>
+<text x="138" y="120" fill="#222" text-anchor="end" >León, 1st</text>
+<rect x="188.8" y="106" width="6.3" height="18" fill="#d9e8f7" stroke="#9cc3ea"/>
+<circle cx="191.5" cy="115" r="6" fill="#d08b2c" stroke="#fff"/>
+<text x="138" y="175" fill="#222" text-anchor="end" >Asturias, 2nd</text>
+<rect x="580.1" y="161" width="29.1" height="18" fill="#d9e8f7" stroke="#9cc3ea"/>
+<text x="570.0995024875592" y="175" fill="#777" text-anchor="end" >date over our square not recorded</text>
+<text x="138" y="230" fill="#222" text-anchor="end" >León, 2nd</text>
+<rect x="602.7" y="216" width="16.1" height="18" fill="#d9e8f7" stroke="#9cc3ea"/>
+<circle cx="607.9" cy="225" r="6" fill="#3d7a35" stroke="#fff"/>
+<circle cx="616.3" cy="225" r="6" fill="#3d7a35" stroke="#fff"/>
+<text x="138" y="285" fill="#222" text-anchor="end" >Asturias, 3rd</text>
+<rect x="715.9" y="271" width="70.8" height="18" fill="#d9e8f7" stroke="#9cc3ea"/>
+<circle cx="727.5" cy="280" r="6" fill="#3d7a35" stroke="#fff"/>
+<circle cx="764.6" cy="280" r="6" fill="#3d7a35" stroke="#fff"/>
+<text x="138" y="340" fill="#222" text-anchor="end" >León, 3rd</text>
+<rect x="767.7" y="326" width="22.6" height="18" fill="#d9e8f7" stroke="#9cc3ea"/>
+<circle cx="770.3" cy="335" r="6" fill="#3d7a35" stroke="#fff"/>
+<circle cx="770.7" cy="335" r="6" fill="#3d7a35" stroke="#fff"/>
+<line x1="150.0" y1="380.0" x2="800.0" y2="380.0" stroke="#222" stroke-width="1"/>
+<line x1="159.7" y1="380.0" x2="159.7" y2="386.0" stroke="#222" stroke-width="1"/>
+<text x="159.70149253731344" y="402" fill="#222" text-anchor="middle" >2010</text>
+<line x1="237.3" y1="380.0" x2="237.3" y2="386.0" stroke="#222" stroke-width="1"/>
+<text x="237.3134328358209" y="402" fill="#222" text-anchor="middle" >2012</text>
+<line x1="314.9" y1="380.0" x2="314.9" y2="386.0" stroke="#222" stroke-width="1"/>
+<text x="314.92537313432837" y="402" fill="#222" text-anchor="middle" >2014</text>
+<line x1="392.5" y1="380.0" x2="392.5" y2="386.0" stroke="#222" stroke-width="1"/>
+<text x="392.53731343283584" y="402" fill="#222" text-anchor="middle" >2016</text>
+<line x1="470.1" y1="380.0" x2="470.1" y2="386.0" stroke="#222" stroke-width="1"/>
+<text x="470.14925373134326" y="402" fill="#222" text-anchor="middle" >2018</text>
+<line x1="547.8" y1="380.0" x2="547.8" y2="386.0" stroke="#222" stroke-width="1"/>
+<text x="547.7611940298507" y="402" fill="#222" text-anchor="middle" >2020</text>
+<line x1="625.4" y1="380.0" x2="625.4" y2="386.0" stroke="#222" stroke-width="1"/>
+<text x="625.3731343283582" y="402" fill="#222" text-anchor="middle" >2022</text>
+<line x1="703.0" y1="380.0" x2="703.0" y2="386.0" stroke="#222" stroke-width="1"/>
+<text x="702.9850746268656" y="402" fill="#222" text-anchor="middle" >2024</text>
+<line x1="780.6" y1="380.0" x2="780.6" y2="386.0" stroke="#222" stroke-width="1"/>
+<text x="780.5970149253732" y="402" fill="#222" text-anchor="middle" >2026</text>
+<rect x="150" y="421" width="30" height="18" fill="#d9e8f7" stroke="#9cc3ea"/>
+<text x="188" y="435" fill="#222" text-anchor="start" >window of the lot</text>
+<circle cx="390" cy="430" r="6" fill="#3d7a35"/>
+<text x="402" y="435" fill="#222" text-anchor="start" >flown over our square, in leaf</text>
+<circle cx="650" cy="430" r="6" fill="#d08b2c"/>
+<text x="662" y="435" fill="#222" text-anchor="start" >start of leaf fall</text>
+</svg>

@@ -42,6 +42,12 @@ Después de la corrección, el crecimiento cambió mucho [2]:
 
 En el intervalo corto, la corrección casi duplicó el crecimiento. La razón se entiende: el desplazamiento del vuelo se divide entre el número de años. Lo calculamos nosotros. Un desplazamiento de 0,79 m dividido entre 2 años da 0,40 m/año de crecimiento falso o de pérdida falsa. Es más de tres veces lo que crece en total nuestra haya. El mismo desplazamiento en 12 años da 0,066 m/año, y eso sigue siendo más de la mitad del crecimiento del haya.
 
+```{figure} ../../images/ch01-04-offset-short-long.svg
+:alt: El mismo desplazamiento de un vuelo, 0,79 m: en 2 años da 0,40 m/año de crecimiento falso, en 12 años 0,066 m/año
+
+El mismo desplazamiento de un vuelo, 0,79 m: en 2 años da 0,40 m/año de crecimiento falso, en 12 años 0,066 m/año
+```
+
 Otro resultado honesto del mismo trabajo: el crecimiento de las parcelas según el LiDAR coincidió mal con el crecimiento medido en campo, R² = 0,12 [2]. Es decir, incluso después de la corrección, una parcela medida con LiDAR y una parcela medida en campo no son la misma medición.
 
 **Qué nos llevamos:** antes de restar los vuelos, comprobarlos en altitud en sitios donde no crece nada. Cuanto más corto es el intervalo, más estricta tiene que ser la comprobación.
