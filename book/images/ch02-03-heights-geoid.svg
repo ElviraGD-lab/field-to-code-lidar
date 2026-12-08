@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 500" font-family="Helvetica, Arial, sans-serif" font-size="14">
+<rect width="820" height="500" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6aa8"/></marker></defs>
+<path d="M0,430 C200,428 600,426 820,424" fill="none" stroke="#7a7a7a" stroke-width="2"/>
+<text x="20" y="452" fill="#555" text-anchor="start" >ellipsoid (GNSS heights are measured from it)</text>
+<path d="M0,300 C120,250 220,330 330,240 C420,170 520,280 640,230 C720,200 780,250 820,240 L820,360 C600,362 200,366 0,370 Z" fill="#efe6d8" stroke="#8a6d46" stroke-width="2"/>
+<path d="M0,370 C200,366 600,362 820,360" fill="none" stroke="#2f6aa8" stroke-width="2" stroke-dasharray="8,5"/>
+<text x="20" y="392" fill="#2f6aa8" text-anchor="start" >geoid, close to mean sea level</text>
+<text x="700" y="300" fill="#8a6d46" text-anchor="start" >ground</text>
+<g transform="translate(420,70)"><ellipse cx="0" cy="0" rx="46" ry="9" fill="#4d4d4d"/><polygon points="-8,-3 8,-3 3,-26 -3,-26" fill="#4d4d4d"/><polygon points="-8,3 8,3 3,22 -3,22" fill="#4d4d4d" opacity="0.6"/><circle cx="0" cy="8" r="4" fill="#c0392b"/></g>
+<line x1="400" y1="82" x2="400" y2="426" stroke="#222" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="392" y="200" fill="#222" text-anchor="end" >he: ellipsoidal height</text>
+<line x1="450" y1="82" x2="450" y2="363" stroke="#2f6aa8" stroke-width="1.5" marker-start="url(#b)" marker-end="url(#b)"/>
+<text x="458" y="200" fill="#2f6aa8" text-anchor="start" >Ho: orthometric height,</text>
+<text x="458" y="218" fill="#2f6aa8" text-anchor="start" >above sea level</text>
+<line x1="560" y1="363" x2="560" y2="426" stroke="#c0392b" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="570" y="400" fill="#c0392b" text-anchor="start" >N = he − Ho ≈ 56 m at Pajares</text>
+<text x="410" y="485" fill="#777" text-anchor="middle" >not to scale</text>
+</svg>

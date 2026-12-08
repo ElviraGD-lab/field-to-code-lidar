@@ -1,7 +1,5 @@
 ---
 title: "¿Cómo son las hojas del PNOA y cómo se descargan todas las hojas del proyecto?"
-site:
-  hide_footer_links: true
 ---
 
 ## Dónde lo dejamos
