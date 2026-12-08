@@ -37,7 +37,7 @@ That makes eight datasets. For six of them we already know where they come from.
 
 **The data of the second area, Galicia.** In the plan this is the blind run: the code and the settings are fixed before we open these data. If we take them now and look at them, the run will no longer be blind. Galicia will enter the table in chapter 17.
 
-**Satellite maps of forest height.** In the review we saw how much coarser they are than LiDAR: global maps have an error of 2.9–7.8 m, and GEDI overestimated height across Spain by 5.9 m on average. They are no use for growth of tens of centimetres a year.
+**Satellite maps of forest height.** In the review we saw how much coarser they are than LiDAR: global maps differ from PNOA LiDAR by 2.9–7.8 m, and GEDI showed the forest taller in every region compared, by 6.7 m on average in Asturias. They are no use for growth of tens of centimetres a year.
 
 **The flights that grid companies order for their own lines.** These data are closed, and we promised that every number of ours can be recalculated.
 

@@ -14,17 +14,19 @@ Qué es el PNOA, qué vuelos láser ha hecho sobre Puerto de Pajares y cuándo. 
 
 PNOA es el Plan Nacional de Ortofotografía Aérea [1]. Al principio solo tomaba fotografías desde el avión. En 2009 se le añadió el LiDAR, y así apareció su parte PNOA-LiDAR [1]. El objetivo está escrito sin rodeos: obtener información tridimensional de todo el territorio de España con LiDAR aerotransportado y hacer con ella nubes de puntos y modelos del terreno [1]. El programa lo dirige el Instituto Geográfico Nacional, pero el proyecto es conjunto: participan varios ministerios y las comunidades autónomas [1]. Las nubes de puntos y todo lo que se ha hecho con ellas lo distribuye el Centro de Descargas del CNIG [1].
 
-La palabra clave aquí es **cobertura**. Una cobertura es un vuelo completo de todo el país. El país no se vuela en una sola temporada, así que una cobertura se alarga varios años. Se divide en zonas grandes, los lotes, y cada lote se vuela en su plazo. Ha habido tres coberturas [1]:
+La palabra clave aquí es **cobertura**. Una cobertura es un vuelo completo de todo el país. El país no se vuela en una sola temporada, así que una cobertura se alarga varios años. Se divide en zonas grandes, los lotes, y cada lote se vuela en su plazo. Ha habido tres coberturas. Los años de la tabla van del primer al último vuelo según las tablas de lotes [2], [3], [4]:
 
 | Cobertura | Años | Densidad |
 |---|---|---|
-| 1.ª | 2009–2015 | 0,5 puntos/m² |
+| 1.ª | 2008–2016 | 0,5 puntos/m² |
 | 2.ª | 2015–2021 | de 0,5 a 4 puntos/m², según el lote |
-| 3.ª | 2022–2025 | 5 puntos/m² |
+| 3.ª | 2021–2026 | 5 puntos/m² |
+
+En la página del programa las mismas coberturas llevan años más redondos: 2009–2015, 2015–2021 y 2022–2025 [1]. Las tablas de lotes son más precisas. El primer vuelo de la primera cobertura es de abril de 2008, en Catalunya, y el último, de mayo de 2016, en el suroeste de Andalucía [2]. La tercera cobertura empezó en Catalunya ya en 2021, y el resto de comunidades se voló de junio de 2023 a marzo de 2026 [4]. Cuando las fuentes no coinciden, tomamos las fechas de los propios vuelos.
 
 La densidad de la segunda cobertura varía según el lote: en la página del programa se dice tal cual que se voló con una densidad heterogénea, de 0,5 a 4 puntos por metro cuadrado [3]. La precisión en altitud ha pasado en estos años de 40 cm en la primera cobertura a 10 cm en la tercera [1]. Qué significan esos centímetros lo veremos cuando lleguemos a la precisión. Ahora importa otra cosa: para un mismo sitio tenemos tres vuelos hechos con sensores distintos y con años de diferencia. Es justo lo que hace falta para medir el crecimiento.
 
-Y una salvedad que nos servirá enseguida. «Primera cobertura, 2009–2015» no quiere decir que nuestro puerto se volara en 2009 o en 2015. Son los años de todo el país. Cuándo se voló precisamente nuestro sitio hay que mirarlo por el lote, y dentro del lote, por las propias pasadas.
+Y una salvedad que nos servirá enseguida. «Primera cobertura, 2008–2016» no quiere decir que nuestro puerto se volara en 2008 o en 2016. Son los años de todo el país. Cuándo se voló precisamente nuestro sitio hay que mirarlo por el lote, y dentro del lote, por las propias pasadas.
 
 ## Por qué sobre el puerto hay seis vuelos y no tres
 
@@ -93,7 +95,7 @@ En la página de la primera cobertura se ve que las exigencias de precisión en 
 
 ## Si algo falla
 
-- **Se han tomado los años de la cobertura por la fecha del vuelo.** «2009–2015» son los años de todo el país. La fecha de nuestro sitio la miramos por el lote y por las pasadas.
+- **Se han tomado los años de la cobertura por la fecha del vuelo.** «2008–2016» son los años de todo el país. La fecha de nuestro sitio la miramos por el lote y por las pasadas.
 - **Se ha tomado la ventana del lote por la fecha del vuelo.** El lote de la segunda cobertura de Asturias se voló durante nueve meses; sobre nuestra zona el avión pasó un único día de esos meses.
 - **Se han juntado los dos lados del puerto en una sola serie.** Los vuelos asturianos y los leoneses se hicieron en años distintos y con sensores distintos. No se mezclan, se comparan.
 - **Se ha sustituido una fecha desconocida por una suposición.** Si no hay fecha, se escribe tal cual: «desconocida». Una suposición en una tabla de datos, un mes después, parece un hecho.
@@ -164,10 +166,10 @@ Unos treinta y cinco años: algo más rápido que el haya de media en Asturias, 
 
 ## Notas y fuentes
 
-1. PNOA, Instituto Geográfico Nacional. PNOA-LiDAR: Presentación. https://pnoa.ign.es/web/portal/pnoa-lidar/presentacion — 02.12.2026.
-2. PNOA, IGN. PNOA-LiDAR: Primera cobertura (tabla de lotes: AST, CYL NW). https://pnoa.ign.es/web/portal/pnoa-lidar/primera-cobertura — 02.12.2026.
-3. PNOA, IGN. PNOA-LiDAR: Segunda cobertura (tabla de lotes: AST, CyL-NW). https://pnoa.ign.es/web/portal/pnoa-lidar/segunda-cobertura — 02.12.2026.
-4. PNOA, IGN. PNOA-LiDAR: Tercera cobertura (tabla por comunidades: Principado de Asturias, Castilla y León). https://pnoa.ign.es/web/portal/pnoa-lidar/tercera-cobertura — 02.12.2026.
+1. PNOA, Instituto Geográfico Nacional. PNOA-LiDAR: Presentación. https://pnoa.ign.es/web/portal/pnoa-lidar/presentacion — 08.12.2026.
+2. PNOA, IGN. PNOA-LiDAR: Primera cobertura (tabla de lotes: AST, CYL NW). https://pnoa.ign.es/web/portal/pnoa-lidar/primera-cobertura — 08.12.2026.
+3. PNOA, IGN. PNOA-LiDAR: Segunda cobertura (tabla de lotes: AST, CyL-NW). https://pnoa.ign.es/web/portal/pnoa-lidar/segunda-cobertura — 08.12.2026.
+4. PNOA, IGN. PNOA-LiDAR: Tercera cobertura (tabla por comunidades: Principado de Asturias, Castilla y León). https://pnoa.ign.es/web/portal/pnoa-lidar/tercera-cobertura — 08.12.2026.
 5. Instituto Geográfico Nacional. PNOA-LiDAR, Información auxiliar: tablas de pasadas de la 1.ª, 2.ª y 3.ª cobertura, Asturias y Castilla y León. Centro de Descargas del CNIG: https://centrodedescargas.cnig.es — 01.12.2026. Atribución: fórmula del CNIG para cada cobertura, por ejemplo `LiDAR-PNOA-cob1 2012 CC-BY 4.0 scne.es`.
 6. CNIG, IGN. MDT02, 2.ª cobertura, hojas MTN25 0078-3 y 0103-1; altitudes en el recuadro X 270 000–278 000, Y 4 759 000–4 767 000 (EPSG:25830); cálculo propio, 01.12.2026. https://centrodedescargas.cnig.es — «Obra derivada de MDT02-cob2 2015-2021 CC-BY 4.0 scne.es».
 7. Real Decreto 1071/2007, de 27 de julio, por el que se adopta ETRS89 como sistema geodésico oficial en España (BOE-A-2007-15822). https://www.boe.es/buscar/pdf/2007/BOE-A-2007-15822-consolidado.pdf — 02.12.2026.
