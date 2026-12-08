@@ -75,6 +75,7 @@ project:
           children:
             - file: ru/02-project-data/01-what-data-we-need.md
             - file: ru/02-project-data/02-pnoa-tiles.md
+            - file: ru/02-project-data/03-strip-passport.md
 site:
   template: book-theme
   options:
