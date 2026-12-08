@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 485" font-family="Helvetica, Arial, sans-serif" font-size="14">
+<rect width="820" height="485" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6aa8"/></marker></defs>
+<line x1="60.0" y1="380.0" x2="360.0" y2="380.0" stroke="#222" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="60.0" y1="380.0" x2="60.0" y2="120.0" stroke="#222" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="360" y="402" fill="#222" text-anchor="end" >years</text>
+<text x="68" y="134" fill="#222" text-anchor="start" >height</text>
+<line x1="70.0" y1="320.0" x2="104.0" y2="320.0" stroke="#3d7a35" stroke-width="2" stroke-dasharray="6,4"/>
+<line x1="70.0" y1="320.0" x2="104.0" y2="225.2" stroke="#c0392b" stroke-width="2"/>
+<circle cx="70" cy="320" r="6" fill="#2f6aa8"/><circle cx="104.0" cy="225.2" r="6" fill="#2f6aa8"/>
+<line x1="114.0" y1="320.0" x2="114.0" y2="225.2" stroke="#222" stroke-width="1.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="120" y="277.6" fill="#222" text-anchor="start" >0.79 m</text>
+<line x1="70.0" y1="420.0" x2="104.0" y2="420.0" stroke="#2f6aa8" stroke-width="1.2" marker-start="url(#b)" marker-end="url(#b)"/>
+<text x="87.0" y="440" fill="#2f6aa8" text-anchor="middle" >2 years</text>
+<text x="210.0" y="40" fill="#222" text-anchor="middle" >interval of 2 years</text>
+<text x="210.0" y="62" fill="#c0392b" text-anchor="middle" >false growth 0.79 / 2 = 0.40 m/year</text>
+<line x1="450.0" y1="380.0" x2="750.0" y2="380.0" stroke="#222" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="450.0" y1="380.0" x2="450.0" y2="120.0" stroke="#222" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="750" y="402" fill="#222" text-anchor="end" >years</text>
+<text x="458" y="134" fill="#222" text-anchor="start" >height</text>
+<line x1="460.0" y1="320.0" x2="714.0" y2="320.0" stroke="#3d7a35" stroke-width="2" stroke-dasharray="6,4"/>
+<line x1="460.0" y1="320.0" x2="714.0" y2="225.2" stroke="#c0392b" stroke-width="2"/>
+<circle cx="460" cy="320" r="6" fill="#2f6aa8"/><circle cx="714.0" cy="225.2" r="6" fill="#2f6aa8"/>
+<line x1="724.0" y1="320.0" x2="724.0" y2="225.2" stroke="#222" stroke-width="1.2" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="730" y="277.6" fill="#222" text-anchor="start" >0.79 m</text>
+<line x1="460.0" y1="420.0" x2="714.0" y2="420.0" stroke="#2f6aa8" stroke-width="1.2" marker-start="url(#b)" marker-end="url(#b)"/>
+<text x="587.0" y="440" fill="#2f6aa8" text-anchor="middle" >12 years</text>
+<text x="600.0" y="40" fill="#222" text-anchor="middle" >interval of 12 years</text>
+<text x="600.0" y="62" fill="#c0392b" text-anchor="middle" >false growth 0.79 / 12 = 0.066 m/year</text>
+<text x="410" y="470" fill="#555" text-anchor="middle" >no real growth (green): only one survey lies 0.79 m higher. Beech grows 0.117 m/year.</text>
+</svg>

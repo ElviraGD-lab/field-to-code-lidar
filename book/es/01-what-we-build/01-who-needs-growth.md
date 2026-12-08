@@ -26,6 +26,12 @@ El apartado tiene dos requisitos, y conviene separarlos desde ya, porque despué
 
 El primero es la distancia del conductor a los árboles. La norma la compone de dos partes, `Dadd + Del`. `Del` es la distancia eléctrica: más cerca, el aire ya no aguanta la tensión y salta una descarga. Cuanto mayor es la tensión, mayor es; para 400 kV, la tabla del apartado 5.2 da 2,80 metros. `Dadd` es un margen añadido, 1,5 metros, y además la suma entera no puede ser menor de dos metros. Para nuestras líneas salen 4,30.
 
+```{figure} ../../images/ch01-01-clearance-to-trees.svg
+:alt: Distancia del conductor al árbol según la norma para 400 kV: Del 2,80 m y margen Dadd 1,5 m, en total 4,30 m; distancias no a escala
+
+Distancia del conductor al árbol según la norma para 400 kV: Del 2,80 m y margen Dadd 1,5 m, en total 4,30 m; distancias no a escala
+```
+
 El segundo requisito se refiere a los árboles que no están debajo del conductor, sino a un lado, pero que lo alcanzarían si se inclinan o caen. Hay que talarlos.
 
 Lo más interesante de este apartado no es lo que dice, sino lo que no dice. Los dos requisitos describen un solo momento: si la distancia se cumple hoy, si el árbol alcanza hoy. Pero el bosque crece, y un vano que hoy está limpio dejará de estarlo dentro de unos años. Cuándo exactamente, la norma no lo dice ni puede decirlo, porque para eso hace falta la velocidad con la que el bosque se acerca al conductor. Ese es el número que tenemos que obtener. Y ahora está claro quién lo necesita y para qué: quien responde de la línea, para decidir cuándo volver a cada vano.
@@ -107,6 +113,12 @@ tree reaches the conductor if  tree_height >= distance_to_conductor
 - `tree_height`: altura del árbol.
 
 Todavía no podemos poner números: las alturas de los árboles y de los conductores solo saldrán de la nube de puntos. Pero algo se ve ya en la propia fórmula. Tomamos dos árboles a la misma distancia horizontal de la línea, uno ladera arriba y otro ladera abajo. En el de abajo, el conductor cuelga muy por encima de la base: se suman la altura a la que cuelga el conductor y la subida de la ladera, y `dz` es grande. En el de arriba, la ladera se come la altura a la que cuelga el conductor, que queda casi al nivel de la base, y `dz` está cerca de cero. Por eso el árbol de arriba solo tiene que llegar de lado, y alcanza con mucha más facilidad. En una línea de montaña hay muchísimos árboles así por encima de los conductores.
+
+```{figure} ../../images/ch01-01-falling-tree-slope.svg
+:alt: Dos árboles a la misma distancia horizontal del conductor: el de abajo en la ladera no lo alcanza, el de arriba sí; el arco es el recorrido de la copa al caer
+
+Dos árboles a la misma distancia horizontal del conductor: el de abajo en la ladera no lo alcanza, el de arriba sí; el arco es el recorrido de la copa al caer
+```
 
 Y el tiempo entra así: la altura del árbol crece, la distancia al conductor sigue igual.
 

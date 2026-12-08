@@ -52,6 +52,12 @@ Primero se seleccionan en la nube los puntos que han caído en el suelo, y con e
 
 Ahora tomamos dos vuelos del mismo sitio hechos con años de diferencia. Calculamos la altura del dosel con cada uno y restamos una de otra. La diferencia, dividida entre el número de años, es la velocidad de crecimiento, el mismo `rate` de la lección anterior, solo que ya no es un número para toda la provincia, sino uno propio para cada parcela de bosque. En una línea, esa es toda la idea de nuestra herramienta.
 
+```{figure} ../../images/ch01-02-growth-two-surveys.svg
+:alt: La altura del dosel es la parte superior del bosque menos el suelo en cada lugar; el crecimiento es la diferencia de alturas del dosel de dos vuelos dividida por los años
+
+La altura del dosel es la parte superior del bosque menos el suelo en cada lugar; el crecimiento es la diferencia de alturas del dosel de dos vuelos dividida por los años
+```
+
 Las dos partes de esta idea se apoyan en supuestos, y conviene nombrarlos desde ya. La altura del dosel es correcta solo si los pulsos han dado en las puntas mismas de los árboles. Si hay pocos puntos, el láser da a menudo en la copa de lado, y el árbol sale en la nube más bajo de lo que es. De esto hablamos en el prólogo, cuando dijimos que el vuelo antiguo es mucho menos denso que el nuevo. Y el modelo del terreno es correcto solo si han llegado al suelo pulsos suficientes, y en el bosque denso hay que completarlo a trozos. Las dos cuestiones nos acompañarán todo el libro.
 
 Y sobre lo que el LiDAR no sabe hacer. No dirá si es un haya o un roble: mide distancias, no especies. No dirá por qué ha crecido el árbol. Y el propio aparato tiene su precisión: cada distancia y cada coordenada están medidas con un error. Lo grande que es en nuestros vuelos lo sabremos a su debido tiempo.

@@ -26,6 +26,12 @@ The section holds two requirements, and it is useful to separate them straight a
 
 The first is the distance from the conductor to the trees. The regulation builds it from two parts, `Dadd + Del`. `Del` is the electrical distance: any closer and the air no longer holds the voltage, and a discharge jumps across. The higher the voltage, the larger it is; for 400 kV the table in section 5.2 gives 2.80 metres. `Dadd` is the margin on top, 1.5 metres, and the whole sum cannot be less than two metres. For our lines this gives 4.30.
 
+```{figure} ../../images/ch01-01-clearance-to-trees.svg
+:alt: Conductor-to-tree distance under the regulation for 400 kV: Del 2.80 m plus margin Dadd 1.5 m, 4.30 m in total; distances not to scale
+
+Conductor-to-tree distance under the regulation for 400 kV: Del 2.80 m plus margin Dadd 1.5 m, 4.30 m in total; distances not to scale
+```
+
 The second requirement concerns trees that stand not under the conductor but to the side, yet would reach it if they leaned or fell. These must be felled.
 
 The most interesting thing in this section is not what is written in it but what is missing. Both requirements describe a single moment: is the distance kept today, does the tree reach today. But the forest grows, and a span that is clear today will stop being clear in a few years. Exactly when, the regulation does not say and cannot say, because that needs the rate at which the forest approaches the conductor. This is the number we have to obtain. And now it is clear who needs it and what for: whoever is responsible for the line, to decide when to come back to each span.
@@ -107,6 +113,12 @@ tree reaches the conductor if  tree_height >= distance_to_conductor
 - `tree_height` – height of the tree.
 
 We cannot put in numbers yet: tree and conductor heights will come only from the point cloud. But something can already be seen from the formula itself. We take two trees at the same horizontal distance from the line, one higher up the slope, the other lower down. For the lower one the conductor hangs high above the base: there is both the attachment height and the rise of the slope, and `dz` is large. For the upper one the slope eats up the attachment height, the conductor ends up almost level with the base, and `dz` is close to zero. So the upper tree only has to reach sideways, and it reaches much more easily. On a mountain line there are very many such trees above the conductors.
+
+```{figure} ../../images/ch01-01-falling-tree-slope.svg
+:alt: Two trees at the same horizontal distance from the conductor: the one downslope does not reach it, the one upslope does; the arc is the path of the top as the tree falls
+
+Two trees at the same horizontal distance from the conductor: the one downslope does not reach it, the one upslope does; the arc is the path of the top as the tree falls
+```
 
 And time enters like this: the height of the tree grows, the distance to the conductor stays the same.
 

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 480" font-family="Helvetica, Arial, sans-serif" font-size="14">
+<rect width="820" height="480" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#222"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6aa8"/></marker></defs>
+<polygon points="40,400.0 60,396.4 80,392.8 100,389.2 120,385.6 140,382.0 160,378.4 180,374.8 200,371.2 220,367.6 240,364.0 260,360.4 280,356.8 300,353.2 320,349.6 340,346.0 360,342.4 380,338.8 400,335.2 420,331.6 440,328.0 460,324.4 480,320.8 500,317.2 520,313.6 540,310.0 560,306.4 580,302.8 600,299.2 620,295.6 640,292.0 660,288.4 680,284.8 700,281.2 720,277.6 740,274.0 760,270.4 780,266.8 780,470 40,470" fill="#efe6d8"/>
+<polyline points="40,400.0 60,396.4 80,392.8 100,389.2 120,385.6 140,382.0 160,378.4 180,374.8 200,371.2 220,367.6 240,364.0 260,360.4 280,356.8 300,353.2 320,349.6 340,346.0 360,342.4 380,338.8 400,335.2 420,331.6 440,328.0 460,324.4 480,320.8 500,317.2 520,313.6 540,310.0 560,306.4 580,302.8 600,299.2 620,295.6 640,292.0 660,288.4 680,284.8 700,281.2 720,277.6 740,274.0 760,270.4 780,266.8" fill="none" stroke="#8a6d46" stroke-width="2"/>
+<polyline points="40,277.1 60,281.4 80,272.3 100,264.4 120,275.3 140,289.2 160,283.7 180,270.0 200,269.1 220,270.7 240,254.6 260,232.7 280,229.4 300,237.6 320,234.2 340,225.1 360,231.7 380,246.6 400,244.4 420,227.7 440,220.9 460,222.9 480,211.6 500,189.6 520,182.9 540,193.2 560,195.9 580,187.0 600,188.6 620,202.6 640,203.7 660,185.9 680,173.1 700,174.1 720,167.8 740,147.9 760,138.0 780,148.5" fill="none" stroke="#7aa86f" stroke-width="2" stroke-dasharray="6,5"/>
+<polyline points="40,247.1 60,251.4 80,242.3 100,234.4 120,245.3 140,259.2 160,253.7 180,240.0 200,239.1 220,240.7 240,224.6 260,202.7 280,199.4 300,207.6 320,204.2 340,195.1 360,201.7 380,216.6 400,214.4 420,197.7 440,190.9 460,192.9 480,181.6 500,159.6 520,152.9 540,163.2 560,165.9 580,157.0 600,158.6 620,172.6 640,173.7 660,155.9 680,143.1 700,144.1 720,137.8 740,117.9 760,108.0 780,118.5" fill="none" stroke="#3d7a35" stroke-width="2.5"/>
+<line x1="520.0" y1="311.6" x2="520.0" y2="184.9" stroke="#222" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="528" y="248.27115399558517" fill="#222" text-anchor="start" >h_old</text>
+<line x1="600.0" y1="297.2" x2="600.0" y2="160.6" stroke="#222" stroke-width="1.5" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="608" y="228.89446566449814" fill="#222" text-anchor="start" >h_new</text>
+<line x1="300.0" y1="237.6" x2="300.0" y2="209.6" stroke="#c0392b" stroke-width="2" marker-end="url(#a)"/>
+<text x="292" y="226.61161719401719" fill="#c0392b" text-anchor="end" >growth</text>
+<text x="60" y="422.4" fill="#8a6d46" text-anchor="start" >ground (model from ground points)</text>
+<text x="60" y="237.37576746523732" fill="#3d7a35" text-anchor="start" >top of the forest, new survey</text>
+<text x="150" y="316.98015430814405" fill="#7aa86f" text-anchor="start" >top of the forest, old survey</text>
+<text x="410" y="30" fill="#222" text-anchor="middle" >canopy height = top of the forest − ground, at every place</text>
+<text x="410" y="52" fill="#c0392b" text-anchor="middle" >rate = (h_new − h_old) / years</text>
+</svg>

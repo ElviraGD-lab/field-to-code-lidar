@@ -32,6 +32,12 @@ Empezamos con una idea. Cuando restamos la altura del dosel del vuelo antiguo de
 
 El plan de solución es sencillo: cada parte, salvo el crecimiento, o la eliminamos o la medimos. El desplazamiento se elimina con la alineación. La rebaja de la altura se elimina llevando los vuelos a una misma densidad. Las talas se separan del crecimiento. El ruido aleatorio no se puede eliminar: se mide y se muestra como intervalo de incertidumbre. Lo que quede después de esto es el crecimiento.
 
+```{figure} ../../images/ch01-05-difference-parts.svg
+:alt: De qué se compone la diferencia de alturas del dosel entre dos vuelos; el crecimiento es solo una de las partes; esquema, los tamaños no son reales
+
+De qué se compone la diferencia de alturas del dosel entre dos vuelos; el crecimiento es solo una de las partes; esquema, los tamaños no son reales
+```
+
 Un topógrafo reconocerá aquí un trabajo conocido. Antes de calcular las cotas de un itinerario de nivelación, se comprueba el aparato, se enlaza con las señales de nivelación y se mira el error de cierre. Para nosotros es lo mismo. Las superficies estables, es decir, las carreteras, los tejados y las rocas, que no crecen, hacen de señales de nivelación. Los tres vuelos dan un error de cierre: el vuelo intermedio debe caer sobre la recta entre el primero y el último.
 
 ## La hipótesis: crecimiento frente a ruido
@@ -39,6 +45,12 @@ Un topógrafo reconocerá aquí un trabajo conocido. Antes de calcular las cotas
 El plan tiene que responder a la pregunta que hicimos al principio: si se puede distinguir siquiera el crecimiento del error del vuelo. La respuesta la escribimos de antemano, como hipótesis.
 
 Calculamos con los números que ya tenemos. El haya, a la velocidad media, crecerá en 12 años 0,117 × 12 = 1,40 m. El error admitido en bosque cerrado es 3 × 0,20 = 0,60 m. El crecimiento es más del doble del error, así que debería verse. En el piso más alto del haya, el crecimiento en 12 años es 0,050 × 12 = 0,60 m, exactamente lo mismo que el error. Allí no esperamos una velocidad, sino un límite superior.
+
+```{figure} ../../images/ch01-05-growth-vs-error.svg
+:alt: Crecimiento del haya en 12 años frente al error admisible en bosque cerrado: de media 1,40 m frente a 0,60 m, en el piso superior 0,60 m frente a 0,60 m
+
+Crecimiento del haya en 12 años frente al error admisible en bosque cerrado: de media 1,40 m frente a 0,60 m, en el piso superior 0,60 m frente a 0,60 m
+```
 
 De momento es una hipótesis. Sus números y umbrales los escribiremos en el capítulo 7, antes de cualquier cálculo, y la comprobaremos en el capítulo 14.
 

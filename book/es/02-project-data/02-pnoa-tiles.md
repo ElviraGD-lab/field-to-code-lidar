@@ -42,6 +42,12 @@ Cómo se lee lo explica el archivo `LEEME.txt`, que el CNIG publica junto con lo
 
 Lo principal aquí es la esquina. El número del nombre no es el centro de la hoja, sino su esquina **superior izquierda**. La hoja `270-4760` de la primera cobertura va de X = 270 000 a 272 000 y de Y = 4 758 000 a 4 760 000: dos kilómetros hacia la derecha y dos kilómetros hacia abajo desde la esquina.
 
+```{figure} ../../images/ch02-02-tile-name-corner.svg
+:alt: El nombre de la hoja es su esquina superior izquierda: en X se redondea hacia abajo, en Y hacia arriba
+
+El nombre de la hoja es su esquina superior izquierda: en X se redondea hacia abajo, en Y hacia arriba
+```
+
 El año del nombre es el año del lote, no el día del vuelo. Cuándo pasó el avión sobre nuestro sitio lo miramos en las tablas de pasadas, y para esta hoja es julio de 2012.
 
 La hoja de la tercera cobertura se llama de forma un poco distinta:
@@ -79,6 +85,12 @@ La hoja `270-4760`. Cubre el cuadrado de 4 758 000 a 4 760 000 en Y, es decir, e
 En X nuestro cuadrado va de 270 a 278 km, y en Y, de 4759 a 4767 km.
 
 **Hojas de 2 por 2 km** (primera y segunda coberturas). En X, las esquinas 270, 272, 274 y 276: cuatro columnas. En Y, las esquinas 4760, 4762, 4764, 4766 y 4768: cinco filas; la fila de abajo coge un kilómetro por debajo del cuadrado, y la de arriba, un kilómetro por encima. Salen 4 × 5 = 20 casillas.
+
+```{figure} ../../images/ch02-02-tile-grid-frame.svg
+:alt: Malla de hojas de 2 × 2 km sobre nuestro cuadrado: 4 columnas por 5 filas, 20 casillas
+
+Malla de hojas de 2 × 2 km sobre nuestro cuadrado: 4 columnas por 5 filas, 20 casillas
+```
 
 **Hojas de 1 por 1 km** (tercera cobertura). En X, las esquinas 270…277, y en Y, 4760…4767: 8 × 8 = 64 casillas.
 

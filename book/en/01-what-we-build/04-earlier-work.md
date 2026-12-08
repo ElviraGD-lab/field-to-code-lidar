@@ -42,6 +42,12 @@ After the correction the growth changed a great deal [2]:
 
 Over the short interval the correction almost doubled the growth. The reason is clear: the survey offset is divided by the number of years. We calculate it ourselves. An offset of 0.79 m divided by 2 years gives 0.40 m/year of false growth or false loss. That is more than three times as much as our beech grows at all. The same offset over 12 years gives 0.066 m/year, and that is still more than half the growth of beech.
 
+```{figure} ../../images/ch01-04-offset-short-long.svg
+:alt: The same survey offset of 0.79 m: over 2 years it gives 0.40 m/year of false growth, over 12 years 0.066 m/year
+
+The same survey offset of 0.79 m: over 2 years it gives 0.40 m/year of false growth, over 12 years 0.066 m/year
+```
+
 One more honest result from the same study: the plot growth from LiDAR agreed poorly with the growth measured in the field, R² = 0.12 [2]. That is, even after the correction, a plot measured by LiDAR and a plot measured in the field are not the same measurement.
 
 **What we take:** before subtracting surveys, check their heights at places where nothing grows. The shorter the interval, the stricter the check.

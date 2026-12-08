@@ -1,7 +1,5 @@
 ---
 title: "How are PNOA tiles organised, and how do we download all the tiles for the project?"
-site:
-  hide_footer_links: true
 ---
 
 ## Where we left off
@@ -42,6 +40,12 @@ How to read it is explained by the file `LEEME.txt`, which CNIG publishes togeth
 
 The main thing here is the corner. The number in the name is not the centre of the tile but its **upper left** corner. Tile `270-4760` of the first coverage lies from X = 270,000 to 272,000 and from Y = 4,758,000 to 4,760,000: two kilometres to the right and two kilometres down from the corner.
 
+```{figure} ../../images/ch02-02-tile-name-corner.svg
+:alt: A tile is named after its upper-left corner: X is rounded down, Y is rounded up
+
+A tile is named after its upper-left corner: X is rounded down, Y is rounded up
+```
+
 The year in the name is the year of the lot, not the day of the flight. We looked up in the strip tables when the aircraft flew over our place, and for this tile it is July 2012.
 
 A third-coverage tile is named a little differently:
@@ -79,6 +83,12 @@ Tile `270-4760`. It covers the square from 4,758,000 to 4,760,000 in Y, that is,
 In X our square runs from 270 to 278 km, in Y from 4,759 to 4,767 km.
 
 **2 by 2 km tiles** (first and second coverages). In X the corners are 270, 272, 274, 276 – four columns. In Y the corners are 4,760, 4,762, 4,764, 4,766, 4,768 – five rows: the bottom row takes in a kilometre below the square, the top row a kilometre above it. That gives 4 × 5 = 20 cells.
+
+```{figure} ../../images/ch02-02-tile-grid-frame.svg
+:alt: The grid of 2 × 2 km tiles over our square: 4 columns by 5 rows, 20 cells
+
+The grid of 2 × 2 km tiles over our square: 4 columns by 5 rows, 20 cells
+```
 
 **1 by 1 km tiles** (third coverage). In X the corners are 270…277, in Y 4,760…4,767: 8 × 8 = 64 cells.
 

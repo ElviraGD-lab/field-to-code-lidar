@@ -43,6 +43,12 @@ The lot dates are windows, sometimes a year long. When the aircraft flew over ou
 | Asturias | 3rd | May 2024 – February 2026 | 19 August 2024, two strips on 3 August 2025 | 5 | yes |
 | León | 3rd | September 2025 – March 2026 | 26 and 30 September 2025 | 5 | yes |
 
+```{figure} ../../images/ch01-03-survey-timeline.svg
+:alt: The six surveys over our area: window of the lot and flight dates over the area
+
+The six surveys over our area: window of the lot and flight dates over the area
+```
+
 This table already shows where difficulties are waiting for us.
 
 The first is October 2010. At that time beech begins to lose its leaves, and we remember from the previous lesson that in a broadleaved forest the laser sees above all the foliage: the first return comes from it. A forest that has lost some of its leaves looks different to the laser, and it has to be compared with a summer forest carefully.
@@ -68,6 +74,12 @@ The square was chosen on several grounds at once. It takes in the saddle of the 
 Two surveys would be enough for growth: subtract the old height from the new one. Why, then, a third?
 
 Two surveys give one difference, and there is nothing to check it against. If one of the surveys sits a little higher than it should, that error goes entirely into the growth, and we will not notice it. With three surveys we have two differences. If the forest grew steadily, the middle survey should lie on the straight line between the first and the last. If it does not, something is wrong: either the surveys do not agree with one another, or the forest in that place was felled or fell. A surveyor knows this from the triangle: two angles give the third by calculation, whereas three measured angles give a misclosure that shows how far the measurements can be trusted.
+
+```{figure} ../../images/ch01-03-three-surveys-line.svg
+:alt: Three surveys and a straight line: if one survey is shifted, the middle point leaves the line; schematic, no real values
+
+Three surveys and a straight line: if one survey is shifted, the middle point leaves the line; schematic, no real values
+```
 
 That is why we take all three coverages. The main series is the Asturian one: the 2012 and 2024 surveys were made in summer, in leaf, and there are twelve growing seasons between them. The León series runs alongside it. Comparing the two series on the forest they share is one more check: two independent series of the same forest should give similar growth.
 
