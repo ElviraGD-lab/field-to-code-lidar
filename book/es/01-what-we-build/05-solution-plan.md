@@ -120,7 +120,7 @@ Guarda el plan en un archivo junto al código. Cuando algo falla en el resultado
 
 **Se ha tomado el plan por una promesa.** El plan es una hipótesis sobre cómo resolver el problema. Si un paso no funciona, lo cambiamos y anotamos por qué. Así se lleva un trabajo científico.
 
-**Se ha saltado un paso porque los datos «ya son buenos».** Sin alineación ni comprobación no se puede saber si son buenos. El desplazamiento de 0,79 m en el trabajo de Riofrío y sus coautores no se veía a simple vista [1].
+**Se ha saltado un paso porque los datos «ya son buenos».** Sin alineación ni comprobación no se puede saber si son buenos. En el trabajo de Riofrío y sus coautores los vuelos coincidían en planimetría, pero en altitud se separaban hasta 0,79 m [1].
 
 **Se ha ajustado el método a la propia zona.** Si los umbrales se ajustan hasta que el resultado guste, solo funcionarán aquí. Por eso los umbrales se escriben antes del cálculo, y la segunda zona se abre después de fijar el código.
 
