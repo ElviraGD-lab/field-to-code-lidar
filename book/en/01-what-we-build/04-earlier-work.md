@@ -31,16 +31,16 @@ Our project belongs to the first group, and our level is the patch. We measure p
 
 Riofrío and colleagues worked in Canada, in the Petawawa research forest in Ontario, a mixed temperate forest [2]. There are four LiDAR surveys there, all in leaf: 2005, 2012, 2016 and 2018. The authors took the 2012 survey as the reference.
 
-First they checked whether the surveys agree where nothing grows. For this they took 4,183 points on roads. The surveys did not agree. Relative to 2012, they were off by −0.36 m (2005), +0.79 m (2016) and −0.08 m (2018) [2].
+First they checked whether the surveys agree where nothing grows. For this they took 4,183 points on roads. The surveys did not agree. The ground of the 2005 survey lay on average 0.36 m higher than that of the 2012 reference survey, the ground of 2016 lay 0.79 m lower and that of 2018 0.08 m higher [2].
 
 After the correction the growth changed a great deal [2]:
 
 | Period | Growth without correction | Growth with correction |
 |---|---|---|
 | 2005–2018, total | 1.92 m | 2.63 m |
-| 2016–2018, per year | 0.33 m/year | 0.63 m/year |
+| 2016–2018, per year | 0.63 m/year | 0.33 m/year |
 
-Over the short interval the correction almost doubled the growth. The reason is clear: the survey offset is divided by the number of years. We calculate it ourselves. An offset of 0.79 m divided by 2 years gives 0.40 m/year of false growth or false loss. That is more than three times as much as our beech grows at all. The same offset over 12 years gives 0.066 m/year, and that is still more than half the growth of beech.
+The correction works both ways. Over the thirteen years it added 0.71 m to the growth. But over the short interval 2016–2018 it cut the growth almost by half: the 2016 survey lay lower, and without the correction the forest seemed to grow more than it did. The reason is clear: the survey offset is divided by the number of years. We calculate it ourselves. An offset of 0.79 m divided by 2 years gives 0.40 m/year of false growth or false loss. That is more than three times as much as our beech grows at all. The same offset over 12 years gives 0.066 m/year, and that is still more than half the growth of beech.
 
 ```{figure} ../../images/ch01-04-offset-short-long.svg
 :alt: The same survey offset of 0.79 m: over 2 years it gives 0.40 m/year of false growth, over 12 years 0.066 m/year
@@ -91,7 +91,7 @@ Now we compare the numbers. According to LiDAR the Atlantic forest grows by 0.33
 | Who | Where, surveys | What they measured | The error and its size | What we take for ourselves |
 |---|---|---|---|---|
 | Tompalski et al. 2021 [1] | review | ways of estimating growth from point clouds | — | our path: past growth, patch level |
-| Riofrío et al. 2022 [2] | Canada, 4 surveys 2005–2018 | height growth of plots | surveys offset in height by up to 0.79 m; growth for 2016–2018 underestimated almost by half | check surveys at fixed places before subtracting |
+| Riofrío et al. 2022 [2] | Canada, 4 surveys 2005–2018 | height growth of plots | surveys offset in height by up to 0.79 m; without correction, growth for 2016–2018 almost doubled | check surveys at fixed places before subtracting |
 | Zhao et al. 2018 [3] | Scotland, 4 surveys 2002–2012 | tree height and growth | tree height 1.5 m below field height (598 trees) | estimate how far the old sparse survey underestimates height |
 | Gretler et al. 2026, preprint [4] | Switzerland, 3 surveys 2014–2020 | canopy height and density | density depends strongly on the instrument, height hardly at all | we measure height, not density |
 | Tanase et al. 2026 [5] | Spain, PNOA 1 and 2 | P98 growth across the country | half of Galicia leafless → 'growth' of 0.8 m/year | only surveys in leaf; our 2012–2024 series is a summer one |

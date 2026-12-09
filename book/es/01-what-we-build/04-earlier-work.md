@@ -31,16 +31,16 @@ Nuestro proyecto pertenece al primer grupo, y nuestro nivel es la parcela. Medim
 
 Riofrío y sus coautores trabajaron en Canadá, en el bosque de investigación de Petawawa, en Ontario, que es un bosque mixto templado [2]. Allí hay cuatro vuelos LiDAR, todos con hoja: de 2005, 2012, 2016 y 2018. Como vuelo de referencia, los autores tomaron el de 2012.
 
-Primero comprobaron si los vuelos coincidían allí donde no crece nada. Para eso tomaron 4183 puntos en carreteras. No coincidían. Respecto a 2012, los vuelos se separaban −0,36 m (2005), +0,79 m (2016) y −0,08 m (2018) [2].
+Primero comprobaron si los vuelos coincidían allí donde no crece nada. Para eso tomaron 4183 puntos en carreteras. No coincidían. El terreno del vuelo de 2005 quedó de media 0,36 m más alto que el del vuelo de referencia de 2012, el de 2016 0,79 m más bajo y el de 2018 0,08 m más alto [2].
 
 Después de la corrección, el crecimiento cambió mucho [2]:
 
 | Periodo | Crecimiento sin corrección | Crecimiento con corrección |
 |---|---|---|
 | 2005–2018, total | 1,92 m | 2,63 m |
-| 2016–2018, por año | 0,33 m/año | 0,63 m/año |
+| 2016–2018, por año | 0,63 m/año | 0,33 m/año |
 
-En el intervalo corto, la corrección casi duplicó el crecimiento. La razón se entiende: el desplazamiento del vuelo se divide entre el número de años. Lo calculamos nosotros. Un desplazamiento de 0,79 m dividido entre 2 años da 0,40 m/año de crecimiento falso o de pérdida falsa. Es más de tres veces lo que crece en total nuestra haya. El mismo desplazamiento en 12 años da 0,066 m/año, y eso sigue siendo más de la mitad del crecimiento del haya.
+La corrección funciona en los dos sentidos. En los trece años sumó 0,71 m al crecimiento. Pero en el intervalo corto 2016–2018 lo redujo casi a la mitad: el vuelo de 2016 quedó más bajo y, sin corrección, el bosque parecía haber crecido de más. La razón se entiende: el desplazamiento del vuelo se divide entre el número de años. Lo calculamos nosotros. Un desplazamiento de 0,79 m dividido entre 2 años da 0,40 m/año de crecimiento falso o de pérdida falsa. Es más de tres veces lo que crece en total nuestra haya. El mismo desplazamiento en 12 años da 0,066 m/año, y eso sigue siendo más de la mitad del crecimiento del haya.
 
 ```{figure} ../../images/ch01-04-offset-short-long.svg
 :alt: El mismo desplazamiento de un vuelo, 0,79 m: en 2 años da 0,40 m/año de crecimiento falso, en 12 años 0,066 m/año
@@ -91,7 +91,7 @@ Ahora comparamos los números. Según el LiDAR, el bosque atlántico crece 0,33 
 | Quién | Dónde, vuelos | Qué midió | El error y su tamaño | Qué nos llevamos |
 |---|---|---|---|---|
 | Tompalski et al. 2021 [1] | revisión | maneras de estimar el crecimiento con nubes | — | nuestro camino: el crecimiento pasado, al nivel de parcela |
-| Riofrío et al. 2022 [2] | Canadá, 4 vuelos 2005–2018 | crecimiento en altura de parcelas | desplazamiento de los vuelos en altitud de hasta 0,79 m; crecimiento 2016–2018 rebajado casi a la mitad | comprobar los vuelos en sitios inmóviles antes de restar |
+| Riofrío et al. 2022 [2] | Canadá, 4 vuelos 2005–2018 | crecimiento en altura de parcelas | desplazamiento de los vuelos en altitud de hasta 0,79 m; sin corrección, crecimiento 2016–2018 casi el doble | comprobar los vuelos en sitios inmóviles antes de restar |
 | Zhao et al. 2018 [3] | Escocia, 4 vuelos 2002–2012 | altura y crecimiento de árboles | altura de los árboles 1,5 m por debajo de la de campo (598 árboles) | estimar cuánto rebaja la altura el vuelo antiguo poco denso |
 | Gretler et al. 2026, preprint [4] | Suiza, 3 vuelos 2014–2020 | altura y densidad del dosel | la densidad depende mucho del sensor, la altura casi nada | medimos altura, no densidad |
 | Tanase et al. 2026 [5] | España, PNOA 1 y 2 | crecimiento del P98 en todo el país | media Galicia sin hoja → «crecimiento» de 0,8 m/año | solo vuelos con hoja; nuestra serie 2012–2024 es de verano |

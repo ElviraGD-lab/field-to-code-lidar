@@ -120,7 +120,7 @@ Keep the plan in a file next to the code. When something is wrong in the result,
 
 **The plan is taken for a promise.** The plan is a hypothesis about how to solve the problem. If a step does not work, we change it and write down why. That is how scientific work is done.
 
-**A step is skipped because the data are 'good anyway'.** Without alignment and checking, there is no way to know whether they are good. The 0.79 m offset in Riofrío and colleagues could not be seen by eye [1].
+**A step is skipped because the data are 'good anyway'.** Without alignment and checking, there is no way to know whether they are good. In Riofrío and colleagues the surveys matched in plan but were up to 0.79 m apart in height [1].
 
 **The method is tuned to its own area.** If thresholds are adjusted until the result looks right, they will only work here. That is why the thresholds are written before the calculation, and the second area is opened after the code has been fixed.
 
